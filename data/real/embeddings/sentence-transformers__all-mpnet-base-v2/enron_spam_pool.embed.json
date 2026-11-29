@@ -1,0 +1,18 @@
+{
+  "task": "enron_spam",
+  "n_per_class": 4644,
+  "shape": [
+    9288,
+    768
+  ],
+  "dtype": "float32",
+  "norm_min": 0.9999998211860657,
+  "norm_mean": 1.0,
+  "norm_max": 1.0000001192092896,
+  "parts_embedded_this_run": 10,
+  "recheck_max_abs_diff": 0.0,
+  "pool_sha256": "39a0125e8777cafbc29930a72e6205722fb2f6f9bccd168d3ff73f854f7375f2",
+  "embedder": "sentence-transformers/all-mpnet-base-v2",
+  "max_seq_length": 256,
+  "chunk_size": 1024
+}

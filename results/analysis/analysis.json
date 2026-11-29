@@ -1,0 +1,753 @@
+{
+  "blocks": {
+    "block1": "configs/main.yaml",
+    "block2": "configs/main_int8.yaml"
+  },
+  "exploratory": {
+    "best_of_seeds": {
+      "add_curved": {
+        "best": 0,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 0.986,
+          "3": 0.957,
+          "4": 0.928,
+          "5": 0.919,
+          "6": 0.958,
+          "7": 0.929,
+          "8": 0.964,
+          "9": 0.897
+        },
+        "n_seeds": 5,
+        "required": 0,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "int_1": {
+        "best": 0,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 1.0,
+          "3": 0.985,
+          "4": 0.991,
+          "5": 0.988,
+          "6": 0.993,
+          "7": 0.986,
+          "8": 0.932,
+          "9": 0.935
+        },
+        "n_seeds": 5,
+        "required": 0,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "int_2": {
+        "best": 1,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 0.792,
+          "1": 1.0,
+          "2": 0.991,
+          "3": 0.984,
+          "4": 0.957,
+          "5": 0.93,
+          "6": 0.924,
+          "7": 0.924,
+          "8": 0.936,
+          "9": 0.916
+        },
+        "n_seeds": 5,
+        "required": 1,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "int_3": {
+        "best": 2,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 0.81,
+          "1": 0.81,
+          "2": 1.0,
+          "3": 0.987,
+          "4": 0.941,
+          "5": 0.929,
+          "6": 0.946,
+          "7": 0.916,
+          "8": 0.976,
+          "9": 0.911
+        },
+        "n_seeds": 5,
+        "required": 2,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "int_4": {
+        "best": 3,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 0.831,
+          "1": 0.83,
+          "2": 0.832,
+          "3": 1.0,
+          "4": 0.938,
+          "5": 0.832,
+          "6": 0.832,
+          "7": 0.832,
+          "8": 0.826,
+          "9": 0.871
+        },
+        "n_seeds": 5,
+        "required": 3,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "int_5": {
+        "best": 4,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 0.874,
+          "1": 0.87,
+          "2": 0.873,
+          "3": 0.876,
+          "4": 1.0,
+          "5": 0.85,
+          "6": 0.877,
+          "7": 0.868,
+          "8": 0.87,
+          "9": 0.909
+        },
+        "n_seeds": 5,
+        "required": 4,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "int_6": {
+        "best": 5,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 0.896,
+          "1": 0.892,
+          "2": 0.893,
+          "3": 0.896,
+          "4": 0.896,
+          "5": 1.0,
+          "6": 0.875,
+          "7": 0.89,
+          "8": 0.877,
+          "9": 0.936
+        },
+        "n_seeds": 5,
+        "required": 5,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "int_7": {
+        "best": 6,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 0.917,
+          "1": 0.92,
+          "2": 0.919,
+          "3": 0.921,
+          "4": 0.918,
+          "5": 0.923,
+          "6": 1.0,
+          "7": 0.918,
+          "8": 0.906,
+          "9": 0.919
+        },
+        "n_seeds": 5,
+        "required": 6,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "int_8": {
+        "best": 9,
+        "best_max": 0.982,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 0.51,
+          "1": 0.526,
+          "2": 0.523,
+          "3": 0.506,
+          "4": 0.522,
+          "5": 0.513,
+          "6": 0.51,
+          "7": 0.978,
+          "8": 0.951,
+          "9": 0.982
+        },
+        "n_seeds": 5,
+        "required": 7,
+        "seeds_within": 1,
+        "tolerance": 0.005
+      }
+    },
+    "checks_without": {
+      "h1": {
+        "add_curved": true,
+        "int_1": true,
+        "int_2": true,
+        "int_3": true,
+        "int_4": true,
+        "int_5": true,
+        "int_6": true,
+        "int_7": true
+      },
+      "h1_all_match": true,
+      "h2_supported": true,
+      "h2_tasks": [
+        "int_1",
+        "int_2",
+        "int_3",
+        "int_4",
+        "int_5",
+        "int_6",
+        "int_7"
+      ],
+      "incomplete": [],
+      "not_learned": [],
+      "spearman": 1.0,
+      "tasks": [
+        "int_1",
+        "int_2",
+        "int_3",
+        "int_4",
+        "int_5",
+        "int_6",
+        "int_7",
+        "add_curved"
+      ],
+      "within_one": {
+        "add_curved": true,
+        "int_1": true,
+        "int_2": true,
+        "int_3": true,
+        "int_4": true,
+        "int_5": true,
+        "int_6": true,
+        "int_7": true
+      }
+    },
+    "correlations": {
+      "required_rung_vs_interaction_gap": {
+        "kendall": -0.02817180849095055,
+        "n": 9,
+        "spearman": 0.15899720766358738
+      },
+      "required_rung_vs_svm_lr_gap": {
+        "kendall": -0.4225771273642583,
+        "n": 9,
+        "spearman": -0.36820405985251814
+      }
+    },
+    "sensitivity": {
+      "add_curved": {
+        "1.0": 0,
+        "2.0": 0
+      },
+      "int_1": {
+        "1.0": 0,
+        "2.0": 0
+      },
+      "int_2": {
+        "1.0": 1,
+        "2.0": 1
+      },
+      "int_3": {
+        "1.0": 2,
+        "2.0": 2
+      },
+      "int_4": {
+        "1.0": 3,
+        "2.0": 3
+      },
+      "int_5": {
+        "1.0": 4,
+        "2.0": 4
+      },
+      "int_6": {
+        "1.0": 5,
+        "2.0": 5
+      },
+      "int_7": {
+        "1.0": 6,
+        "2.0": 6
+      },
+      "int_8": {
+        "1.0": 8,
+        "2.0": 8
+      }
+    },
+    "without": [
+      "int_8"
+    ]
+  },
+  "locked": {
+    "H1": {
+      "all_match": false,
+      "per_task": {
+        "add_curved": true,
+        "int_1": true,
+        "int_2": true,
+        "int_3": true,
+        "int_4": true,
+        "int_5": true,
+        "int_6": true,
+        "int_7": true,
+        "int_8": false
+      }
+    },
+    "H2": {
+      "spearman": 1.0,
+      "supported": true,
+      "tasks": [
+        "int_1",
+        "int_2",
+        "int_3",
+        "int_4",
+        "int_5",
+        "int_6",
+        "int_7",
+        "int_8"
+      ]
+    },
+    "H3": {
+      "interaction_gap_add_curved": -0.00020000000000000017,
+      "required_rung_add_curved": 0,
+      "supported": true,
+      "svm_lr_gap_add_curved": 0.5108,
+      "svm_lr_gap_int_2": 0.22359999999999997
+    },
+    "not_learned": []
+  },
+  "n_runs": 450,
+  "required": {
+    "add_curved": {
+      "best": 1,
+      "best_mean": 1.0,
+      "best_of_seeds": {
+        "best": 0,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 0.986,
+          "3": 0.957,
+          "4": 0.928,
+          "5": 0.919,
+          "6": 0.958,
+          "7": 0.929,
+          "8": 0.964,
+          "9": 0.897
+        },
+        "n_seeds": 5,
+        "required": 0,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "best_sd": 0.0,
+      "incomplete": false,
+      "learned": true,
+      "means": {
+        "0": 0.9998000000000001,
+        "1": 1.0,
+        "2": 0.9823999999999999,
+        "3": 0.9523999999999999,
+        "4": 0.9174000000000001,
+        "5": 0.8926000000000001,
+        "6": 0.9158,
+        "7": 0.893,
+        "8": 0.9368000000000001,
+        "9": 0.8248000000000001
+      },
+      "required": 0,
+      "sensitivity": {
+        "1.0": 0,
+        "2.0": 0
+      },
+      "tolerance": 0.005
+    },
+    "int_1": {
+      "best": 0,
+      "best_mean": 1.0,
+      "best_of_seeds": {
+        "best": 0,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 1.0,
+          "3": 0.985,
+          "4": 0.991,
+          "5": 0.988,
+          "6": 0.993,
+          "7": 0.986,
+          "8": 0.932,
+          "9": 0.935
+        },
+        "n_seeds": 5,
+        "required": 0,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "best_sd": 0.0,
+      "incomplete": false,
+      "learned": true,
+      "means": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 0.9982,
+        "3": 0.9777999999999999,
+        "4": 0.958,
+        "5": 0.9586,
+        "6": 0.9454,
+        "7": 0.9394,
+        "8": 0.9065999999999999,
+        "9": 0.9174
+      },
+      "required": 0,
+      "sensitivity": {
+        "1.0": 0,
+        "2.0": 0
+      },
+      "tolerance": 0.005
+    },
+    "int_2": {
+      "best": 1,
+      "best_mean": 1.0,
+      "best_of_seeds": {
+        "best": 1,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 0.792,
+          "1": 1.0,
+          "2": 0.991,
+          "3": 0.984,
+          "4": 0.957,
+          "5": 0.93,
+          "6": 0.924,
+          "7": 0.924,
+          "8": 0.936,
+          "9": 0.916
+        },
+        "n_seeds": 5,
+        "required": 1,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "best_sd": 0.0,
+      "incomplete": false,
+      "learned": true,
+      "means": {
+        "0": 0.7729999999999999,
+        "1": 1.0,
+        "2": 0.9736,
+        "3": 0.9795999999999999,
+        "4": 0.9374,
+        "5": 0.921,
+        "6": 0.9091999999999999,
+        "7": 0.9092,
+        "8": 0.9008,
+        "9": 0.9054
+      },
+      "required": 1,
+      "sensitivity": {
+        "1.0": 1,
+        "2.0": 1
+      },
+      "tolerance": 0.005
+    },
+    "int_3": {
+      "best": 2,
+      "best_mean": 1.0,
+      "best_of_seeds": {
+        "best": 2,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 0.81,
+          "1": 0.81,
+          "2": 1.0,
+          "3": 0.987,
+          "4": 0.941,
+          "5": 0.929,
+          "6": 0.946,
+          "7": 0.916,
+          "8": 0.976,
+          "9": 0.911
+        },
+        "n_seeds": 5,
+        "required": 2,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "best_sd": 0.0,
+      "incomplete": false,
+      "learned": true,
+      "means": {
+        "0": 0.8006,
+        "1": 0.8018000000000001,
+        "2": 1.0,
+        "3": 0.9780000000000001,
+        "4": 0.9282,
+        "5": 0.8684,
+        "6": 0.8724000000000001,
+        "7": 0.8458,
+        "8": 0.9673999999999999,
+        "9": 0.8764
+      },
+      "required": 2,
+      "sensitivity": {
+        "1.0": 2,
+        "2.0": 2
+      },
+      "tolerance": 0.005
+    },
+    "int_4": {
+      "best": 3,
+      "best_mean": 1.0,
+      "best_of_seeds": {
+        "best": 3,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 0.831,
+          "1": 0.83,
+          "2": 0.832,
+          "3": 1.0,
+          "4": 0.938,
+          "5": 0.832,
+          "6": 0.832,
+          "7": 0.832,
+          "8": 0.826,
+          "9": 0.871
+        },
+        "n_seeds": 5,
+        "required": 3,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "best_sd": 0.0,
+      "incomplete": false,
+      "learned": true,
+      "means": {
+        "0": 0.8263999999999999,
+        "1": 0.8240000000000001,
+        "2": 0.8263999999999999,
+        "3": 1.0,
+        "4": 0.8587999999999999,
+        "5": 0.8141999999999999,
+        "6": 0.8244,
+        "7": 0.8183999999999999,
+        "8": 0.8206,
+        "9": 0.8138
+      },
+      "required": 3,
+      "sensitivity": {
+        "1.0": 3,
+        "2.0": 3
+      },
+      "tolerance": 0.005
+    },
+    "int_5": {
+      "best": 4,
+      "best_mean": 1.0,
+      "best_of_seeds": {
+        "best": 4,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 0.874,
+          "1": 0.87,
+          "2": 0.873,
+          "3": 0.876,
+          "4": 1.0,
+          "5": 0.85,
+          "6": 0.877,
+          "7": 0.868,
+          "8": 0.87,
+          "9": 0.909
+        },
+        "n_seeds": 5,
+        "required": 4,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "best_sd": 0.0,
+      "incomplete": false,
+      "learned": true,
+      "means": {
+        "0": 0.8632000000000002,
+        "1": 0.8586,
+        "2": 0.8610000000000001,
+        "3": 0.8608,
+        "4": 1.0,
+        "5": 0.8374,
+        "6": 0.8506,
+        "7": 0.8530000000000001,
+        "8": 0.8314,
+        "9": 0.8542
+      },
+      "required": 4,
+      "sensitivity": {
+        "1.0": 4,
+        "2.0": 4
+      },
+      "tolerance": 0.005
+    },
+    "int_6": {
+      "best": 5,
+      "best_mean": 1.0,
+      "best_of_seeds": {
+        "best": 5,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 0.896,
+          "1": 0.892,
+          "2": 0.893,
+          "3": 0.896,
+          "4": 0.896,
+          "5": 1.0,
+          "6": 0.875,
+          "7": 0.89,
+          "8": 0.877,
+          "9": 0.936
+        },
+        "n_seeds": 5,
+        "required": 5,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "best_sd": 0.0,
+      "incomplete": false,
+      "learned": true,
+      "means": {
+        "0": 0.8792,
+        "1": 0.8775999999999999,
+        "2": 0.8775999999999999,
+        "3": 0.8779999999999999,
+        "4": 0.8790000000000001,
+        "5": 1.0,
+        "6": 0.8518000000000001,
+        "7": 0.8719999999999999,
+        "8": 0.8615999999999999,
+        "9": 0.9126
+      },
+      "required": 5,
+      "sensitivity": {
+        "1.0": 5,
+        "2.0": 5
+      },
+      "tolerance": 0.005
+    },
+    "int_7": {
+      "best": 6,
+      "best_mean": 0.9996,
+      "best_of_seeds": {
+        "best": 6,
+        "best_max": 1.0,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 0.917,
+          "1": 0.92,
+          "2": 0.919,
+          "3": 0.921,
+          "4": 0.918,
+          "5": 0.923,
+          "6": 1.0,
+          "7": 0.918,
+          "8": 0.906,
+          "9": 0.919
+        },
+        "n_seeds": 5,
+        "required": 6,
+        "seeds_within": 5,
+        "tolerance": 0.005
+      },
+      "best_sd": 0.0005477225575051665,
+      "incomplete": false,
+      "learned": true,
+      "means": {
+        "0": 0.9098,
+        "1": 0.9087999999999999,
+        "2": 0.9097999999999999,
+        "3": 0.9092000000000002,
+        "4": 0.9106,
+        "5": 0.9094000000000001,
+        "6": 0.9996,
+        "7": 0.9048000000000002,
+        "8": 0.9016,
+        "9": 0.9030000000000001
+      },
+      "required": 6,
+      "sensitivity": {
+        "1.0": 6,
+        "2.0": 6
+      },
+      "tolerance": 0.005
+    },
+    "int_8": {
+      "best": 8,
+      "best_mean": 0.9405999999999999,
+      "best_of_seeds": {
+        "best": 9,
+        "best_max": 0.982,
+        "best_max_below_floor": false,
+        "max": {
+          "0": 0.51,
+          "1": 0.526,
+          "2": 0.523,
+          "3": 0.506,
+          "4": 0.522,
+          "5": 0.513,
+          "6": 0.51,
+          "7": 0.978,
+          "8": 0.951,
+          "9": 0.982
+        },
+        "n_seeds": 5,
+        "required": 7,
+        "seeds_within": 1,
+        "tolerance": 0.005
+      },
+      "best_sd": 0.008502940667792476,
+      "incomplete": false,
+      "learned": true,
+      "means": {
+        "0": 0.49540000000000006,
+        "1": 0.5042000000000001,
+        "2": 0.5042000000000001,
+        "3": 0.5,
+        "4": 0.4888,
+        "5": 0.4981999999999999,
+        "6": 0.497,
+        "7": 0.8648,
+        "8": 0.9405999999999999,
+        "9": 0.8779999999999999
+      },
+      "required": 8,
+      "sensitivity": {
+        "1.0": 8,
+        "2.0": 8
+      },
+      "tolerance": 0.008502940667792476
+    }
+  }
+}

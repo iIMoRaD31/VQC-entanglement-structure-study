@@ -1,0 +1,36 @@
+# Caches only: results/ and lock/ are committed.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.tmp
+
+# Added 2026-11-29 (repository preparation). results/, lock/, data/real/ and data_real/ are committed on purpose.
+.ipynb_checkpoints/
+# virtual environments
+.venv/
+venv/
+env/
+.env/
+# secrets and local settings (none present when this was written)
+.env
+*.env
+.claude/settings.local.json
+.claude/*.local.*
+CLAUDE.local.md
+# editors and operating systems
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+# temporary and scratch folders
+tmp/
+scratch/
+_scratch/
+# raw downloaded text corpora (none are needed: data/real/ holds the embeddings)
+data/raw/
+*.zip
+*.tar.gz

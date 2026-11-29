@@ -1,0 +1,297 @@
+{
+  "all_passed": true,
+  "code_hash": "aef8a3b824dcbc5970d377c0cfa8401e0658fe1f8637241e65042c8ad594fe69",
+  "config": "configs/outclass_initscan.yaml",
+  "config_hash": "0c80beed26c72dcdb371bbcbf63a984ad6b10195ebf749b37701238dbbd4b2a9",
+  "results": {
+    "0_outclass_lock": {
+      "outclass_lock_created": "2026-11-28T09:12:10.988895+00:00",
+      "passed": true,
+      "seconds": 0.07984577305614948
+    },
+    "1_config": {
+      "failures": [],
+      "passed": true,
+      "seconds": 0.00015895802062004805
+    },
+    "2_default_start_bit_identical": {
+      "failures": [],
+      "loop_check_epochs": 4,
+      "loop_check_test_acc": 0.71,
+      "passed": true,
+      "seconds": 2.3614270329708233
+    },
+    "3_small_init0_is_outclass_main": {
+      "cells": [
+        {
+          "ok": true,
+          "rule_j0": 40,
+          "seed": 40,
+          "stored_init_seed": 40,
+          "task": "freq2_pair",
+          "topology": "detected"
+        },
+        {
+          "ok": true,
+          "rule_j0": 40,
+          "seed": 40,
+          "stored_init_seed": 40,
+          "task": "freq2_pair",
+          "topology": "mismatched"
+        },
+        {
+          "ok": true,
+          "rule_j0": 40,
+          "seed": 40,
+          "stored_init_seed": 40,
+          "task": "nonmono_pair",
+          "topology": "detected"
+        },
+        {
+          "ok": true,
+          "rule_j0": 40,
+          "seed": 40,
+          "stored_init_seed": 40,
+          "task": "nonmono_pair",
+          "topology": "mismatched"
+        },
+        {
+          "ok": true,
+          "rule_j0": 40,
+          "seed": 40,
+          "stored_init_seed": 40,
+          "task": "raw_pair",
+          "topology": "detected"
+        },
+        {
+          "ok": true,
+          "rule_j0": 41,
+          "seed": 41,
+          "stored_init_seed": 41,
+          "task": "freq2_pair",
+          "topology": "detected"
+        },
+        {
+          "ok": true,
+          "rule_j0": 41,
+          "seed": 41,
+          "stored_init_seed": 41,
+          "task": "freq2_pair",
+          "topology": "mismatched"
+        },
+        {
+          "ok": true,
+          "rule_j0": 41,
+          "seed": 41,
+          "stored_init_seed": 41,
+          "task": "nonmono_pair",
+          "topology": "detected"
+        },
+        {
+          "ok": true,
+          "rule_j0": 41,
+          "seed": 41,
+          "stored_init_seed": 41,
+          "task": "nonmono_pair",
+          "topology": "mismatched"
+        },
+        {
+          "ok": true,
+          "rule_j0": 41,
+          "seed": 41,
+          "stored_init_seed": 41,
+          "task": "raw_pair",
+          "topology": "detected"
+        },
+        {
+          "ok": true,
+          "rule_j0": 42,
+          "seed": 42,
+          "stored_init_seed": 42,
+          "task": "freq2_pair",
+          "topology": "detected"
+        },
+        {
+          "ok": true,
+          "rule_j0": 42,
+          "seed": 42,
+          "stored_init_seed": 42,
+          "task": "freq2_pair",
+          "topology": "mismatched"
+        },
+        {
+          "ok": true,
+          "rule_j0": 42,
+          "seed": 42,
+          "stored_init_seed": 42,
+          "task": "nonmono_pair",
+          "topology": "detected"
+        },
+        {
+          "ok": true,
+          "rule_j0": 42,
+          "seed": 42,
+          "stored_init_seed": 42,
+          "task": "nonmono_pair",
+          "topology": "mismatched"
+        },
+        {
+          "ok": true,
+          "rule_j0": 42,
+          "seed": 42,
+          "stored_init_seed": 42,
+          "task": "raw_pair",
+          "topology": "detected"
+        }
+      ],
+      "check_cell": {
+        "edges": [
+          [
+            2,
+            5
+          ]
+        ],
+        "init_seed": 40,
+        "seed": 40,
+        "stored_epochs": 44,
+        "stored_test_acc": 0.814,
+        "task": "freq2_pair",
+        "theta_layer0": [
+          0.12333915856792162,
+          -0.08793300466108574,
+          0.2183329887295658,
+          -0.09960961592335013,
+          0.08739196721461745,
+          -0.035099191725544335,
+          -0.028679306081438982,
+          0.12014338796420837
+        ],
+        "topology": "detected"
+      },
+      "failures": [],
+      "passed": true,
+      "seconds": 0.013154173037037253
+    },
+    "4_start_distributions": {
+      "failures": [],
+      "passed": true,
+      "seconds": 4.891245268983766,
+      "stats": {
+        "medium": {
+          "max": 4.068402756920477,
+          "mean": 0.0008432665464086537,
+          "min": -4.751149881495874,
+          "n": 64000,
+          "sd": 1.0033450068781362
+        },
+        "small": {
+          "max": 0.4068402756920477,
+          "mean": 8.432665464086558e-05,
+          "min": -0.47511498814958747,
+          "n": 64000,
+          "sd": 0.10033450068781362
+        },
+        "wide": {
+          "max": 3.1415114698049003,
+          "mean": 0.005668663428300089,
+          "min": -3.1413299885312482,
+          "n": 64000,
+          "sd": 1.8111633116220502
+        }
+      }
+    },
+    "5_data_hashes": {
+      "checked": 9,
+      "failures": [],
+      "passed": true,
+      "seconds": 0.15960554801858962
+    },
+    "6_plan_and_eta": {
+      "cells": 15,
+      "cells_x_arms": 45,
+      "failures": [],
+      "passed": true,
+      "projection": {
+        "mean_s_per_epoch": 2.776701629051593,
+        "note": "typical: each training takes as long as outclass_main's single run of the same task and topology (small starts); medium and wide starts can run longer, up to the worst case (every training to 200 epochs)",
+        "source": "results/outclass_main/runs.jsonl",
+        "trainings": 135,
+        "typical_hours": 2.0206969828868737,
+        "workers": 4,
+        "worst_case_hours": 5.206315554471737
+      },
+      "seconds": 0.03595632500946522,
+      "trainings": 135
+    },
+    "7_torch_vs_qiskit": {
+      "failures": [],
+      "max_abs_diff": 3.1086244689504383e-15,
+      "n_lists": 15,
+      "passed": true,
+      "per_list": {
+        "freq2_pair seed 40 detected": {
+          "max_abs_diff": 1.7763568394002505e-15,
+          "n_pairs": 1
+        },
+        "freq2_pair seed 40 mismatched": {
+          "max_abs_diff": 1.3322676295501878e-15,
+          "n_pairs": 1
+        },
+        "freq2_pair seed 41 detected": {
+          "max_abs_diff": 1.3322676295501878e-15,
+          "n_pairs": 1
+        },
+        "freq2_pair seed 41 mismatched": {
+          "max_abs_diff": 4.440892098500626e-16,
+          "n_pairs": 1
+        },
+        "freq2_pair seed 42 detected": {
+          "max_abs_diff": 1.3322676295501878e-15,
+          "n_pairs": 1
+        },
+        "freq2_pair seed 42 mismatched": {
+          "max_abs_diff": 1.1102230246251565e-15,
+          "n_pairs": 1
+        },
+        "nonmono_pair seed 40 detected": {
+          "max_abs_diff": 3.1086244689504383e-15,
+          "n_pairs": 1
+        },
+        "nonmono_pair seed 40 mismatched": {
+          "max_abs_diff": 1.887379141862766e-15,
+          "n_pairs": 1
+        },
+        "nonmono_pair seed 41 detected": {
+          "max_abs_diff": 8.881784197001252e-16,
+          "n_pairs": 1
+        },
+        "nonmono_pair seed 41 mismatched": {
+          "max_abs_diff": 9.992007221626409e-16,
+          "n_pairs": 1
+        },
+        "nonmono_pair seed 42 detected": {
+          "max_abs_diff": 1.3322676295501878e-15,
+          "n_pairs": 1
+        },
+        "nonmono_pair seed 42 mismatched": {
+          "max_abs_diff": 1.3322676295501878e-15,
+          "n_pairs": 1
+        },
+        "raw_pair seed 40 detected": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "n_pairs": 1
+        },
+        "raw_pair seed 41 detected": {
+          "max_abs_diff": 8.881784197001252e-16,
+          "n_pairs": 1
+        },
+        "raw_pair seed 42 detected": {
+          "max_abs_diff": 1.1102230246251565e-15,
+          "n_pairs": 1
+        }
+      },
+      "seconds": 0.426836623926647,
+      "tol": 1e-08
+    }
+  }
+}

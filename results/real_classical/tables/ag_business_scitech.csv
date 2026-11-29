@@ -1,0 +1,4 @@
+seed,train / val / test,EV of 8 PCs (%),LR,SVM,additive,HGB,native k=1 additive,native k=2 additive,native k=3 additive,native k=1 detected,native k=2 detected,native k=3 detected,svm_lr_gap,interaction_gap,ceiling (model),p_eq
+30,3000 / 500 / 1000,17.0,86.8,88.7,86.3,86.8,86.7,85.5,86.4,86.7,n/a,n/a,+1.90,+2.40,88.7 (svm),0.113
+31,3000 / 500 / 1000,17.0,87.2,88.0,86.6,88.2,87.4,87.2,86.5,87.5,87.5,n/a,+0.80,+1.40,88.2 (hgb),0.118
+32,3000 / 500 / 1000,17.2,86.2,88.7,87.8,87.8,87.0,88.2,88.1,87.0,n/a,n/a,+2.50,+0.90,88.7 (svm),0.113

@@ -1,0 +1,258 @@
+{
+  "predictions": {
+    "R1": {
+      "label": "none",
+      "passed": true,
+      "rows": [
+        {
+          "best": "ring",
+          "best_mean": 0.5226666666666667,
+          "label_mean": 0.5163333333333333,
+          "task": "cola",
+          "tolerance_points": 3.1564748269760288,
+          "within": true
+        },
+        {
+          "best": "ring",
+          "best_mean": 0.5773333333333333,
+          "label_mean": 0.5746666666666667,
+          "task": "snli_ent_contra",
+          "tolerance_points": 1.960442127004345,
+          "within": true
+        }
+      ],
+      "vacuous": false
+    },
+    "R2": {
+      "label": "detected",
+      "passed": false,
+      "rows": [
+        {
+          "best": "detected",
+          "best_mean": 0.8773333333333334,
+          "label_mean": 0.8773333333333334,
+          "task": "ag_business_scitech",
+          "tolerance_points": 0.5686240703077331,
+          "within": true
+        },
+        {
+          "best": "ring",
+          "best_mean": 0.8856666666666667,
+          "label_mean": 0.8853333333333334,
+          "task": "sst2",
+          "tolerance_points": 0.8504900548115389,
+          "within": true
+        },
+        {
+          "best": "detected",
+          "best_mean": 0.957,
+          "label_mean": 0.957,
+          "task": "enron_spam",
+          "tolerance_points": 0.5291502622129186,
+          "within": true
+        },
+        {
+          "best": "complete",
+          "best_mean": 0.5996666666666667,
+          "label_mean": 0.5953333333333334,
+          "task": "liar",
+          "tolerance_points": 0.6429100507328642,
+          "within": true
+        },
+        {
+          "best": "detected",
+          "best_mean": 0.7186666666666666,
+          "label_mean": 0.7186666666666666,
+          "task": "sarcasm_headlines",
+          "tolerance_points": 0.5,
+          "within": true
+        },
+        {
+          "best": "ring",
+          "best_mean": 0.6193333333333333,
+          "label_mean": 0.604,
+          "task": "qqp",
+          "tolerance_points": 1.4294521094927723,
+          "within": false
+        },
+        {
+          "best": "mismatched",
+          "best_mean": 0.6469387755102041,
+          "label_mean": 0.6442176870748298,
+          "task": "tweet_irony",
+          "tolerance_points": 1.2785677638920054,
+          "within": true
+        }
+      ],
+      "vacuous": false
+    }
+  },
+  "stats": {
+    "ag_business_scitech": {
+      "best": "detected",
+      "best_mean": 0.8773333333333334,
+      "best_sd": 0.005686240703077331,
+      "means": {
+        "complete": 0.8663333333333334,
+        "detected": 0.8773333333333334,
+        "none": 0.868,
+        "ring": 0.8736666666666667
+      },
+      "sds": {
+        "complete": 0.004163331998932269,
+        "detected": 0.005686240703077331,
+        "none": 0.007000000000000006,
+        "ring": 0.008736894948054113
+      },
+      "tolerance": 0.005686240703077331
+    },
+    "cola": {
+      "best": "ring",
+      "best_mean": 0.5226666666666667,
+      "best_sd": 0.03156474826976029,
+      "means": {
+        "complete": 0.5193333333333333,
+        "detected": 0.5163333333333333,
+        "none": 0.5163333333333333,
+        "ring": 0.5226666666666667
+      },
+      "sds": {
+        "complete": 0.013650396819628858,
+        "detected": 0.012583057392117928,
+        "none": 0.012583057392117928,
+        "ring": 0.03156474826976029
+      },
+      "tolerance": 0.03156474826976029
+    },
+    "enron_spam": {
+      "best": "detected",
+      "best_mean": 0.957,
+      "best_sd": 0.005291502622129186,
+      "means": {
+        "complete": 0.953,
+        "detected": 0.957,
+        "none": 0.9536666666666666,
+        "ring": 0.9569999999999999
+      },
+      "sds": {
+        "complete": 0.009000000000000008,
+        "detected": 0.005291502622129186,
+        "none": 0.006027713773341713,
+        "ring": 0.004582575694955844
+      },
+      "tolerance": 0.005291502622129186
+    },
+    "liar": {
+      "best": "complete",
+      "best_mean": 0.5996666666666667,
+      "best_sd": 0.006429100507328643,
+      "means": {
+        "complete": 0.5996666666666667,
+        "detected": 0.5953333333333334,
+        "none": 0.5923333333333334,
+        "ring": 0.5926666666666667
+      },
+      "sds": {
+        "complete": 0.006429100507328643,
+        "detected": 0.005507570547286107,
+        "none": 0.00763762615825974,
+        "ring": 0.011239810200058252
+      },
+      "tolerance": 0.006429100507328643
+    },
+    "qqp": {
+      "best": "ring",
+      "best_mean": 0.6193333333333333,
+      "best_sd": 0.014294521094927723,
+      "means": {
+        "complete": 0.6133333333333334,
+        "detected": 0.604,
+        "mismatched": 0.617,
+        "none": 0.608,
+        "ring": 0.6193333333333333
+      },
+      "sds": {
+        "complete": 0.024704925284917065,
+        "detected": 0.014798648586948755,
+        "mismatched": 0.007000000000000006,
+        "none": 0.007000000000000006,
+        "ring": 0.014294521094927723
+      },
+      "tolerance": 0.014294521094927723
+    },
+    "sarcasm_headlines": {
+      "best": "detected",
+      "best_mean": 0.7186666666666666,
+      "best_sd": 0.004618802153517011,
+      "means": {
+        "complete": 0.7146666666666667,
+        "detected": 0.7186666666666666,
+        "none": 0.7040000000000001,
+        "ring": 0.7079999999999999
+      },
+      "sds": {
+        "complete": 0.004041451884327384,
+        "detected": 0.004618802153517011,
+        "none": 0.010392304845413272,
+        "ring": 0.013000000000000012
+      },
+      "tolerance": 0.005
+    },
+    "snli_ent_contra": {
+      "best": "ring",
+      "best_mean": 0.5773333333333333,
+      "best_sd": 0.01960442127004345,
+      "means": {
+        "complete": 0.5716666666666667,
+        "detected": 0.5746666666666667,
+        "none": 0.5746666666666667,
+        "ring": 0.5773333333333333
+      },
+      "sds": {
+        "complete": 0.006110100926607792,
+        "detected": 0.00850490054811539,
+        "none": 0.00850490054811539,
+        "ring": 0.01960442127004345
+      },
+      "tolerance": 0.01960442127004345
+    },
+    "sst2": {
+      "best": "ring",
+      "best_mean": 0.8856666666666667,
+      "best_sd": 0.00850490054811539,
+      "means": {
+        "complete": 0.8773333333333334,
+        "detected": 0.8853333333333334,
+        "none": 0.8850000000000001,
+        "ring": 0.8856666666666667
+      },
+      "sds": {
+        "complete": 0.010016652800877822,
+        "detected": 0.01106044001535805,
+        "none": 0.010535653752852748,
+        "ring": 0.00850490054811539
+      },
+      "tolerance": 0.00850490054811539
+    },
+    "tweet_irony": {
+      "best": "mismatched",
+      "best_mean": 0.6469387755102041,
+      "best_sd": 0.012785677638920055,
+      "means": {
+        "complete": 0.6374149659863946,
+        "detected": 0.6442176870748298,
+        "mismatched": 0.6469387755102041,
+        "none": 0.6329931972789116,
+        "ring": 0.6428571428571429
+      },
+      "sds": {
+        "complete": 0.008310742668619439,
+        "detected": 0.013891549562355193,
+        "mismatched": 0.012785677638920055,
+        "none": 0.018291604979249965,
+        "ring": 0.015441577500430176
+      },
+      "tolerance": 0.012785677638920055
+    }
+  }
+}

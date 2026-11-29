@@ -1,0 +1,22 @@
+{
+  "task": "tweet_irony",
+  "shape": [
+    4410,
+    768
+  ],
+  "dtype": "float32",
+  "norm_min": 0.9999998211860657,
+  "norm_mean": 1.0,
+  "norm_max": 1.0000001192092896,
+  "rows_per_split": {
+    "train": 2940,
+    "val": 490,
+    "test": 980
+  },
+  "parts_embedded_this_run": 5,
+  "recheck_max_abs_diff": 5.3085386753082275e-08,
+  "splits_sha256": "2ee4ad1e68f5df278b70dc1a342cc930404ff6f84a8b8a45b8ad148943a39527",
+  "embedder": "sentence-transformers/all-mpnet-base-v2",
+  "max_seq_length": 128,
+  "chunk_size": 1024
+}

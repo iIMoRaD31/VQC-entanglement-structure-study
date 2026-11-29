@@ -1,0 +1,342 @@
+{
+  "all_passed": true,
+  "code_hash": "42b608c75c9b5f6f3eaeee1651a98bc3b31b4010d4fe1e9189c015c6ff5a7242",
+  "config": "configs/outclass_main.yaml",
+  "config_hash": "d3a976bfc13e6529cdb50017a6539ff6750e8c069fa2a079cb79a973d2bec4e7",
+  "results": {
+    "0_specs_and_reference": {
+      "passed": true,
+      "references": {
+        "freq2_pair": {
+          "kept_fraction": 0.9,
+          "margin": 0.12955977956851625,
+          "tau": -0.0072956453492905235
+        },
+        "freq3_pair": {
+          "kept_fraction": 0.9,
+          "margin": 0.12973150695252644,
+          "tau": -0.0072003659035200784
+        },
+        "freq_none": {
+          "kept_fraction": 0.9,
+          "margin": 0.09025276590343335,
+          "tau": 0.0018747836586823791
+        },
+        "nonmono_pair": {
+          "kept_fraction": 0.9,
+          "margin": 0.11625183580755812,
+          "tau": -0.005655710249737354
+        },
+        "raw_pair": {
+          "kept_fraction": 0.9,
+          "margin": 0.12447170917744171,
+          "tau": -0.012296142956072773
+        },
+        "raw_triple": {
+          "kept_fraction": 0.9,
+          "margin": 0.11581501041489585,
+          "tau": 0.004576086461232212
+        },
+        "two_groups": {
+          "kept_fraction": 0.9,
+          "margin": 0.12434157369621748,
+          "tau": -0.02461112598024684
+        }
+      },
+      "seconds": 0.06034425098914653,
+      "tasks": [
+        "freq_none",
+        "raw_pair",
+        "freq2_pair",
+        "raw_triple",
+        "two_groups",
+        "nonmono_pair",
+        "freq3_pair"
+      ]
+    },
+    "1_config": {
+      "excluded_seeds": [
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        30,
+        31,
+        32,
+        900,
+        901
+      ],
+      "failures": [],
+      "passed": true,
+      "seconds": 0.17982627195306122
+    },
+    "2_reproduces_power_data_seed20": {
+      "failures": [],
+      "passed": true,
+      "rows": [
+        {
+          "stored_k1_true_test_acc": 0.978,
+          "task": "freq_none",
+          "test": true,
+          "train": true,
+          "val": true
+        },
+        {
+          "stored_k1_true_test_acc": 0.98,
+          "task": "raw_pair",
+          "test": true,
+          "train": true,
+          "val": true
+        },
+        {
+          "stored_k1_true_test_acc": 0.974,
+          "task": "freq2_pair",
+          "test": true,
+          "train": true,
+          "val": true
+        },
+        {
+          "stored_k1_true_test_acc": 0.993,
+          "task": "raw_triple",
+          "test": true,
+          "train": true,
+          "val": true
+        },
+        {
+          "stored_k1_true_test_acc": 0.985,
+          "task": "two_groups",
+          "test": true,
+          "train": true,
+          "val": true
+        },
+        {
+          "stored_k1_true_test_acc": 0.984,
+          "task": "nonmono_pair",
+          "test": true,
+          "train": true,
+          "val": true
+        }
+      ],
+      "seconds": 2.388616217067465,
+      "seed": 20
+    },
+    "3_freq3_pair_form": {
+      "failures": [],
+      "k1_projection": {
+        "c2": -0.0036032911039842914,
+        "c2c5": 0.0020888994296906025,
+        "c2s5": 0.0030361676841177626,
+        "c5": -0.0002696098692229832,
+        "s2": 0.0006243269610868291,
+        "s2c5": -0.0017063202807361905,
+        "s2s5": -0.0013883674242457246,
+        "s5": 0.0005500855333675049
+      },
+      "max_abs_k1_corr": 0.0036032911039842914,
+      "passed": true,
+      "seconds": 0.717628555954434,
+      "stats": {
+        "A_mean": -0.0001078886643641352,
+        "A_var": 0.9981974700195372,
+        "I_mean": -0.0012508605486927916,
+        "I_var": 0.9977712390831621,
+        "corr_A_I": -0.0010461849748875014,
+        "score_var": 0.996940278338251
+      }
+    },
+    "4_seeds_share_no_data": {
+      "failures": [],
+      "pairs_checked": 63,
+      "passed": true,
+      "seconds": 0.9283750150352716
+    },
+    "5_topology_lists": {
+      "failures": [],
+      "mismatched_status": {
+        "freq2_pair|40": "ok",
+        "freq2_pair|41": "ok",
+        "freq2_pair|42": "ok",
+        "freq3_pair|40": "ok",
+        "freq3_pair|41": "ok",
+        "freq3_pair|42": "ok",
+        "freq_none|40": "no detected group",
+        "freq_none|41": "no detected group",
+        "freq_none|42": "no detected group",
+        "nonmono_pair|40": "ok",
+        "nonmono_pair|41": "ok",
+        "nonmono_pair|42": "ok",
+        "raw_pair|40": "ok",
+        "raw_pair|41": "ok",
+        "raw_pair|42": "ok",
+        "raw_triple|40": "ok",
+        "raw_triple|41": "ok",
+        "raw_triple|42": "ok",
+        "two_groups|40": "ok",
+        "two_groups|41": "ok",
+        "two_groups|42": "ok"
+      },
+      "passed": true,
+      "seconds": 0.0520607209764421
+    },
+    "6_detector_structure_cell": {
+      "accepted": [
+        {
+          "candidate": [
+            0,
+            4
+          ],
+          "mean_improvement": 0.17768134996243737,
+          "se": 0.00879359527688445
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            5
+          ],
+          "mean_improvement": 0.24527760966173026,
+          "se": 0.010556192877073165
+        }
+      ],
+      "detected": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "detector_seconds": 70.6306606529979,
+      "failures": [],
+      "passed": true,
+      "seconds": 72.20141423901077,
+      "seed": 10,
+      "store": "results/structure_pilot/detector_check.jsonl",
+      "stored": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "stored_accepted": [
+        {
+          "candidate": [
+            0,
+            4
+          ],
+          "mean_improvement": 0.17768134996243737,
+          "se": 0.00879359527688445
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            5
+          ],
+          "mean_improvement": 0.24527760966173026,
+          "se": 0.010556192877073165
+        }
+      ],
+      "task": "rand_5"
+    },
+    "7_torch_vs_qiskit": {
+      "failures": [],
+      "max_abs_diff": 2.220446049250313e-15,
+      "n_lists": 12,
+      "passed": true,
+      "per_list": {
+        "freq2_pair detected (exact)": {
+          "max_abs_diff": 6.661338147750939e-16,
+          "n_pairs": 1
+        },
+        "nonmono_pair detected (exact)": {
+          "max_abs_diff": 1.7763568394002505e-15,
+          "n_pairs": 1
+        },
+        "random_0": {
+          "max_abs_diff": 7.771561172376096e-16,
+          "n_pairs": 4
+        },
+        "random_1": {
+          "max_abs_diff": 8.881784197001252e-16,
+          "n_pairs": 2
+        },
+        "random_2": {
+          "max_abs_diff": 9.992007221626409e-16,
+          "n_pairs": 8
+        },
+        "random_3": {
+          "max_abs_diff": 2.220446049250313e-15,
+          "n_pairs": 9
+        },
+        "random_4": {
+          "max_abs_diff": 1.5543122344752192e-15,
+          "n_pairs": 9
+        },
+        "random_5": {
+          "max_abs_diff": 7.771561172376096e-16,
+          "n_pairs": 9
+        },
+        "raw_pair detected (exact)": {
+          "max_abs_diff": 1.7763568394002505e-15,
+          "n_pairs": 1
+        },
+        "raw_triple detected (exact)": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "n_pairs": 2
+        },
+        "ring": {
+          "max_abs_diff": 8.881784197001252e-16,
+          "n_pairs": 8
+        },
+        "two_groups detected (exact)": {
+          "max_abs_diff": 1.3322676295501878e-15,
+          "n_pairs": 3
+        }
+      },
+      "seconds": 0.49011835001874715,
+      "tol": 1e-08
+    },
+    "8_power_label_fix": {
+      "failures": [],
+      "passed": true,
+      "seconds": 0.09355125995352864,
+      "stored_power_rows": {
+        "freq2_pair": {
+          "locked_value": 2.4666666666666686,
+          "table": "2.47 \u00b1 0.35"
+        },
+        "freq_none": {
+          "locked_value": 2.400000000000002,
+          "table": "2.40 \u00b1 0.92"
+        },
+        "nonmono_pair": {
+          "locked_value": 1.9666666666666686,
+          "table": "1.97 \u00b1 0.51"
+        },
+        "raw_pair": {
+          "locked_value": 1.5333333333333348,
+          "table": "1.53 \u00b1 0.55"
+        },
+        "raw_triple": {
+          "locked_value": 1.100000000000001,
+          "table": "1.10 \u00b1 0.85"
+        },
+        "two_groups": {
+          "locked_value": 0.9333333333333341,
+          "table": "0.93 \u00b1 0.32"
+        }
+      }
+    }
+  }
+}

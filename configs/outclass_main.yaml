@@ -1,0 +1,189 @@
+# Out-of-class study (VQC on synthetic tasks whose interactions are NOT frequency-1 cos / sin products).
+# Entry point: python -m src.outclass.cli <subcommand>. Code: src/outclass/. Docs: docs/outclass.md.
+# Question: does the frozen design (k = 1 detector -> CNOT path through each detected group) still help when the
+# interactions lie outside the circuit's own function class (explanation B of the real-task null)?
+# Refuses to run unless lock/outclass_lock.json exists and matches this file. FROZEN once the lock exists.
+# Every number the code uses lives here. Sections marked (= ...) must equal the named config (checked by the selfcheck).
+study: outclass
+stage: main
+results_dir: results/outclass_main
+lock_path: lock/outclass_lock.json
+power_config: configs/power_sweep.yaml          # read only: the six frequency-check task definitions, shapes, data machinery
+structure_config: configs/structure_main.yaml   # read only: detector, circuit, ladder, capability, recipe A
+n_qubits: 8                                     # 8 features x_i ~ U[0, pi]; qubit i carries feature i
+
+tasks:
+  # Reused verbatim from power_config freq_check.tasks (groups and factor shapes read from that file, additive
+  # weights from the structure seed with the task's own name, as in the power study).
+  reused: [freq_none, raw_pair, freq2_pair, raw_triple, two_groups, nonmono_pair]
+  new:                              # [[feature, factor shape], ...] per group, as in power_config freq_check.tasks
+    freq3_pair:
+      groups: [[[2, cos3x], [5, cos3x]]]          # I = cos(3 x2) cos(3 x5), standardized (cos3x: src/outclass/tasks.py)
+      weights_from: freq2_pair                     # A identical to freq2_pair's (same additive features, weights and shapes)
+  share: 0.5                        # (= power_config freq_check.share) s = sqrt(1 - share) A + sqrt(share) I
+  interaction: [raw_pair, freq2_pair, raw_triple, two_groups, nonmono_pair]   # the five tasks of O1-O4
+  no_interaction: [freq_none]       # descriptive: detected should be empty and share the none run
+  expected_limit: [freq3_pair]      # descriptive, labelled "expected limit"
+
+data:                               # (= power_config's data section on these keys) labels, margin, draw streams
+  reference_seed: 2718
+  reference_size: 2000000
+  reference_chunk: 250000
+  margin_quantile: 0.10             # the existing 10% margin; no label noise
+  n_train: 3000
+  n_val: 500
+  n_test: 1000
+  exact_class_balance: true
+  draw_chunk: 20000
+  split_seed_base: 9101
+
+seeds: [40, 41, 42]                 # fresh data draws (power study 20-22, structure 10-12 and 900-901, real 30-32)
+
+detector:                           # (= structure_config) the frozen k = 1 detector; never retuned
+  C: 1.0
+  solver: newton-cholesky
+  lr_max_iter: 1000
+  folds: 5
+  fold_seed: 777
+  min_improvement: 0.003
+  se_multiplier: 2.0
+  max_steps: 6
+  max_order: 3
+
+native:                             # (= structure_config)
+  standardize: false
+
+references:                         # classical references on the same split, computed at lock time (native, HGB)
+  native:                           # (= power_config freq_check: C, solver, max_iter) k = 1 native logistic models:
+    k: 1                            #   (a) additive only, (b) + detected groups (= the classical ceiling for the
+    C: [0.1, 1.0, 10.0, 100.0]      #   circuit, used by O2), (c) + true groups; C chosen on the validation split
+    solver: newton-cholesky
+    max_iter: 1000
+
+classical:                          # (= power_config classical) RBF-SVM reference, fitted by `main` before the circuits
+  lr_C: [0.001, 0.01, 0.1, 1.0, 10.0, 100.0, 1000.0]
+  svm_C: [0.1, 1.0, 10.0, 100.0, 1000.0, 10000.0, 100000.0]
+  svm_gamma: [0.003, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0]
+  svm_cache_mb: 500
+  svm_max_iter: -1
+  spline_degree: 3
+  spline_knots: 8
+  lr_max_iter: 10000
+  svm_fit_timeout_s: 120
+
+hgb:                                # (= power_config hgb) gradient-boosting reference, computed at lock time
+  learning_rate: [0.05, 0.1, 0.2]
+  max_leaf_nodes: [15, 31]
+  max_iter: 300
+  random_state: 0
+
+circuit:                            # (= structure_config) the ladder supplies ring
+  layers: 2
+  rung_new_pairs:
+    - []
+    - [[0, 1]]
+    - [[1, 2]]
+    - [[2, 3]]
+    - [[3, 4]]
+    - [[4, 5]]
+    - [[5, 6]]
+    - [[6, 7]]
+    - [[7, 0]]
+    - [[0, 2], [1, 3], [2, 4], [3, 5], [4, 6], [5, 7], [6, 0], [7, 1]]
+    - [[0, 3], [1, 4], [2, 5], [3, 6], [4, 7], [5, 0], [6, 1], [7, 2]]
+    - [[0, 4], [1, 5], [2, 6], [3, 7]]
+  expected_pair_counts: [0, 1, 2, 3, 4, 5, 6, 7, 8, 16, 24, 28]
+
+topologies:
+  ring_rung: 8                      # (= structure_config)
+  mismatched_forbid_indirect: true  # (= structure_config) no connected component of the list holds two members of one group
+  mismatched_max_draws: 1000        # (= structure_config)
+  mismatched_seed: 20261128         # stream "{task}|seed{seed}" (new; the real tasks used 20261127)
+
+capability:                         # (= structure_config) Meyer-Wallach of the ansatz alone
+  n_samples: 1000
+  seed: 27182
+
+train:                              # (= structure_config) recipe A
+  lr: 0.05
+  batch_size: 32
+  max_epochs: 200
+  patience: 30
+  init_std: 0.1
+  init_seed_base: 0
+  init_seed_stride: 1000
+  n_inits: 1
+  eval_chunk: 1024
+
+vqc:
+  tasks: [freq_none, raw_pair, freq2_pair, raw_triple, two_groups, nonmono_pair, freq3_pair]
+  topologies: [none, oracle, detected, mismatched, ring]
+
+analysis:
+  o1: {min_gain_points: 3.0, min_tasks: 4}      # detected - none and detected - mismatched, both >= 3.0 points
+  o2: {max_gap_points: 5.0, min_tasks: 4}       # detected >= ceiling (b) - 5.0 points
+  o3: {min_tasks: 4}                            # detected > ring
+  o4: {max_gain_points: 2.0}                    # mismatched - none <= 2.0 points, on each of the five tasks
+  tolerance_min_points: 0.5                     # exploratory only (best topology and its tolerance per task)
+
+lock_text:                          # the locked predictions, verbatim (user, 2026-11-28)
+  O1: >-
+    (design works out of class): on at least 4 of the 5 interaction tasks (raw_pair, freq2_pair, raw_triple,
+    two_groups, nonmono_pair), detected's mean test accuracy exceeds both none's and mismatched's mean by at least
+    3.0 points.
+  O2: >-
+    (circuit approaches the classical ceiling): on at least 4 of the 5 interaction tasks, detected's mean test
+    accuracy is within 5.0 points of the classical ceiling (b)'s mean.
+  O3: >-
+    (generic topology): on at least 4 of the 5 interaction tasks, detected's mean exceeds ring's mean.
+  O4: >-
+    (placement): on each of the 5 interaction tasks, mismatched's mean is at most 2.0 points above none's mean.
+
+# The paragraph `analyze` prints after the locked predictions: one of three, chosen by rule from O1 and O2 (fixed
+# in the lock before any training; {tasks} is filled with the five interaction tasks).
+outcome_text:
+  i: >-
+    Outcome (i): O1 and O2 hold. On these tasks ({tasks}), whose interactions are not frequency-1 cos / sin
+    products, the circuit with CNOTs on the groups found by the k = 1 detector improved by at least 3 points on no
+    entanglement and on a mismatched placement, and came within 5 points of the classical ceiling (b), on at least
+    4 of the 5 tasks. Explanation B
+    of the real-task null (the method fails outside the circuit's function class) is therefore not supported on
+    tasks of this kind at n = 3000 without label noise, which leaves explanation A (the interactions in the real
+    tasks are too weak to improve prediction) as the remaining explanation. These tasks have strong, low-order
+    interactions and noise-free labels; the result does not show that the method works for weak interactions or
+    for interactions the k = 1 detector cannot see, which remain stated limits.
+  ii: >-
+    Outcome (ii): O1 holds and O2 fails. On these tasks ({tasks}) the detected placement improved on no
+    entanglement and on a mismatched placement by at least 3 points on at least 4 of the 5 tasks, but the circuit
+    stayed more than 5 points below the classical ceiling (b) on at least 2 of the 5 tasks. The design helps outside the circuit's function class, but part of the
+    available gain is not reached. For the real-task null this means that explanation B is not supported as a
+    failure of detection or placement, but a circuit limit (representability or optimisation) remains possible;
+    the repair block (n_inits 3) is the prepared test of the optimisation part.
+  iii: >-
+    Outcome (iii): O1 fails. On these tasks ({tasks}) the detected placement did not improve on both no
+    entanglement and a mismatched placement by at least 3 points on at least 4 of the 5 tasks, although the
+    interactions are strong and the labels noise-free. On tasks of this kind the method does not carry over outside the circuit's own
+    function class, so explanation B cannot be ruled out, and the real-task null cannot be attributed to weak
+    interactions (explanation A) on the basis of this study.
+
+selfcheck:
+  seed: 5151
+  reproduce_seed: 20                # the six reused tasks must reproduce the power study's data at this seed (hash)
+  power_seeds: [20, 21, 22]         # seeds 40-42 must share no data row with these (every task and split)
+  shape_sample: 400000              # freq3_pair: moments, correlations and the frequency-1 projection
+  mean_tol: 0.01
+  var_tol: 0.02
+  corr_tol: 0.01
+  projection_tol: 0.01              # |corr(I, any k = 1 product column of the pair)| below this on freq3_pair
+  sim_tol: 1.0e-8                   # (= structure_config selfcheck.sim_tol)
+  circuits_per_list: 3
+  random_lists: 6                   # random explicit CNOT lists checked against Qiskit in addition
+  random_list_max_len: 10
+
+report:
+  projection_runs: results/structure_main/runs.jsonl   # mean seconds per run (8 qubits, 3000 points, recipe A, 4 workers)
+
+hardware:                           # machine description; not part of the config hash
+  physical_cores: 2
+  logical_cpus: 4
+  default_workers: 4

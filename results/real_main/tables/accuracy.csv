@@ -1,0 +1,80 @@
+task,topology,CNOTs,capability Q,shares the run with,seed 30,seed 31,seed 32,mean ± SD (%)
+ag_business_scitech,none,0,0.000,-,86.3,87.6,86.5,86.8 ± 0.7
+ag_business_scitech,detected,4/5/6,0.600,-,87.1,88.2,87.9,87.7 ± 0.6
+ag_business_scitech,mismatched,4,0.295,-,n/a,87.7,n/a,87.7
+ag_business_scitech,ring,8,0.930,-,86.4,87.6,88.1,87.4 ± 0.9
+ag_business_scitech,complete,28,0.983,-,87.1,86.5,86.3,86.6 ± 0.4
+ag_business_scitech,(classical lr),,,,86.8,87.2,86.2,86.7 ± 0.5
+ag_business_scitech,(classical svm),,,,88.7,88.0,88.7,88.5 ± 0.4
+ag_business_scitech,(classical additive),,,,86.3,86.6,87.8,86.9 ± 0.8
+ag_business_scitech,(classical hgb),,,,86.8,88.2,87.8,87.6 ± 0.7
+sst2,none,0,0.000,detected (1/3),89.6,88.4,87.5,88.5 ± 1.1
+sst2,detected,0/1,0.061,none (1/3),89.7,88.4,87.5,88.5 ± 1.1
+sst2,mismatched,1,0.091,-,89.9,88.6,n/a,89.2 ± 0.9
+sst2,ring,8,0.930,-,89.4,88.6,87.7,88.6 ± 0.9
+sst2,complete,28,0.983,-,88.1,88.5,86.6,87.7 ± 1.0
+sst2,(classical lr),,,,89.5,88.3,87.2,88.3 ± 1.2
+sst2,(classical svm),,,,89.7,88.2,87.7,88.5 ± 1.0
+sst2,(classical additive),,,,89.2,88.6,87.7,88.5 ± 0.8
+sst2,(classical hgb),,,,87.8,86.0,87.4,87.1 ± 0.9
+enron_spam,none,0,0.000,detected (1/3),94.8,95.3,96.0,95.4 ± 0.6
+enron_spam,detected,0/2,0.150,none (1/3),95.5,95.3,96.3,95.7 ± 0.5
+enron_spam,mismatched,2,0.192,-,95.0,n/a,96.6,95.8 ± 1.1
+enron_spam,ring,8,0.930,-,95.6,95.3,96.2,95.7 ± 0.5
+enron_spam,complete,28,0.983,-,94.4,95.3,96.2,95.3 ± 0.9
+enron_spam,(classical lr),,,,94.3,95.1,95.5,95.0 ± 0.6
+enron_spam,(classical svm),,,,96.2,95.9,96.9,96.3 ± 0.5
+enron_spam,(classical additive),,,,95.2,95.9,95.9,95.7 ± 0.4
+enron_spam,(classical hgb),,,,95.5,96.3,95.6,95.8 ± 0.4
+liar,none,0,0.000,detected (1/3),59.9,59.4,58.4,59.2 ± 0.8
+liar,detected,0/2,0.153,none (1/3),59.9,59.8,58.9,59.5 ± 0.6
+liar,mismatched,2,0.189,-,n/a,59.8,58.1,58.9 ± 1.2
+liar,ring,8,0.930,-,58.3,60.5,59.0,59.3 ± 1.1
+liar,complete,28,0.983,-,59.7,60.7,59.5,60.0 ± 0.6
+liar,(classical lr),,,,60.1,61.3,59.0,60.1 ± 1.2
+liar,(classical svm),,,,61.1,60.6,57.4,59.7 ± 2.0
+liar,(classical additive),,,,60.4,59.3,58.1,59.3 ± 1.2
+liar,(classical hgb),,,,58.1,57.9,56.2,57.4 ± 1.0
+cola,none,0,0.000,detected (3/3),51.8,52.8,50.3,51.6 ± 1.3
+cola,detected,0,0.000,none (3/3),51.8,52.8,50.3,51.6 ± 1.3
+cola,ring,8,0.930,-,49.0,52.5,55.3,52.3 ± 3.2
+cola,complete,28,0.983,-,50.7,53.4,51.7,51.9 ± 1.4
+cola,(classical lr),,,,51.3,52.5,55.2,53.0 ± 2.0
+cola,(classical svm),,,,51.6,51.7,51.6,51.6 ± 0.1
+cola,(classical additive),,,,51.0,53.4,54.5,53.0 ± 1.8
+cola,(classical hgb),,,,50.6,50.9,50.6,50.7 ± 0.2
+snli_ent_contra,none,0,0.000,detected (3/3),57.5,56.6,58.3,57.5 ± 0.9
+snli_ent_contra,detected,0,0.000,none (3/3),57.5,56.6,58.3,57.5 ± 0.9
+snli_ent_contra,ring,8,0.930,-,55.9,57.5,59.8,57.7 ± 2.0
+snli_ent_contra,complete,28,0.983,-,57.3,56.5,57.7,57.2 ± 0.6
+snli_ent_contra,(classical lr),,,,55.2,55.9,57.9,56.3 ± 1.4
+snli_ent_contra,(classical svm),,,,59.3,58.4,61.2,59.6 ± 1.4
+snli_ent_contra,(classical additive),,,,55.0,58.1,58.0,57.0 ± 1.8
+snli_ent_contra,(classical hgb),,,,59.8,58.8,58.2,58.9 ± 0.8
+sarcasm_headlines,none,0,0.000,-,69.8,69.8,71.6,70.4 ± 1.0
+sarcasm_headlines,detected,3/5/6,0.556,-,72.4,71.6,71.6,71.9 ± 0.5
+sarcasm_headlines,mismatched,3,0.212,-,n/a,n/a,71.0,71.0
+sarcasm_headlines,ring,8,0.930,-,69.3,71.6,71.5,70.8 ± 1.3
+sarcasm_headlines,complete,28,0.983,-,71.7,71.0,71.7,71.5 ± 0.4
+sarcasm_headlines,(classical lr),,,,69.3,68.7,70.2,69.4 ± 0.8
+sarcasm_headlines,(classical svm),,,,73.3,70.0,72.3,71.9 ± 1.7
+sarcasm_headlines,(classical additive),,,,71.4,69.7,70.8,70.6 ± 0.9
+sarcasm_headlines,(classical hgb),,,,71.4,69.7,70.9,70.7 ± 0.9
+qqp,none,0,0.000,-,61.6,60.3,60.5,60.8 ± 0.7
+qqp,detected,2/4,0.388,-,61.1,61.4,58.7,60.4 ± 1.5
+qqp,mismatched,2/4,0.310,-,62.2,60.9,62.0,61.7 ± 0.7
+qqp,ring,8,0.930,-,63.5,61.6,60.7,61.9 ± 1.4
+qqp,complete,28,0.983,-,61.7,63.6,58.7,61.3 ± 2.5
+qqp,(classical lr),,,,61.8,59.8,57.9,59.8 ± 2.0
+qqp,(classical svm),,,,65.0,62.3,61.8,63.0 ± 1.7
+qqp,(classical additive),,,,59.9,61.6,56.5,59.3 ± 2.6
+qqp,(classical hgb),,,,62.3,62.9,62.3,62.5 ± 0.3
+tweet_irony,none,0,0.000,-,62.1,65.4,62.3,63.3 ± 1.8
+tweet_irony,detected,2,0.227,-,64.9,65.5,62.9,64.4 ± 1.4
+tweet_irony,mismatched,2,0.190,-,64.8,65.9,63.4,64.7 ± 1.3
+tweet_irony,ring,8,0.930,-,63.8,66.0,63.1,64.3 ± 1.5
+tweet_irony,complete,28,0.983,-,63.2,64.7,63.4,63.7 ± 0.8
+tweet_irony,(classical lr),,,,63.2,66.6,62.7,64.1 ± 2.2
+tweet_irony,(classical svm),,,,63.1,67.0,62.9,64.3 ± 2.4
+tweet_irony,(classical additive),,,,62.8,64.0,61.7,62.8 ± 1.1
+tweet_irony,(classical hgb),,,,61.5,63.5,62.7,62.6 ± 1.0

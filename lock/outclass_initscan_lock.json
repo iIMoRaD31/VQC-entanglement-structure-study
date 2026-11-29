@@ -1,0 +1,434 @@
+{
+  "arm_text": {
+    "medium": "N(0, 1.0^2)",
+    "small": "N(0, 0.1^2)",
+    "wide": "U[-pi, pi]"
+  },
+  "arms": {
+    "medium": {
+      "dist": "normal",
+      "sd": 1.0
+    },
+    "small": {
+      "dist": "normal",
+      "sd": 0.1
+    },
+    "wide": {
+      "dist": "uniform",
+      "high": 3.141592653589793,
+      "low": -3.141592653589793
+    }
+  },
+  "ceiling_b": {
+    "freq2_pair": 0.9726666666666667,
+    "nonmono_pair": 0.9826666666666667,
+    "raw_pair": 0.9843333333333333
+  },
+  "cells": [
+    {
+      "data_hash": "ec984425f6cd54e4143e66d4bdc15492a7f3f045e232a23fe528be7615253517",
+      "edges": [
+        [
+          2,
+          5
+        ]
+      ],
+      "key": "2-5",
+      "seed": 40,
+      "status": "ok",
+      "task": "freq2_pair",
+      "topology": "detected"
+    },
+    {
+      "data_hash": "ec984425f6cd54e4143e66d4bdc15492a7f3f045e232a23fe528be7615253517",
+      "edges": [
+        [
+          2,
+          4
+        ]
+      ],
+      "key": "2-4",
+      "seed": 40,
+      "status": "ok",
+      "task": "freq2_pair",
+      "topology": "mismatched"
+    },
+    {
+      "data_hash": "e60787e28aa8c657972158a890064d8763d0fe69403111a56236569a4d976b38",
+      "edges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "key": "1-3",
+      "seed": 40,
+      "status": "ok",
+      "task": "nonmono_pair",
+      "topology": "detected"
+    },
+    {
+      "data_hash": "e60787e28aa8c657972158a890064d8763d0fe69403111a56236569a4d976b38",
+      "edges": [
+        [
+          5,
+          7
+        ]
+      ],
+      "key": "5-7",
+      "seed": 40,
+      "status": "ok",
+      "task": "nonmono_pair",
+      "topology": "mismatched"
+    },
+    {
+      "data_hash": "a6458d7a1392d60127975e2f95f3386341afedcb61a891a60033985c86d9f59c",
+      "edges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "key": "1-4",
+      "seed": 40,
+      "status": "ok",
+      "task": "raw_pair",
+      "topology": "detected"
+    },
+    {
+      "data_hash": "c8d8d1cf027157a92d6b228fc2878341953fafd23e08200d22cbdef35ebc5dc4",
+      "edges": [
+        [
+          2,
+          5
+        ]
+      ],
+      "key": "2-5",
+      "seed": 41,
+      "status": "ok",
+      "task": "freq2_pair",
+      "topology": "detected"
+    },
+    {
+      "data_hash": "c8d8d1cf027157a92d6b228fc2878341953fafd23e08200d22cbdef35ebc5dc4",
+      "edges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "key": "1-5",
+      "seed": 41,
+      "status": "ok",
+      "task": "freq2_pair",
+      "topology": "mismatched"
+    },
+    {
+      "data_hash": "703e0dbf1e0aa2a84ca90698b9d7c3c8d69ea7a873d74be436da6751d11fc9e9",
+      "edges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "key": "1-3",
+      "seed": 41,
+      "status": "ok",
+      "task": "nonmono_pair",
+      "topology": "detected"
+    },
+    {
+      "data_hash": "703e0dbf1e0aa2a84ca90698b9d7c3c8d69ea7a873d74be436da6751d11fc9e9",
+      "edges": [
+        [
+          0,
+          4
+        ]
+      ],
+      "key": "0-4",
+      "seed": 41,
+      "status": "ok",
+      "task": "nonmono_pair",
+      "topology": "mismatched"
+    },
+    {
+      "data_hash": "77e482156fb2316cacfd2f5baf974a83904ebc97dfd30e9142b8a1451ca706ef",
+      "edges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "key": "1-4",
+      "seed": 41,
+      "status": "ok",
+      "task": "raw_pair",
+      "topology": "detected"
+    },
+    {
+      "data_hash": "6a414c65da3d5252eed7042feab95032e1ef7fd3be4442bb7ddcd5f6c62d66b0",
+      "edges": [
+        [
+          2,
+          5
+        ]
+      ],
+      "key": "2-5",
+      "seed": 42,
+      "status": "ok",
+      "task": "freq2_pair",
+      "topology": "detected"
+    },
+    {
+      "data_hash": "6a414c65da3d5252eed7042feab95032e1ef7fd3be4442bb7ddcd5f6c62d66b0",
+      "edges": [
+        [
+          3,
+          6
+        ]
+      ],
+      "key": "3-6",
+      "seed": 42,
+      "status": "ok",
+      "task": "freq2_pair",
+      "topology": "mismatched"
+    },
+    {
+      "data_hash": "7e994633366c295f5f018ab80925e961596b8c1b8ce7845ff83e7090ec10d5b4",
+      "edges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "key": "1-3",
+      "seed": 42,
+      "status": "ok",
+      "task": "nonmono_pair",
+      "topology": "detected"
+    },
+    {
+      "data_hash": "7e994633366c295f5f018ab80925e961596b8c1b8ce7845ff83e7090ec10d5b4",
+      "edges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "key": "1-4",
+      "seed": 42,
+      "status": "ok",
+      "task": "nonmono_pair",
+      "topology": "mismatched"
+    },
+    {
+      "data_hash": "6d33b35ccddbf93ece05f7e7ad80fb331ce5705bbb684427d1542829e27c3fac",
+      "edges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "key": "1-4",
+      "seed": 42,
+      "status": "ok",
+      "task": "raw_pair",
+      "topology": "detected"
+    }
+  ],
+  "cells_hash": "a90645e31b35dd4772dfc79cdb25684dc11f33530dca6c934dc55683996c1d86",
+  "code_hash": "aef8a3b824dcbc5970d377c0cfa8401e0658fe1f8637241e65042c8ad594fe69",
+  "config_hash": "0c80beed26c72dcdb371bbcbf63a984ad6b10195ebf749b37701238dbbd4b2a9",
+  "config_path": "configs/outclass_initscan.yaml",
+  "created_utc": "2026-11-28T13:37:58.903816+00:00",
+  "descriptive_not_locked": [
+    "per (task, topology, arm): selected accuracy per seed, mean \u00b1 SD, best-of-3 versus mean-of-3",
+    "the share of the initialisations within share_within_points of the ceiling (b)",
+    "the epoch-1 gradient norm of the quantum parameters per initialisation",
+    "the paired differences wide - small, medium - small and detected - mismatched per arm",
+    "whether the small arm's initialisation 0 reproduces outclass_main's run (test accuracy, validation loss, epochs)",
+    "mismatched under every arm",
+    "every per-initialisation number"
+  ],
+  "init_seed_rule": "init seed of initialisation j = init_seed_base (0) + seed + j x init_seed_stride (1000), the same in every arm",
+  "n_inits": 3,
+  "outclass_lock": {
+    "config_hash": "d3a976bfc13e6529cdb50017a6539ff6750e8c069fa2a079cb79a973d2bec4e7",
+    "config_path": "configs/outclass_main.yaml",
+    "created_utc": "2026-11-28T09:12:10.988895+00:00",
+    "path": "lock/outclass_lock.json",
+    "sha256": "169f3333c1746f24c1ed4671a27a0f210b37d6f35490801db014d5d708d66c04"
+  },
+  "plan": {
+    "cells": 15,
+    "runs": 45,
+    "trainings": 135
+  },
+  "projection": {
+    "mean_s_per_epoch": 2.776701629051593,
+    "note": "typical: each training takes as long as outclass_main's single run of the same task and topology (small starts); medium and wide starts can run longer, up to the worst case (every training to 200 epochs)",
+    "source": "results/outclass_main/runs.jsonl",
+    "trainings": 135,
+    "typical_hours": 2.0206969828868737,
+    "workers": 4,
+    "worst_case_hours": 5.206315554471737
+  },
+  "reading_text": {
+    "W1": "{task}: W1 holds (initialisation-limited). With the {arm} start, detected reaches {best} % against {small} % with the small start (+{gain} points) and comes within 5 points of the classical ceiling (b) of {ceiling} %. On this task the shortfall of the out-of-class study was an effect of recipe A's N(0, 0.1^2) start, not a limit of what the detected circuit can represent. For outcome (ii) of the out-of-class study this means that, on this task, the part of the gain it did not reach is reachable by the same circuit and placement from another start.",
+    "W2": "{task}: W2 holds (partly initialisation-limited). With the {arm} start, detected reaches {best} % against {small} % with the small start (+{gain} points), but stays {gap} points below the classical ceiling (b) of {ceiling} %. Part of the shortfall of the out-of-class study was an effect of recipe A's start; the rest is not removed by these starts. For outcome (ii) this means the circuit limit it left open is partly an optimisation effect; whether the remainder is representability or another optimisation problem is not decided here.",
+    "W3": "{task}: W3 holds (not initialisation-limited). The best other start ({arm}) gives {best} % against {small} % with the small start ({gain} points, less than 5), with a classical ceiling (b) of {ceiling} %. The shortfall of the out-of-class study does not look like an effect of the start on this task. For outcome (ii) this leaves a representability limit of the detected circuit, or an optimisation problem that these starts do not fix, as the open explanations.",
+    "W4_fail_helped": "W4 does not hold: in the {arm} arm, detected exceeds mismatched by {d} points (need 3.0): the {arm} initialisation helps any CNOT placement and not specifically the detected one.",
+    "W4_fail_not_helped": "W4 does not hold: in the {arm} arm, detected exceeds mismatched by {d} points (need 3.0); since W3 holds, the {arm} start did not help detected either, so this says nothing about other placements.",
+    "W4_pass": "W4 holds: in the {arm} arm, detected exceeds mismatched by {d} points (need 3.0), so the detected placement still matters with this start.",
+    "W5_fail": "W5 does not hold: on raw_pair, detected with the medium or wide start differs from the small start by more than 2.0 points ({diffs}); the other starts change the result on a task the small start already solves, which must be kept in mind when reading W1-W3.",
+    "W5_pass": "W5 holds: on raw_pair, detected with the medium and wide starts is within 2.0 points of the small start ({diffs}), so the other starts do not by themselves harm a task the small start already solves.",
+    "limits": "What this does not show: the rules read three seeds and three initialisations per arm of one circuit (L = 2, recipe A) on synthetic tasks without label noise. They test whether other starts close the gap; they do not test the proposed reason (a factor symmetric about pi/2 that needs rotation angles near pi/2): no angles or gradients are analysed beyond the descriptive epoch-1 gradient norm. Other initialisation schemes, deeper circuits and the real tasks are not covered."
+  },
+  "recipe": {
+    "medium": {
+      "arm": {
+        "medium": {
+          "dist": "normal",
+          "sd": 1.0
+        }
+      },
+      "data": {
+        "draw_chunk": 20000,
+        "exact_class_balance": true,
+        "margin_quantile": 0.1,
+        "n_test": 1000,
+        "n_train": 3000,
+        "n_val": 500,
+        "reference_chunk": 250000,
+        "reference_seed": 2718,
+        "reference_size": 2000000,
+        "split_seed_base": 9101
+      },
+      "layers": 2,
+      "n_inits": 3,
+      "n_qubits": 8,
+      "share": 0.5,
+      "train": {
+        "batch_size": 32,
+        "eval_chunk": 1024,
+        "init_seed_base": 0,
+        "init_seed_stride": 1000,
+        "lr": 0.05,
+        "max_epochs": 200,
+        "patience": 30
+      }
+    },
+    "small": {
+      "arm": {
+        "small": {
+          "dist": "normal",
+          "sd": 0.1
+        }
+      },
+      "data": {
+        "draw_chunk": 20000,
+        "exact_class_balance": true,
+        "margin_quantile": 0.1,
+        "n_test": 1000,
+        "n_train": 3000,
+        "n_val": 500,
+        "reference_chunk": 250000,
+        "reference_seed": 2718,
+        "reference_size": 2000000,
+        "split_seed_base": 9101
+      },
+      "layers": 2,
+      "n_inits": 3,
+      "n_qubits": 8,
+      "share": 0.5,
+      "train": {
+        "batch_size": 32,
+        "eval_chunk": 1024,
+        "init_seed_base": 0,
+        "init_seed_stride": 1000,
+        "lr": 0.05,
+        "max_epochs": 200,
+        "patience": 30
+      }
+    },
+    "wide": {
+      "arm": {
+        "wide": {
+          "dist": "uniform",
+          "high": 3.141592653589793,
+          "low": -3.141592653589793
+        }
+      },
+      "data": {
+        "draw_chunk": 20000,
+        "exact_class_balance": true,
+        "margin_quantile": 0.1,
+        "n_test": 1000,
+        "n_train": 3000,
+        "n_val": 500,
+        "reference_chunk": 250000,
+        "reference_seed": 2718,
+        "reference_size": 2000000,
+        "split_seed_base": 9101
+      },
+      "layers": 2,
+      "n_inits": 3,
+      "n_qubits": 8,
+      "share": 0.5,
+      "train": {
+        "batch_size": 32,
+        "eval_chunk": 1024,
+        "init_seed_base": 0,
+        "init_seed_stride": 1000,
+        "lr": 0.05,
+        "max_epochs": 200,
+        "patience": 30
+      }
+    }
+  },
+  "recipe_hash": {
+    "medium": "06bf2d75c413f991b274fcbfdbeb79426a706be06e2789e7703faaaa1fc17d31",
+    "small": "8cb02ffddbd472aa66d087df4a4d1a05675421b92bcf8f78537bf308316a33e2",
+    "wide": "0bf18c556167bead784ff41b94f9b62b3003184d6ee58c6bd659d9aa6c5bd5c7"
+  },
+  "reference_arm": "small",
+  "rules": {
+    "operationalization": {
+      "W1": "best >= small + 5.0 points and best >= ceiling - 5.0 points.",
+      "W2": "best >= small + 5.0 points and best < ceiling - 5.0 points.",
+      "W3": "best < small + 5.0 points (exactly one of W1, W2, W3 holds per task).",
+      "W4": "in the arm that gave best: mean(detected) - mean(mismatched) >= 3.0 points. If W4 fails and W1 or W2 holds, the text says that this start helps any CNOT placement and not specifically the detected one; if W4 fails and W3 holds, it says that the start did not help detected either.",
+      "W5": "on raw_pair, |mean(detected, arm) - mean(detected, small)| <= 2.0 points for every arm in ['medium', 'wide'].",
+      "best": "small = N(0, 0.1^2); best = max over medium = N(0, 1.0^2), wide = U[-pi, pi] of detected's mean (the earlier arm in this order on ties); ceiling = ceiling (b) of the out-of-class lock.",
+      "means": "means over the seeds [40, 41, 42] of the selected test accuracy; a rule whose inputs miss a seed is reported as not evaluable, with the reason.",
+      "selection": "per (task, seed, topology, arm) the 3 initialisations (init seed j = seed + j x init_seed_stride, the same in every arm); the selected one has the lowest validation loss (the earliest on ties); its test accuracy is the cell's result. A cell counts only with all 3 initialisations present.",
+      "tolerance": "a 1e-9 allowance absorbs float rounding at the thresholds."
+    },
+    "text": {
+      "W1": "(initialisation-limited): max(medium, wide) >= small + 5.0 points and max(medium, wide) >= ceiling - 5.0 points.",
+      "W2": "(partly initialisation-limited): max(medium, wide) >= small + 5.0 points but max(medium, wide) < ceiling - 5.0 points.",
+      "W3": "(not initialisation-limited): max(medium, wide) < small + 5.0 points.",
+      "W4": "(placement still matters under wide initialisation), per task, for the arm that gave max(medium, wide) of detected: detected exceeds mismatched in the same arm by at least 3.0 points; if not, say that wide initialisation helps any CNOT placement and not specifically the detected one.",
+      "W5": "(control): on raw_pair, detected in the medium and wide arms is within 2.0 points of detected in the small arm.",
+      "common": "For each of freq2_pair and nonmono_pair, with means over the three seeds of the selected (best-of-3) test accuracy, ceiling = classical ceiling (b) from the outclass lock, small/medium/wide = arm of detected:"
+    },
+    "thresholds": {
+      "ceiling_gap_points": 5.0,
+      "control_points": 2.0,
+      "control_task": "raw_pair",
+      "gain_points": 5.0,
+      "placement_points": 3.0,
+      "share_within_points": 5.0,
+      "tasks": [
+        "freq2_pair",
+        "nonmono_pair"
+      ]
+    }
+  },
+  "seeds": [
+    40,
+    41,
+    42
+  ],
+  "study": "outclass_initscan"
+}

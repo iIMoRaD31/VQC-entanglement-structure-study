@@ -1,0 +1,22 @@
+{
+  "task": "snli_ent_contra",
+  "shape": [
+    9000,
+    768
+  ],
+  "dtype": "float32",
+  "norm_min": 0.9999998211860657,
+  "norm_mean": 1.0,
+  "norm_max": 1.0000001192092896,
+  "rows_per_split": {
+    "train": 6000,
+    "val": 1000,
+    "test": 2000
+  },
+  "parts_embedded_this_run": 9,
+  "recheck_max_abs_diff": 6.332993507385254e-08,
+  "splits_sha256": "c2b37aeaa665398539e4eab167a4daa886f173b19e12a4e0f9799808ecd8fd86",
+  "embedder": "sentence-transformers/all-mpnet-base-v2",
+  "max_seq_length": 128,
+  "chunk_size": 1024
+}

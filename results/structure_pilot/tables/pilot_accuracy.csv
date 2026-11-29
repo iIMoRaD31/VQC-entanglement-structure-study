@@ -1,0 +1,25 @@
+task,topology,CNOTs,capability Q,shares the run with,seed 900,seed 901,mean ± SD (%)
+pair_67,none,0,0.000,-,77.3,76.3,76.8 ± 0.7
+pair_67,oracle,1,0.095,detected (2/2),100.0,100.0,100.0 ± 0.0
+pair_67,detected,1,0.095,oracle (2/2),100.0,100.0,100.0 ± 0.0
+pair_67,mismatched,1,0.093,-,77.9,77.4,77.6 ± 0.4
+pair_67,ring,8,0.930,-,87.2,83.4,85.3 ± 2.7
+pair_67,(classical lr),,,,77.0,76.5,76.8 ± 0.4
+pair_67,(classical svm),,,,99.8,99.6,99.7 ± 0.1
+pair_67,(classical additive),,,,77.6,75.6,76.6 ± 1.4
+rand_4,none,0,0.000,-,81.9,82.5,82.2 ± 0.4
+rand_4,oracle,2,0.228,detected (2/2),100.0,100.0,100.0 ± 0.0
+rand_4,detected,2,0.228,oracle (2/2),100.0,100.0,100.0 ± 0.0
+rand_4,mismatched,2,0.228,-,82.5,82.7,82.6 ± 0.1
+rand_4,ring,8,0.930,-,83.7,89.0,86.3 ± 3.7
+rand_4,(classical lr),,,,81.9,82.4,82.1 ± 0.4
+rand_4,(classical svm),,,,99.5,99.7,99.6 ± 0.1
+rand_4,(classical additive),,,,81.5,82.0,81.7 ± 0.4
+rand_5,none,0,0.000,-,76.4,78.4,77.4 ± 1.4
+rand_5,oracle,3,0.316,detected (2/2),100.0,100.0,100.0 ± 0.0
+rand_5,detected,3,0.316,oracle (2/2),100.0,100.0,100.0 ± 0.0
+rand_5,mismatched,3,0.289,-,76.8,78.3,77.6 ± 1.1
+rand_5,ring,8,0.930,-,83.6,78.3,81.0 ± 3.7
+rand_5,(classical lr),,,,76.9,77.4,77.2 ± 0.4
+rand_5,(classical svm),,,,98.9,98.9,98.9 ± 0.0
+rand_5,(classical additive),,,,76.6,76.6,76.6 ± 0.0

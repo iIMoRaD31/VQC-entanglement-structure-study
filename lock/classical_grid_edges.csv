@@ -1,0 +1,43 @@
+task,seed,model,param,side,selected_value,inward_value,val_acc_selected,val_acc_inward,diff_points,classification
+add_curved,0,svm,C,high,100000.0,10000.0,1.0,0.998,0.2,tie-driven
+add_curved,0,svm,gamma,low,0.003,0.01,1.0,1.0,0.0,tie-driven
+add_curved,3,svm,gamma,low,0.003,0.01,1.0,0.998,0.2,tie-driven
+add_curved,4,lr,C,low,0.001,0.01,0.514,0.506,0.8,true edge
+add_curved,4,svm,gamma,low,0.003,0.01,1.0,0.994,0.6,true edge
+int_1,4,svm,C,low,0.1,1.0,1.0,0.998,0.2,tie-driven
+int_2,0,lr,C,low,0.001,0.01,0.776,0.772,0.4,true edge
+int_2,1,lr,C,low,0.001,0.01,0.786,0.784,0.2,tie-driven
+int_2,2,lr,C,low,0.001,0.01,0.78,0.78,0.0,tie-driven
+int_2,4,lr,C,low,0.001,0.01,0.752,0.75,0.2,tie-driven
+int_3,0,svm,C,high,100000.0,10000.0,0.988,0.982,0.6,true edge
+int_3,1,svm,C,high,100000.0,10000.0,0.988,0.982,0.6,true edge
+int_3,1,additive,C,low,0.001,0.01,0.782,0.782,0.0,tie-driven
+int_3,2,lr,C,low,0.001,0.01,0.818,0.818,0.0,tie-driven
+int_3,3,lr,C,low,0.001,0.01,0.802,0.802,0.0,tie-driven
+int_3,3,additive,C,low,0.001,0.01,0.808,0.808,0.0,tie-driven
+int_4,0,lr,C,low,0.001,0.01,0.826,0.826,0.0,tie-driven
+int_4,1,additive,C,low,0.001,0.01,0.832,0.83,0.2,tie-driven
+int_4,2,svm,C,high,100000.0,10000.0,0.956,0.942,1.4,true edge
+int_4,4,lr,C,low,0.001,0.01,0.846,0.846,0.0,tie-driven
+int_5,0,lr,C,low,0.001,0.01,0.864,0.862,0.2,tie-driven
+int_5,1,lr,C,low,0.001,0.01,0.854,0.85,0.4,true edge
+int_5,2,lr,C,low,0.001,0.01,0.878,0.874,0.4,true edge
+int_5,3,lr,C,low,0.001,0.01,0.876,0.874,0.2,tie-driven
+int_5,4,lr,C,low,0.001,0.01,0.846,0.844,0.2,tie-driven
+int_6,2,lr,C,low,0.001,0.01,0.864,0.864,0.0,tie-driven
+int_7,0,svm,gamma,low,0.003,0.01,0.916,0.914,0.2,tie-driven
+int_7,0,additive,C,low,0.001,0.01,0.914,0.912,0.2,tie-driven
+int_7,1,lr,C,low,0.001,0.01,0.92,0.916,0.4,true edge
+int_7,1,additive,C,low,0.001,0.01,0.918,0.918,0.0,tie-driven
+int_7,2,additive,C,low,0.001,0.01,0.908,0.908,0.0,tie-driven
+int_7,3,lr,C,low,0.001,0.01,0.926,0.924,0.2,tie-driven
+int_7,3,additive,C,low,0.001,0.01,0.926,0.926,0.0,tie-driven
+int_7,4,lr,C,low,0.001,0.01,0.906,0.906,0.0,tie-driven
+int_8,0,svm,gamma,high,3.0,1.0,0.616,0.584,3.2,true edge
+int_8,1,lr,C,low,0.001,0.01,0.502,0.5,0.2,tie-driven
+int_8,1,additive,C,low,0.001,0.01,0.51,0.504,0.6,true edge
+int_8,2,lr,C,low,0.001,0.01,0.498,0.496,0.2,tie-driven
+int_8,2,additive,C,high,1000.0,100.0,0.514,0.512,0.2,tie-driven
+int_8,3,svm,gamma,high,3.0,1.0,0.588,0.56,2.8,true edge
+int_8,3,additive,C,low,0.001,0.01,0.504,0.496,0.8,true edge
+int_8,4,svm,gamma,high,3.0,1.0,0.558,0.544,1.4,true edge

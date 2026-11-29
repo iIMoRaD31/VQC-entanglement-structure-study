@@ -1,0 +1,896 @@
+{
+  "classical": {
+    "lr_C": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0
+    ],
+    "lr_max_iter": 10000,
+    "spline_degree": 3,
+    "spline_knots": 8,
+    "svm_C": [
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0,
+      100000.0
+    ],
+    "svm_cache_mb": 500,
+    "svm_fit_timeout_s": 120,
+    "svm_gamma": [
+      0.003,
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0
+    ],
+    "svm_max_iter": -1
+  },
+  "code_hash": "1cf554545edf9041aa10cfe4cdb8aeeb3148ece228b5c0d11825c0aae8de8c5e",
+  "config_hash": "045ab6fb67d60939187c33411ec64e0de852632b908aa48643492f0d7022c906",
+  "config_path": "configs/power_sweep.yaml",
+  "created_utc": "2026-11-27T11:05:24.850997+00:00",
+  "data": {
+    "draw_chunk": 20000,
+    "exact_class_balance": true,
+    "margin_quantile": 0.1,
+    "n_test": 1000,
+    "n_train": 3000,
+    "n_val": 500,
+    "reference_chunk": 250000,
+    "reference_seed": 2718,
+    "reference_size": 2000000,
+    "split_seed_base": 9101
+  },
+  "definitions": {
+    "descriptive": "everything except D1, D2, F1 and F2 is descriptive",
+    "false_positive_rate": "null tasks: the share of (task, seed) cells at that (n_train, p) with any accepted term",
+    "headroom": "headroom of a (task, seed) = max(test accuracy at k = 2, k = 3) - test accuracy at k = 1, in points, of the native logistic model with the groups detected by the k = 1 detector on that seed (additive only if none was detected); a task's headroom is its mean over seeds [20, 21, 22]. F1 holds if freq2_pair's headroom is >= 2.0 points.",
+    "reliably_detected": "a share w is reliably detected at (n_train, p) if the detected groups equal the true groups in at least 9 of the 12 (task, seed) cells",
+    "weakest_reliable_w": "the smallest grid share w such that w and every larger grid share are reliably detected at that (n_train, p); none if the largest share is not reliably detected"
+  },
+  "detector": {
+    "detector_hash": "ec0a401b75ef4c7af7e103a08f71f2ff1b4229e56976db828a83abed290418bf",
+    "native": {
+      "standardize": false
+    },
+    "settings": {
+      "C": 1.0,
+      "fold_seed": 777,
+      "folds": 5,
+      "lr_max_iter": 1000,
+      "max_order": 3,
+      "max_steps": 6,
+      "min_improvement": 0.003,
+      "se_multiplier": 2.0,
+      "solver": "newton-cholesky"
+    }
+  },
+  "exploratory_not_locked": [
+    "exact-recovery rate, pair recall and precision by (n_train, p, w)",
+    "false-positive rate of the null tasks by (n_train, p)",
+    "the weakest reliably detected w for each (n_train, p)",
+    "the test accuracies of the native models (a), (b), (c)",
+    "the detector's output on the frequency-check tasks",
+    "headroom without groups and with the true groups; SVM and HGB references"
+  ],
+  "flip_seed_base": 6161,
+  "freq_check": {
+    "C": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "ks": [
+      1,
+      2,
+      3
+    ],
+    "max_iter": 1000,
+    "n_test": 1000,
+    "n_train": 3000,
+    "n_val": 500,
+    "seeds": [
+      20,
+      21,
+      22
+    ],
+    "share": 0.5,
+    "solver": "newton-cholesky",
+    "tasks": {
+      "freq2_pair": [
+        [
+          [
+            2,
+            "cos2x"
+          ],
+          [
+            5,
+            "cos2x"
+          ]
+        ]
+      ],
+      "freq_none": [],
+      "nonmono_pair": [
+        [
+          [
+            1,
+            "h2"
+          ],
+          [
+            3,
+            "h"
+          ]
+        ]
+      ],
+      "raw_pair": [
+        [
+          [
+            1,
+            "h"
+          ],
+          [
+            4,
+            "h"
+          ]
+        ]
+      ],
+      "raw_triple": [
+        [
+          [
+            0,
+            "h"
+          ],
+          [
+            3,
+            "h"
+          ],
+          [
+            6,
+            "h"
+          ]
+        ]
+      ],
+      "two_groups": [
+        [
+          [
+            0,
+            "h"
+          ],
+          [
+            1,
+            "h"
+          ]
+        ],
+        [
+          [
+            4,
+            "h"
+          ],
+          [
+            5,
+            "h"
+          ],
+          [
+            6,
+            "h"
+          ]
+        ]
+      ]
+    }
+  },
+  "hgb": {
+    "learning_rate": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "max_iter": 300,
+    "max_leaf_nodes": [
+      15,
+      31
+    ],
+    "random_state": 0
+  },
+  "label_noise": "after the margin, every train and test label flipped independently with probability p (u_i < p, the same u_i for every p)",
+  "models": {
+    "C": 1.0,
+    "max_iter": 1000,
+    "solver": "newton-cholesky"
+  },
+  "plan": {
+    "detections": 672,
+    "freq_check_cells": 18
+  },
+  "predictions": {
+    "operationalization": {
+      "D1": "count the (task, seed) cells of pair_02, rand_2, rand_4, rand_7 x seeds [20, 21, 22] (12 cells) at n_train = 3000, p = 0.0, w = 0.5 whose detected groups equal the true groups exactly; D1 holds if the count is >= 11.",
+      "D2": "count the null-task cells (null_native, null_curved x seeds x every p x every n_train, 96 cells) in which the detector accepted at least one candidate; D2 holds if the count is <= 9.",
+      "F1": "headroom of a (task, seed) = max(test accuracy at k = 2, k = 3) - test accuracy at k = 1, in points, of the native logistic model with the groups detected by the k = 1 detector on that seed (additive only if none was detected); a task's headroom is its mean over seeds [20, 21, 22]. F1 holds if freq2_pair's headroom is >= 2.0 points.",
+      "F2": "the same headroom; F2 holds if each of freq_none, raw_pair, raw_triple, two_groups, nonmono_pair has headroom <= 3.0 points."
+    },
+    "text": {
+      "D1": "at n = 3000, p = 0, w = 0.5 the detector recovers the exact structure in at least 11 of 12 (task, seed) cells.",
+      "D2": "across all 96 null-task cells at most 9 accept any term.",
+      "F1": "on freq2_pair the headroom is at least 2.0 points.",
+      "F2": "on freq_none, raw_pair, raw_triple, two_groups and nonmono_pair the headroom is at most 3.0 points."
+    },
+    "thresholds": {
+      "d1": {
+        "min_exact": 11,
+        "n_train": 3000,
+        "p": 0.0,
+        "w": 0.5
+      },
+      "d2": {
+        "max_cells": 9
+      },
+      "f1": {
+        "min_points": 2.0,
+        "task": "freq2_pair"
+      },
+      "f2": {
+        "max_points": 3.0,
+        "tasks": [
+          "freq_none",
+          "raw_pair",
+          "raw_triple",
+          "two_groups",
+          "nonmono_pair"
+        ]
+      },
+      "reliable_min_exact": 9
+    }
+  },
+  "score": "interaction tasks: s = sqrt(1 - w) A + sqrt(w) I (the structure study's A and I; w = 0.5 is the structure study); null tasks: s = A; frequency-check tasks: s = sqrt(1 - share) A + sqrt(share) I, share = freq_check.share",
+  "structure_config": "configs/structure_main.yaml",
+  "study": "power",
+  "sweep": {
+    "flip_p": [
+      0.0,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "n_train": [
+      200,
+      500,
+      1000,
+      3000
+    ],
+    "seeds": [
+      20,
+      21,
+      22
+    ],
+    "shares": [
+      0.5,
+      0.25,
+      0.1
+    ]
+  },
+  "tasks": {
+    "freq2_pair": {
+      "family": "freq",
+      "references": {
+        "freq2_pair|freq": {
+          "kept_fraction": 0.9,
+          "margin": 0.12955977956851625,
+          "positive_fraction_after_margin": 0.5000594444444444,
+          "tau": -0.0072956453492905235
+        }
+      },
+      "spec": {
+        "additive": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "additive_shapes": [
+          "x2",
+          "cos2x",
+          "exp_half",
+          "x",
+          "abs_h",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "cos2x",
+            "cos2x"
+          ]
+        ],
+        "groups": [
+          [
+            2,
+            5
+          ]
+        ],
+        "kind": "freq",
+        "name": "freq2_pair",
+        "signature": [
+          2
+        ],
+        "weights": [
+          1.289449498448833,
+          -1.109098988951398,
+          1.104361840896794,
+          -0.6109739630125341,
+          -1.2625773792731168,
+          -0.8541558753803317
+        ]
+      }
+    },
+    "freq_none": {
+      "family": "freq",
+      "references": {
+        "freq_none|freq": {
+          "kept_fraction": 0.9,
+          "margin": 0.09025276590343335,
+          "positive_fraction_after_margin": 0.4998033333333333,
+          "tau": 0.0018747836586823791
+        }
+      },
+      "spec": {
+        "additive": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "additive_shapes": [
+          "x2",
+          "cos2x",
+          "h2",
+          "exp_half",
+          "x",
+          "cos3",
+          "abs_h",
+          "x_plus_h2"
+        ],
+        "factors": [],
+        "groups": [],
+        "kind": "freq",
+        "name": "freq_none",
+        "signature": [],
+        "weights": [
+          0.8072464195350659,
+          -0.9419410241264472,
+          0.695940620603338,
+          -0.6448443744325251,
+          -0.7496923312688014,
+          -1.0226222915385321,
+          -0.8074485827339324,
+          -1.0663659599094375
+        ]
+      }
+    },
+    "nonmono_pair": {
+      "family": "freq",
+      "references": {
+        "nonmono_pair|freq": {
+          "kept_fraction": 0.9,
+          "margin": 0.11625183580755812,
+          "positive_fraction_after_margin": 0.49998444444444445,
+          "tau": -0.005655710249737354
+        }
+      },
+      "spec": {
+        "additive": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "additive_shapes": [
+          "x2",
+          "h2",
+          "x",
+          "cos3",
+          "abs_h",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "h2",
+            "h"
+          ]
+        ],
+        "groups": [
+          [
+            1,
+            3
+          ]
+        ],
+        "kind": "freq",
+        "name": "nonmono_pair",
+        "signature": [
+          2
+        ],
+        "weights": [
+          1.3971927867418845,
+          0.7659822187732452,
+          -1.2600958861170821,
+          1.2476230524274359,
+          -1.434926990186061,
+          -0.8963764129380408
+        ]
+      }
+    },
+    "null_curved": {
+      "family": "null",
+      "references": {
+        "null_curved|null": {
+          "kept_fraction": 0.9,
+          "margin": 0.12818513096750267,
+          "positive_fraction_after_margin": 0.49999055555555555,
+          "tau": 0.012224750183044001
+        }
+      },
+      "spec": {
+        "additive": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "additive_shapes": [
+          "x2",
+          "cos2x",
+          "h2",
+          "exp_half",
+          "x",
+          "cos3",
+          "abs_h",
+          "x_plus_h2"
+        ],
+        "factors": [],
+        "groups": [],
+        "kind": "null_curved",
+        "name": "null_curved",
+        "signature": [],
+        "weights": [
+          -1.2514452122871078,
+          1.219869456324517,
+          -1.0532931465661997,
+          0.8195274859481004,
+          1.3748983467909162,
+          -0.6275880536817963,
+          -0.9514421538421136,
+          0.5541711721652436
+        ]
+      }
+    },
+    "null_native": {
+      "family": "null",
+      "references": {
+        "null_native|null": {
+          "kept_fraction": 0.9,
+          "margin": 0.13030305229489222,
+          "positive_fraction_after_margin": 0.5002622222222223,
+          "tau": -0.0006020500658512557
+        }
+      },
+      "spec": {
+        "additive": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "groups": [],
+        "kind": "null_native",
+        "name": "null_native",
+        "signature": [],
+        "weights": [
+          -0.9196365496594153,
+          -1.447499438760766,
+          -0.761483123356338,
+          1.3628779296926419,
+          -0.6495072920093127,
+          -0.5946548152860999,
+          1.4462651540326577,
+          1.2000083976492557
+        ]
+      }
+    },
+    "pair_02": {
+      "family": "interaction",
+      "references": {
+        "pair_02|w=0.10": {
+          "kept_fraction": 0.9,
+          "margin": 0.1294488843519484,
+          "positive_fraction_after_margin": 0.5000761111111112,
+          "tau": 0.0003773116770681706
+        },
+        "pair_02|w=0.25": {
+          "kept_fraction": 0.9,
+          "margin": 0.1291785302480339,
+          "positive_fraction_after_margin": 0.5000977777777778,
+          "tau": 0.00015766959605154063
+        },
+        "pair_02|w=0.50": {
+          "kept_fraction": 0.9,
+          "margin": 0.13021872629442435,
+          "positive_fraction_after_margin": 0.4998388888888889,
+          "tau": 0.0002381429553138803
+        }
+      },
+      "spec": {
+        "additive": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "groups": [
+          [
+            0,
+            2
+          ]
+        ],
+        "kind": "placement",
+        "name": "pair_02",
+        "signature": [
+          2
+        ],
+        "weights": [
+          1.2964864540849792,
+          0.9261894679397863,
+          1.233456439547001,
+          -1.0134198661847178,
+          1.1169038378882683,
+          1.1467216272191498
+        ]
+      }
+    },
+    "rand_2": {
+      "family": "interaction",
+      "references": {
+        "rand_2|w=0.10": {
+          "kept_fraction": 0.9,
+          "margin": 0.13904787826711035,
+          "positive_fraction_after_margin": 0.5003761111111111,
+          "tau": -0.00145725380451761
+        },
+        "rand_2|w=0.25": {
+          "kept_fraction": 0.9,
+          "margin": 0.1342281853093353,
+          "positive_fraction_after_margin": 0.5002544444444444,
+          "tau": -0.0015641447657520624
+        },
+        "rand_2|w=0.50": {
+          "kept_fraction": 0.9,
+          "margin": 0.12982229808513399,
+          "positive_fraction_after_margin": 0.50011,
+          "tau": -0.001583097968207825
+        }
+      },
+      "spec": {
+        "additive": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "groups": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        "kind": "random",
+        "name": "rand_2",
+        "signature": [
+          2,
+          2
+        ],
+        "weights": [
+          -0.6824217558329763,
+          0.5295830989535512,
+          -1.2525304866466573,
+          -0.5708095270841343
+        ]
+      }
+    },
+    "rand_4": {
+      "family": "interaction",
+      "references": {
+        "rand_4|w=0.10": {
+          "kept_fraction": 0.9,
+          "margin": 0.13179509074156626,
+          "positive_fraction_after_margin": 0.49994944444444445,
+          "tau": 0.0010471914176204897
+        },
+        "rand_4|w=0.25": {
+          "kept_fraction": 0.9,
+          "margin": 0.12913505556578006,
+          "positive_fraction_after_margin": 0.4998938888888889,
+          "tau": 0.0008536554297084165
+        },
+        "rand_4|w=0.50": {
+          "kept_fraction": 0.9,
+          "margin": 0.12410481488090874,
+          "positive_fraction_after_margin": 0.49988444444444446,
+          "tau": 0.00017807320392426718
+        }
+      },
+      "spec": {
+        "additive": [
+          0,
+          1,
+          5,
+          6,
+          7
+        ],
+        "groups": [
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "kind": "random",
+        "name": "rand_4",
+        "signature": [
+          3
+        ],
+        "weights": [
+          0.7668251262116733,
+          1.1110922595810075,
+          -0.8653920861264242,
+          1.3449074787824034,
+          0.5037628107547186
+        ]
+      }
+    },
+    "rand_7": {
+      "family": "interaction",
+      "references": {
+        "rand_7|w=0.10": {
+          "kept_fraction": 0.9,
+          "margin": 0.20317646592338298,
+          "positive_fraction_after_margin": 0.5000472222222222,
+          "tau": -0.0017456700013465942
+        },
+        "rand_7|w=0.25": {
+          "kept_fraction": 0.9,
+          "margin": 0.16947315990751124,
+          "positive_fraction_after_margin": 0.4998238888888889,
+          "tau": -0.000585771073176311
+        },
+        "rand_7|w=0.50": {
+          "kept_fraction": 0.9,
+          "margin": 0.1376868799598717,
+          "positive_fraction_after_margin": 0.4998772222222222,
+          "tau": -0.000990835764231257
+        }
+      },
+      "spec": {
+        "additive": [
+          6
+        ],
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "kind": "random",
+        "name": "rand_7",
+        "signature": [
+          3,
+          2,
+          2
+        ],
+        "weights": [
+          -1.1421979411070418
+        ]
+      }
+    },
+    "raw_pair": {
+      "family": "freq",
+      "references": {
+        "raw_pair|freq": {
+          "kept_fraction": 0.9,
+          "margin": 0.12447170917744171,
+          "positive_fraction_after_margin": 0.50021,
+          "tau": -0.012296142956072773
+        }
+      },
+      "spec": {
+        "additive": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "additive_shapes": [
+          "x2",
+          "h2",
+          "exp_half",
+          "cos3",
+          "abs_h",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "h",
+            "h"
+          ]
+        ],
+        "groups": [
+          [
+            1,
+            4
+          ]
+        ],
+        "kind": "freq",
+        "name": "raw_pair",
+        "signature": [
+          2
+        ],
+        "weights": [
+          -0.821862042955869,
+          0.5466903185676306,
+          1.471733797586356,
+          -0.6352316679432894,
+          1.0794073227267809,
+          1.4293824762723775
+        ]
+      }
+    },
+    "raw_triple": {
+      "family": "freq",
+      "references": {
+        "raw_triple|freq": {
+          "kept_fraction": 0.9,
+          "margin": 0.11581501041489585,
+          "positive_fraction_after_margin": 0.49992055555555553,
+          "tau": 0.004576086461232212
+        }
+      },
+      "spec": {
+        "additive": [
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "additive_shapes": [
+          "cos2x",
+          "h2",
+          "x",
+          "cos3",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "h",
+            "h",
+            "h"
+          ]
+        ],
+        "groups": [
+          [
+            0,
+            3,
+            6
+          ]
+        ],
+        "kind": "freq",
+        "name": "raw_triple",
+        "signature": [
+          3
+        ],
+        "weights": [
+          -0.8993658416129071,
+          -1.1405001770827887,
+          -0.8921243856213313,
+          -0.6358016420621101,
+          1.018603986587964
+        ]
+      }
+    },
+    "two_groups": {
+      "family": "freq",
+      "references": {
+        "two_groups|freq": {
+          "kept_fraction": 0.9,
+          "margin": 0.12434157369621748,
+          "positive_fraction_after_margin": 0.5003261111111111,
+          "tau": -0.02461112598024684
+        }
+      },
+      "spec": {
+        "additive": [
+          2,
+          3,
+          7
+        ],
+        "additive_shapes": [
+          "h2",
+          "exp_half",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "h",
+            "h"
+          ],
+          [
+            "h",
+            "h",
+            "h"
+          ]
+        ],
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ],
+        "kind": "freq",
+        "name": "two_groups",
+        "signature": [
+          3,
+          2
+        ],
+        "weights": [
+          1.3677273183251522,
+          1.3326346542756062,
+          1.4170984682464862
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "task": "liar",
+  "n_per_class": 4644,
+  "shape": [
+    9288,
+    768
+  ],
+  "dtype": "float32",
+  "norm_min": 0.9999998211860657,
+  "norm_mean": 1.0,
+  "norm_max": 1.0000001192092896,
+  "parts_embedded_this_run": 10,
+  "recheck_max_abs_diff": 6.705522537231445e-08,
+  "pool_sha256": "217dda2cd4dfdc52e907cf23e7a8b00ddc12945567111f0884db7825412afd5a",
+  "embedder": "sentence-transformers/all-mpnet-base-v2",
+  "max_seq_length": 128,
+  "chunk_size": 1024
+}

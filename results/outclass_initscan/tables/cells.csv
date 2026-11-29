@@ -1,0 +1,16 @@
+task,topology,arm (start),seed 40 (init),seed 41 (init),seed 42 (init),mean ± SD (selected),mean of the 3 inits,selected - mean of 3 (pts),inits within 5 pts of (b),epoch-1 grad norm (mean ± SD),epochs (mean),inits at max epochs
+freq2_pair,detected,"small (N(0, 0.1^2))",81.5 (1),79.9 (2),78.8 (1),80.1 ± 1.4,80.0 ± 1.4,+0.1,0 of 9,0.1287 ± 0.0096,70,0 of 9
+freq2_pair,detected,"medium (N(0, 1.0^2))",81.1 (1),80.8 (2),79.0 (1),80.3 ± 1.1,80.1 ± 1.3,+0.2,0 of 9,0.1301 ± 0.0102,66,0 of 9
+freq2_pair,detected,"wide (U[-pi, pi])",80.9 (0),79.0 (0),78.8 (1),79.6 ± 1.2,79.7 ± 1.2,-0.1,0 of 9,0.1330 ± 0.0155,64,0 of 9
+freq2_pair,mismatched,"small (N(0, 0.1^2))",77.1 (1),75.8 (1),74.3 (1),75.7 ± 1.4,75.7 ± 1.5,+0.1,0 of 9,0.1267 ± 0.0103,64,0 of 9
+freq2_pair,mismatched,"medium (N(0, 1.0^2))",75.9 (0),76.8 (0),73.3 (0),75.3 ± 1.8,75.3 ± 2.5,+0.1,0 of 9,0.1272 ± 0.0147,67,0 of 9
+freq2_pair,mismatched,"wide (U[-pi, pi])",76.6 (2),76.8 (1),75.1 (1),76.2 ± 0.9,75.5 ± 1.0,+0.7,0 of 9,0.1334 ± 0.0159,73,0 of 9
+nonmono_pair,detected,"small (N(0, 0.1^2))",91.9 (1),90.2 (1),89.0 (0),90.4 ± 1.5,90.1 ± 1.5,+0.3,0 of 9,0.1455 ± 0.0107,57,0 of 9
+nonmono_pair,detected,"medium (N(0, 1.0^2))",91.3 (1),90.6 (1),88.3 (1),90.1 ± 1.6,90.1 ± 1.3,-0.0,0 of 9,0.1454 ± 0.0141,67,0 of 9
+nonmono_pair,detected,"wide (U[-pi, pi])",91.5 (1),90.9 (1),88.3 (2),90.2 ± 1.7,90.1 ± 1.7,+0.2,0 of 9,0.1533 ± 0.0137,65,0 of 9
+nonmono_pair,mismatched,"small (N(0, 0.1^2))",91.2 (1),90.2 (1),88.5 (0),90.0 ± 1.4,90.1 ± 1.1,-0.1,0 of 9,0.1443 ± 0.0110,61,0 of 9
+nonmono_pair,mismatched,"medium (N(0, 1.0^2))",91.0 (0),89.9 (1),89.0 (0),90.0 ± 1.0,90.0 ± 0.9,+0.0,0 of 9,0.1519 ± 0.0131,68,0 of 9
+nonmono_pair,mismatched,"wide (U[-pi, pi])",91.0 (2),90.5 (1),88.8 (2),90.1 ± 1.2,90.0 ± 1.3,+0.1,0 of 9,0.1611 ± 0.0162,66,0 of 9
+raw_pair,detected,"small (N(0, 0.1^2))",98.3 (0),98.1 (0),98.3 (0),98.2 ± 0.1,98.0 ± 0.3,+0.2,9 of 9,0.1313 ± 0.0140,115,1 of 9
+raw_pair,detected,"medium (N(0, 1.0^2))",98.3 (2),97.6 (0),97.8 (0),97.9 ± 0.4,98.0 ± 0.5,-0.1,9 of 9,0.1549 ± 0.0199,124,0 of 9
+raw_pair,detected,"wide (U[-pi, pi])",98.5 (2),97.6 (1),97.6 (0),97.9 ± 0.5,98.0 ± 0.4,-0.1,9 of 9,0.1690 ± 0.0281,108,0 of 9

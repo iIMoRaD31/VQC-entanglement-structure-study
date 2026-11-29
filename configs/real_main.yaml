@@ -1,0 +1,212 @@
+# Real tasks on 8 qubits (Part B): the earlier real-task experiment's 9 binary tasks, 8 PCA components (one per qubit),
+# under the synthetic study's circuit, recipe A and classical references, with the frozen structure detector.
+# Entry point: python -m src.real.cli <subcommand>. Code: src/real/. Docs: docs/power_and_real.md.
+# FROZEN once lock/real_lock.json exists. Sections marked (= ...) must equal the named config (checked by the selfcheck).
+study: real
+stage: main
+classical_dir: results/real_classical
+main_dir: results/real_main
+features_dir: data_real/features      # the derived 8-feature angles of every (task, seed); README in data_real/
+lock_path: lock/real_lock.json
+structure_config: configs/structure_main.yaml   # read only
+main_config: configs/main.yaml                  # read only
+power_config: configs/power_sweep.yaml          # read only: classical grids, frequency settings, the power sweep's results
+n_qubits: 8                                     # HARD RULE: n_features == n_qubits == 8 (asserted in code)
+n_features: 8
+
+external:                                       # the earlier experiment's stored embeddings, READ ONLY, never copied
+  repo_root: ..                                 # (about 228 MB in total, above the 50 MB copy limit)
+  embedder: sentence-transformers/all-mpnet-base-v2
+  embedding_dim: 768
+
+tasks:                                          # paths relative to external.repo_root
+  ag_business_scitech:
+    display_name: "AG News (Business vs Sci/Tech)"
+    source: round1
+    matrix: data/embeddings/sentence-transformers__all-mpnet-base-v2/ag_business_scitech_pool.npy
+    rows: data/embeddings/sentence-transformers__all-mpnet-base-v2/ag_business_scitech_pool_rows.parquet
+    summary: data/embeddings/sentence-transformers__all-mpnet-base-v2/ag_business_scitech_pool.embed.json
+    pool: data/processed/ag_business_scitech_pool.parquet
+  sst2:
+    display_name: "SST-2 (sentence sentiment)"
+    source: round1
+    matrix: data/embeddings/sentence-transformers__all-mpnet-base-v2/sst2_pool.npy
+    rows: data/embeddings/sentence-transformers__all-mpnet-base-v2/sst2_pool_rows.parquet
+    summary: data/embeddings/sentence-transformers__all-mpnet-base-v2/sst2_pool.embed.json
+    pool: data/processed/sst2_pool.parquet
+  enron_spam:
+    display_name: "Enron-Spam (Enron office email vs spam)"
+    source: round1
+    matrix: data/embeddings/sentence-transformers__all-mpnet-base-v2/enron_spam_pool.npy
+    rows: data/embeddings/sentence-transformers__all-mpnet-base-v2/enron_spam_pool_rows.parquet
+    summary: data/embeddings/sentence-transformers__all-mpnet-base-v2/enron_spam_pool.embed.json
+    pool: data/processed/enron_spam_pool.parquet
+  liar:
+    display_name: "LIAR (statement truthfulness)"
+    source: round1
+    matrix: data/embeddings/sentence-transformers__all-mpnet-base-v2/liar_pool.npy
+    rows: data/embeddings/sentence-transformers__all-mpnet-base-v2/liar_pool_rows.parquet
+    summary: data/embeddings/sentence-transformers__all-mpnet-base-v2/liar_pool.embed.json
+    pool: data/processed/liar_pool.parquet
+  cola:
+    display_name: "CoLA (grammatical acceptability)"
+    source: round2
+    matrix: data/round2/embeddings/sentence-transformers__all-mpnet-base-v2/cola_X.npy
+    rows: data/round2/embeddings/sentence-transformers__all-mpnet-base-v2/cola_rows.parquet
+    summary: data/round2/embeddings/sentence-transformers__all-mpnet-base-v2/cola.embed.json
+    groups: data/round2/processed/cola_splits.parquet
+  snli_ent_contra:
+    display_name: "SNLI (entailment vs contradiction)"
+    source: round2
+    matrix: data/round2/embeddings/sentence-transformers__all-mpnet-base-v2/snli_ent_contra_X.npy
+    rows: data/round2/embeddings/sentence-transformers__all-mpnet-base-v2/snli_ent_contra_rows.parquet
+    summary: data/round2/embeddings/sentence-transformers__all-mpnet-base-v2/snli_ent_contra.embed.json
+    groups: data/round2/processed/snli_ent_contra_splits.parquet     # group = premise
+  sarcasm_headlines:
+    display_name: "Sarcasm headlines (TheOnion vs HuffPost)"
+    source: round2
+    matrix: data/round2/embeddings/sentence-transformers__all-mpnet-base-v2/sarcasm_headlines_X.npy
+    rows: data/round2/embeddings/sentence-transformers__all-mpnet-base-v2/sarcasm_headlines_rows.parquet
+    summary: data/round2/embeddings/sentence-transformers__all-mpnet-base-v2/sarcasm_headlines.embed.json
+    groups: data/round2/processed/sarcasm_headlines_splits.parquet
+  qqp:
+    display_name: "QQP (duplicate question pairs)"
+    source: round2
+    matrix: data/round2/embeddings/sentence-transformers__all-mpnet-base-v2/qqp_X.npy
+    rows: data/round2/embeddings/sentence-transformers__all-mpnet-base-v2/qqp_rows.parquet
+    summary: data/round2/embeddings/sentence-transformers__all-mpnet-base-v2/qqp.embed.json
+    groups: data/round2/processed/qqp_splits.parquet                 # group = shared-question component
+  tweet_irony:
+    display_name: "TweetEval irony"
+    source: round2
+    matrix: data/round2/embeddings/sentence-transformers__all-mpnet-base-v2/tweet_irony_X.npy
+    rows: data/round2/embeddings/sentence-transformers__all-mpnet-base-v2/tweet_irony_rows.parquet
+    summary: data/round2/embeddings/sentence-transformers__all-mpnet-base-v2/tweet_irony.embed.json
+    groups: data/round2/processed/tweet_irony_splits.parquet
+
+split:                              # per (task, seed), stratified, exactly balanced, group-disjoint (src/real/features.py)
+  per_class: {train: 1500, val: 250, test: 500}    # = 3000 / 500 / 1000 in total, the synthetic study's sizes
+  fallback_ratio: [6, 1, 2]         # if the usable pool per class < 2250: the earlier experiment's 6:1:2 rule
+  split_seed_base: 7307
+
+seeds: [30, 31, 32]                 # each seed draws its own split; it also sets the circuit's initialization
+
+pipeline:                           # the earlier experiment's pca_angle rule, k = 8, fitted on the training split only
+  n_components: 8
+  svd_solver: full
+  angle_range: [0.0, 3.141592653589793]
+  clip: true                        # validation / test angles outside the training range are clipped
+
+detector:                           # (= structure_config) the frozen structure detector
+  C: 1.0
+  solver: newton-cholesky
+  lr_max_iter: 1000
+  folds: 5
+  fold_seed: 777
+  min_improvement: 0.003
+  se_multiplier: 2.0
+  max_steps: 6
+  max_order: 3
+
+native:                             # (= structure_config)
+  standardize: false
+
+freq:                               # (= power_config's freq_check: ks, C, solver, max_iter) native models of Part A2
+  ks: [1, 2, 3]
+  C: [0.1, 1.0, 10.0, 100.0]
+  solver: newton-cholesky
+  max_iter: 1000
+  max_columns: 2000                 # real tasks only (added 2026-11-27 after two crashes): a (k, setting) whose design
+                                    # matrix would have more columns is not fitted and is reported as skipped; a group of
+                                    # |g| features has (2k)^|g| columns (|g| = 6 at k = 3: 46656, about 17 GB for the
+                                    # newton-cholesky Hessian). 2000 keeps |g| <= 4 at k = 3 and |g| <= 5 at k = 2.
+
+classical:                          # (= power_config's classical = the main study's final grids)
+  lr_C: [0.001, 0.01, 0.1, 1.0, 10.0, 100.0, 1000.0]
+  svm_C: [0.1, 1.0, 10.0, 100.0, 1000.0, 10000.0, 100000.0]
+  svm_gamma: [0.003, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0]
+  svm_cache_mb: 500
+  svm_max_iter: -1
+  spline_degree: 3
+  spline_knots: 8
+  lr_max_iter: 10000
+  svm_fit_timeout_s: 120
+
+hgb:                                # (= structure_config's profile.hgb)
+  learning_rate: [0.05, 0.1, 0.2]
+  max_leaf_nodes: [15, 31]
+  max_iter: 300
+  random_state: 0
+
+circuit:                            # (= structure_config) 8 qubits, L = 2; the ladder supplies ring and complete
+  layers: 2
+  rung_new_pairs:
+    - []
+    - [[0, 1]]
+    - [[1, 2]]
+    - [[2, 3]]
+    - [[3, 4]]
+    - [[4, 5]]
+    - [[5, 6]]
+    - [[6, 7]]
+    - [[7, 0]]
+    - [[0, 2], [1, 3], [2, 4], [3, 5], [4, 6], [5, 7], [6, 0], [7, 1]]
+    - [[0, 3], [1, 4], [2, 5], [3, 6], [4, 7], [5, 0], [6, 1], [7, 2]]
+    - [[0, 4], [1, 5], [2, 6], [3, 7]]
+  expected_pair_counts: [0, 1, 2, 3, 4, 5, 6, 7, 8, 16, 24, 28]
+
+topologies:
+  ring_rung: 8                      # (= structure_config)
+  complete_rung: 11                 # (= structure_config)
+  mismatched_forbid_indirect: true  # (= structure_config)
+  mismatched_max_draws: 1000        # (= structure_config)
+  mismatched_seed: 20261127         # stream of the mismatched draws, one per (task, seed)
+
+capability:                         # (= structure_config) Meyer-Wallach of the ansatz alone
+  n_samples: 1000
+  seed: 27182
+
+train:                              # (= structure_config's recipe A)
+  lr: 0.05
+  batch_size: 32
+  max_epochs: 200
+  patience: 30
+  init_std: 0.1
+  init_seed_base: 0
+  init_seed_stride: 1000
+  n_inits: 1
+  eval_chunk: 1024
+
+vqc:
+  tasks: [ag_business_scitech, sst2, enron_spam, liar, cola, snli_ent_contra, sarcasm_headlines, qqp, tweet_irony]
+  topologies: [none, detected, mismatched, ring, complete]
+
+selection:                          # Part B3: first choice all 9 tasks; prune by interaction gap only if over the limit
+  max_hours: 3.0
+  workers: 4
+  projection_runs: results/structure_main/runs.jsonl   # mean seconds per run: 8 qubits, 3000 training points, recipe A, 4 workers
+
+analysis:
+  tolerance_min_points: 0.5
+  learnability_floor: 0.55          # flag only
+
+lock_text:                          # verbatim (user, 2026-11-27)
+  R1: "on every task where the detector finds no group in a majority of seeds, none's mean test accuracy is within tolerance of the best topology's mean."
+  R2: "on every task where it finds at least one group in a majority of seeds, detected's mean is within tolerance of the best topology's mean."
+  tolerance: "Tolerance = max(sample SD (ddof=1) of the best topology's test accuracies, 0.5 points)."
+
+selfcheck:
+  seed: 5858
+  orthonormal_tol: 1.0e-10
+  determinism_tol: 1.0e-10
+  leakage_tasks: 2
+  sim_circuits: 5
+  sim_tol: 1.0e-8
+
+report:
+  projection_workers: [1, 2, 4]
+
+hardware:                           # machine description; not part of the config hash
+  physical_cores: 2
+  logical_cpus: 4
+  default_workers: 4

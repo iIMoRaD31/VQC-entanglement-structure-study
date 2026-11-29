@@ -1,0 +1,629 @@
+{
+  "entries": {
+    "freq2_pair|freq": {
+      "kept_fraction": 0.9,
+      "margin": 0.12955977956851625,
+      "positive_fraction_after_margin": 0.5000594444444444,
+      "score_mean": -0.0007581955814568614,
+      "score_sd": 1.0003727407376053,
+      "tau": -0.0072956453492905235
+    },
+    "freq_none|freq": {
+      "kept_fraction": 0.9,
+      "margin": 0.09025276590343335,
+      "positive_fraction_after_margin": 0.4998033333333333,
+      "score_mean": -0.0004676442933452018,
+      "score_sd": 0.7072218138952668,
+      "tau": 0.0018747836586823791
+    },
+    "nonmono_pair|freq": {
+      "kept_fraction": 0.9,
+      "margin": 0.11625183580755812,
+      "positive_fraction_after_margin": 0.49998444444444445,
+      "score_mean": 0.0002897914477317176,
+      "score_sd": 0.9993444291625291,
+      "tau": -0.005655710249737354
+    },
+    "null_curved|null": {
+      "kept_fraction": 0.9,
+      "margin": 0.12818513096750267,
+      "positive_fraction_after_margin": 0.49999055555555555,
+      "score_mean": 0.0004816078948584976,
+      "score_sd": 0.9997630468944041,
+      "tau": 0.012224750183044001
+    },
+    "null_native|null": {
+      "kept_fraction": 0.9,
+      "margin": 0.13030305229489222,
+      "positive_fraction_after_margin": 0.5002622222222223,
+      "score_mean": -0.00022063737532899123,
+      "score_sd": 0.9999159271682699,
+      "tau": -0.0006020500658512557
+    },
+    "pair_02|w=0.10": {
+      "kept_fraction": 0.9,
+      "margin": 0.1294488843519484,
+      "positive_fraction_after_margin": 0.5000761111111112,
+      "score_mean": 0.0001361365646013607,
+      "score_sd": 1.000540701810435,
+      "tau": 0.0003773116770681706
+    },
+    "pair_02|w=0.25": {
+      "kept_fraction": 0.9,
+      "margin": 0.1291785302480339,
+      "positive_fraction_after_margin": 0.5000977777777778,
+      "score_mean": -7.393982138229611e-05,
+      "score_sd": 1.0003722007625697,
+      "tau": 0.00015766959605154063
+    },
+    "pair_02|w=0.50": {
+      "kept_fraction": 0.9,
+      "margin": 0.13021872629442435,
+      "positive_fraction_after_margin": 0.4998388888888889,
+      "score_mean": -0.00034068985872165864,
+      "score_sd": 1.0000891144859947,
+      "tau": 0.0002381429553138803
+    },
+    "rand_2|w=0.10": {
+      "kept_fraction": 0.9,
+      "margin": 0.13904787826711035,
+      "positive_fraction_after_margin": 0.5003761111111111,
+      "score_mean": -0.0009144025479531599,
+      "score_sd": 1.0002577670802837,
+      "tau": -0.00145725380451761
+    },
+    "rand_2|w=0.25": {
+      "kept_fraction": 0.9,
+      "margin": 0.1342281853093353,
+      "positive_fraction_after_margin": 0.5002544444444444,
+      "score_mean": -0.0010126522014542525,
+      "score_sd": 1.0001490394889165,
+      "tau": -0.0015641447657520624
+    },
+    "rand_2|w=0.50": {
+      "kept_fraction": 0.9,
+      "margin": 0.12982229808513399,
+      "positive_fraction_after_margin": 0.50011,
+      "score_mean": -0.0010784449241025022,
+      "score_sd": 0.9999905571005989,
+      "tau": -0.001583097968207825
+    },
+    "rand_4|w=0.10": {
+      "kept_fraction": 0.9,
+      "margin": 0.13179509074156626,
+      "positive_fraction_after_margin": 0.49994944444444445,
+      "score_mean": 0.0006723181199441165,
+      "score_sd": 1.0008952332157932,
+      "tau": 0.0010471914176204897
+    },
+    "rand_4|w=0.25": {
+      "kept_fraction": 0.9,
+      "margin": 0.12913505556578006,
+      "positive_fraction_after_margin": 0.4998938888888889,
+      "score_mean": 0.0007036782520839513,
+      "score_sd": 1.0006003738457558,
+      "tau": 0.0008536554297084165
+    },
+    "rand_4|w=0.50": {
+      "kept_fraction": 0.9,
+      "margin": 0.12410481488090874,
+      "positive_fraction_after_margin": 0.49988444444444446,
+      "score_mean": 0.0007017432539115147,
+      "score_sd": 1.00010370959784,
+      "tau": 0.00017807320392426718
+    },
+    "rand_7|w=0.10": {
+      "kept_fraction": 0.9,
+      "margin": 0.20317646592338298,
+      "positive_fraction_after_margin": 0.5000472222222222,
+      "score_mean": -0.0005389065658562816,
+      "score_sd": 1.000034302959704,
+      "tau": -0.0017456700013465942
+    },
+    "rand_7|w=0.25": {
+      "kept_fraction": 0.9,
+      "margin": 0.16947315990751124,
+      "positive_fraction_after_margin": 0.4998238888888889,
+      "score_mean": -0.0005004624356645079,
+      "score_sd": 0.9999410881384798,
+      "tau": -0.000585771073176311
+    },
+    "rand_7|w=0.50": {
+      "kept_fraction": 0.9,
+      "margin": 0.1376868799598717,
+      "positive_fraction_after_margin": 0.4998772222222222,
+      "score_mean": -0.00042066124667011594,
+      "score_sd": 0.9998059423598085,
+      "tau": -0.000990835764231257
+    },
+    "raw_pair|freq": {
+      "kept_fraction": 0.9,
+      "margin": 0.12447170917744171,
+      "positive_fraction_after_margin": 0.50021,
+      "score_mean": 0.00027330956059064054,
+      "score_sd": 1.0001858349462598,
+      "tau": -0.012296142956072773
+    },
+    "raw_triple|freq": {
+      "kept_fraction": 0.9,
+      "margin": 0.11581501041489585,
+      "positive_fraction_after_margin": 0.49992055555555553,
+      "score_mean": -0.00025925937404452356,
+      "score_sd": 1.0000588935663035,
+      "tau": 0.004576086461232212
+    },
+    "two_groups|freq": {
+      "kept_fraction": 0.9,
+      "margin": 0.12434157369621748,
+      "positive_fraction_after_margin": 0.5003261111111111,
+      "score_mean": -0.00025953008025885024,
+      "score_sd": 1.0002017274387756,
+      "tau": -0.02461112598024684
+    }
+  },
+  "signature": {
+    "data": {
+      "margin_quantile": 0.1,
+      "reference_chunk": 250000,
+      "reference_seed": 2718,
+      "reference_size": 2000000
+    },
+    "family": {
+      "freq2_pair": "freq",
+      "freq_none": "freq",
+      "nonmono_pair": "freq",
+      "null_curved": "null",
+      "null_native": "null",
+      "pair_02": "interaction",
+      "rand_2": "interaction",
+      "rand_4": "interaction",
+      "rand_7": "interaction",
+      "raw_pair": "freq",
+      "raw_triple": "freq",
+      "two_groups": "freq"
+    },
+    "freq_share": 0.5,
+    "n": 8,
+    "shares": [
+      0.5,
+      0.25,
+      0.1
+    ],
+    "specs": {
+      "freq2_pair": {
+        "additive": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "additive_shapes": [
+          "x2",
+          "cos2x",
+          "exp_half",
+          "x",
+          "abs_h",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "cos2x",
+            "cos2x"
+          ]
+        ],
+        "groups": [
+          [
+            2,
+            5
+          ]
+        ],
+        "kind": "freq",
+        "name": "freq2_pair",
+        "signature": [
+          2
+        ],
+        "weights": [
+          1.289449498448833,
+          -1.109098988951398,
+          1.104361840896794,
+          -0.6109739630125341,
+          -1.2625773792731168,
+          -0.8541558753803317
+        ]
+      },
+      "freq_none": {
+        "additive": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "additive_shapes": [
+          "x2",
+          "cos2x",
+          "h2",
+          "exp_half",
+          "x",
+          "cos3",
+          "abs_h",
+          "x_plus_h2"
+        ],
+        "factors": [],
+        "groups": [],
+        "kind": "freq",
+        "name": "freq_none",
+        "signature": [],
+        "weights": [
+          0.8072464195350659,
+          -0.9419410241264472,
+          0.695940620603338,
+          -0.6448443744325251,
+          -0.7496923312688014,
+          -1.0226222915385321,
+          -0.8074485827339324,
+          -1.0663659599094375
+        ]
+      },
+      "nonmono_pair": {
+        "additive": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "additive_shapes": [
+          "x2",
+          "h2",
+          "x",
+          "cos3",
+          "abs_h",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "h2",
+            "h"
+          ]
+        ],
+        "groups": [
+          [
+            1,
+            3
+          ]
+        ],
+        "kind": "freq",
+        "name": "nonmono_pair",
+        "signature": [
+          2
+        ],
+        "weights": [
+          1.3971927867418845,
+          0.7659822187732452,
+          -1.2600958861170821,
+          1.2476230524274359,
+          -1.434926990186061,
+          -0.8963764129380408
+        ]
+      },
+      "null_curved": {
+        "additive": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "additive_shapes": [
+          "x2",
+          "cos2x",
+          "h2",
+          "exp_half",
+          "x",
+          "cos3",
+          "abs_h",
+          "x_plus_h2"
+        ],
+        "factors": [],
+        "groups": [],
+        "kind": "null_curved",
+        "name": "null_curved",
+        "signature": [],
+        "weights": [
+          -1.2514452122871078,
+          1.219869456324517,
+          -1.0532931465661997,
+          0.8195274859481004,
+          1.3748983467909162,
+          -0.6275880536817963,
+          -0.9514421538421136,
+          0.5541711721652436
+        ]
+      },
+      "null_native": {
+        "additive": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "groups": [],
+        "kind": "null_native",
+        "name": "null_native",
+        "signature": [],
+        "weights": [
+          -0.9196365496594153,
+          -1.447499438760766,
+          -0.761483123356338,
+          1.3628779296926419,
+          -0.6495072920093127,
+          -0.5946548152860999,
+          1.4462651540326577,
+          1.2000083976492557
+        ]
+      },
+      "pair_02": {
+        "additive": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "groups": [
+          [
+            0,
+            2
+          ]
+        ],
+        "kind": "placement",
+        "name": "pair_02",
+        "signature": [
+          2
+        ],
+        "weights": [
+          1.2964864540849792,
+          0.9261894679397863,
+          1.233456439547001,
+          -1.0134198661847178,
+          1.1169038378882683,
+          1.1467216272191498
+        ]
+      },
+      "rand_2": {
+        "additive": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "groups": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        "kind": "random",
+        "name": "rand_2",
+        "signature": [
+          2,
+          2
+        ],
+        "weights": [
+          -0.6824217558329763,
+          0.5295830989535512,
+          -1.2525304866466573,
+          -0.5708095270841343
+        ]
+      },
+      "rand_4": {
+        "additive": [
+          0,
+          1,
+          5,
+          6,
+          7
+        ],
+        "groups": [
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "kind": "random",
+        "name": "rand_4",
+        "signature": [
+          3
+        ],
+        "weights": [
+          0.7668251262116733,
+          1.1110922595810075,
+          -0.8653920861264242,
+          1.3449074787824034,
+          0.5037628107547186
+        ]
+      },
+      "rand_7": {
+        "additive": [
+          6
+        ],
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "kind": "random",
+        "name": "rand_7",
+        "signature": [
+          3,
+          2,
+          2
+        ],
+        "weights": [
+          -1.1421979411070418
+        ]
+      },
+      "raw_pair": {
+        "additive": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "additive_shapes": [
+          "x2",
+          "h2",
+          "exp_half",
+          "cos3",
+          "abs_h",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "h",
+            "h"
+          ]
+        ],
+        "groups": [
+          [
+            1,
+            4
+          ]
+        ],
+        "kind": "freq",
+        "name": "raw_pair",
+        "signature": [
+          2
+        ],
+        "weights": [
+          -0.821862042955869,
+          0.5466903185676306,
+          1.471733797586356,
+          -0.6352316679432894,
+          1.0794073227267809,
+          1.4293824762723775
+        ]
+      },
+      "raw_triple": {
+        "additive": [
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "additive_shapes": [
+          "cos2x",
+          "h2",
+          "x",
+          "cos3",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "h",
+            "h",
+            "h"
+          ]
+        ],
+        "groups": [
+          [
+            0,
+            3,
+            6
+          ]
+        ],
+        "kind": "freq",
+        "name": "raw_triple",
+        "signature": [
+          3
+        ],
+        "weights": [
+          -0.8993658416129071,
+          -1.1405001770827887,
+          -0.8921243856213313,
+          -0.6358016420621101,
+          1.018603986587964
+        ]
+      },
+      "two_groups": {
+        "additive": [
+          2,
+          3,
+          7
+        ],
+        "additive_shapes": [
+          "h2",
+          "exp_half",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "h",
+            "h"
+          ],
+          [
+            "h",
+            "h",
+            "h"
+          ]
+        ],
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ],
+        "kind": "freq",
+        "name": "two_groups",
+        "signature": [
+          3,
+          2
+        ],
+        "weights": [
+          1.3677273183251522,
+          1.3326346542756062,
+          1.4170984682464862
+        ]
+      }
+    }
+  },
+  "signature_hash": "5ac31bee4f3146ba6d49d60bebf216410e114e487d960295ca2197471dc24b65"
+}

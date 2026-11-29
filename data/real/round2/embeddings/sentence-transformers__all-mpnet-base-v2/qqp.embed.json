@@ -1,0 +1,22 @@
+{
+  "task": "qqp",
+  "shape": [
+    9000,
+    768
+  ],
+  "dtype": "float32",
+  "norm_min": 0.9999998211860657,
+  "norm_mean": 1.0,
+  "norm_max": 1.0000001192092896,
+  "rows_per_split": {
+    "train": 6000,
+    "val": 1000,
+    "test": 2000
+  },
+  "parts_embedded_this_run": 9,
+  "recheck_max_abs_diff": 6.146728992462158e-08,
+  "splits_sha256": "0977917494f174fe2bed9b1870fca74bc674aa921e236abfa52d82bd115fc779",
+  "embedder": "sentence-transformers/all-mpnet-base-v2",
+  "max_seq_length": 128,
+  "chunk_size": 1024
+}

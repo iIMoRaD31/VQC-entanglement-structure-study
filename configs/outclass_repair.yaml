@@ -1,0 +1,24 @@
+# Out-of-class study, REPAIR block (robustness, not a locked prediction). Prepared; run only when the user asks:
+#   python -m src.outclass.cli repair --workers 4
+# It reruns every topology of the tasks where O1 or O2 fails (per-task conditions, from the complete main run) with
+# n_inits 3: three initializations per run, the one with the lowest validation loss kept (src.vqc.train_selected,
+# the rule of the earlier multi-initialization runs; initialization 0 equals the main run). Purpose: separate an
+# optimization failure from a representability limit.
+# This file holds only what differs from main_config; every other section is main_config's, so the data, the
+# frozen detections, the lists and the rest of the recipe cannot drift (src/outclass/config.py builds the result).
+study: outclass
+stage: repair
+main_config: configs/outclass_main.yaml
+results_dir: results/outclass_repair
+
+train_override:
+  n_inits: 3
+
+repair:
+  task_rule: o1_or_o2_fails        # the tasks of tasks.interaction whose O1 or O2 condition fails in the main run
+  # `repair --tasks a,b` overrides the rule (recorded in every run line and in the report)
+
+hardware:                           # machine description; not part of the config hash
+  physical_cores: 2
+  logical_cpus: 4
+  default_workers: 4

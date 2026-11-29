@@ -1,0 +1,126 @@
+# Power study (classical only, no VQC): Part A1, the detector power sweep, and Part A2, the frequency headroom check.
+# Entry point: python -m src.power.cli <subcommand>. Code: src/power/. Docs: docs/power_and_real.md.
+# Refuses to run unless lock/power_lock.json exists and matches this file. FROZEN once the lock exists.
+# Every number the code uses lives here. Sections marked (= ...) must equal the named config (checked by the selfcheck).
+study: power
+stage: main
+results_dir: results/power
+lock_path: lock/power_lock.json
+structure_config: configs/structure_main.yaml   # read only: the interaction tasks' specs, the data machinery, the detector
+main_config: configs/main.yaml                  # read only: the final classical grids of the main study
+n_qubits: 8                                     # 8 features x_i ~ U[0, pi]
+
+tasks:
+  interaction: [pair_02, rand_2, rand_4, rand_7]   # the structure study's definitions (groups, additive weights)
+  null_tasks: [null_native, null_curved]           # no interaction: s = A (the key cannot be "null": YAML reads it as None)
+# null_curved: feature i gets shape i (src/power/shapes.py), standardized to mean 0, variance 1 under U[0, pi]:
+#   x^2, cos 2x, (x - pi/2)^2, exp(x/2), x, cos^3 x, |x - pi/2|, x + 0.25 (x - pi/2)^2
+null_curved_shapes: [x2, cos2x, h2, exp_half, x, cos3, abs_h, x_plus_h2]
+
+data:                               # (= structure_config's data section) labels, margin, draw streams
+  reference_seed: 2718
+  reference_size: 2000000
+  reference_chunk: 250000
+  margin_quantile: 0.10             # the existing 10% margin, applied before the label noise
+  n_train: 3000                     # one training draw per (task, seed, w, p); smaller n_train are its prefixes
+  n_val: 500
+  n_test: 1000
+  exact_class_balance: true
+  draw_chunk: 20000
+  split_seed_base: 9101
+flip_seed_base: 6161                # label-flip stream per (seed, task, split); the same uniforms for every p
+
+sweep:
+  n_train: [200, 500, 1000, 3000]
+  flip_p: [0.0, 0.10, 0.20, 0.30]   # independent label flips in train and test
+  shares: [0.50, 0.25, 0.10]        # w, interaction tasks only: s = sqrt(1 - w) A + sqrt(w) I
+  seeds: [20, 21, 22]
+
+detector:                           # (= structure_config) the frozen structure detector; never retuned
+  C: 1.0
+  solver: newton-cholesky
+  lr_max_iter: 1000
+  folds: 5
+  fold_seed: 777
+  min_improvement: 0.003
+  se_multiplier: 2.0
+  max_steps: 6
+  max_order: 3
+
+native:                             # (= structure_config)
+  standardize: false
+
+models:                             # native models (a) additive, (b) + detected groups, (c) + true groups, per detection:
+  C: 1.0                            # the detector's own model (C, solver, max_iter); fitted on the training prefix,
+  solver: newton-cholesky           # scored on the 1000 test points (no validation split in the sweep)
+  max_iter: 1000
+
+freq_check:                         # Part A2
+  seeds: [20, 21, 22]
+  share: 0.5                        # s = sqrt(0.5) A + sqrt(0.5) I, A as in null_curved over the features outside the groups
+  n_train: 3000
+  n_val: 500
+  n_test: 1000
+  tasks:                            # groups: [[feature, factor shape], ...]; I = sum_g Z_g / sqrt(#groups), Z_g standardized
+    freq_none: []                                                   # I = 0
+    raw_pair: [[[1, h], [4, h]]]                                    # h(x1) h(x4), h(x) = x - pi/2
+    freq2_pair: [[[2, cos2x], [5, cos2x]]]                          # cos(2 x2) cos(2 x5)
+    raw_triple: [[[0, h], [3, h], [6, h]]]                          # h(x0) h(x3) h(x6)
+    two_groups: [[[0, h], [1, h]], [[4, h], [5, h], [6, h]]]        # h(x0) h(x1) and h(x4) h(x5) h(x6)
+    nonmono_pair: [[[1, h2], [3, h]]]                               # h(x1)^2 h(x3)
+  ks: [1, 2, 3]                     # frequencies j = 1..k per feature: cos jx, sin jx, centred on the training means
+  C: [0.1, 1.0, 10.0, 100.0]        # L2 logistic regression, chosen on the validation split
+  solver: newton-cholesky
+  max_iter: 1000
+
+classical:                          # (= main_config's classical, these keys) RBF-SVM reference of the frequency check
+  lr_C: [0.001, 0.01, 0.1, 1.0, 10.0, 100.0, 1000.0]
+  svm_C: [0.1, 1.0, 10.0, 100.0, 1000.0, 10000.0, 100000.0]
+  svm_gamma: [0.003, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0]
+  svm_cache_mb: 500
+  svm_max_iter: -1
+  spline_degree: 3
+  spline_knots: 8
+  lr_max_iter: 10000
+  svm_fit_timeout_s: 120
+
+hgb:                                # (= structure_config's profile.hgb) gradient-boosting reference
+  learning_rate: [0.05, 0.1, 0.2]
+  max_leaf_nodes: [15, 31]
+  max_iter: 300
+  random_state: 0
+
+analysis:
+  reliable_min_exact: 9             # "reliably detected": exact recovery in >= 9 of the 12 (task, seed) cells
+  d1: {n_train: 3000, p: 0.0, w: 0.5, min_exact: 11}
+  d2: {max_cells: 9}                # of the 96 null-task cells
+  f1: {task: freq2_pair, min_points: 2.0}
+  f2: {tasks: [freq_none, raw_pair, raw_triple, two_groups, nonmono_pair], max_points: 3.0}
+
+lock_text:                          # the locked predictions, verbatim (user, 2026-11-27)
+  D1: "at n = 3000, p = 0, w = 0.5 the detector recovers the exact structure in at least 11 of 12 (task, seed) cells."
+  D2: "across all 96 null-task cells at most 9 accept any term."
+  F1: "on freq2_pair the headroom is at least 2.0 points."
+  F2: "on freq_none, raw_pair, raw_triple, two_groups and nonmono_pair the headroom is at most 3.0 points."
+
+selfcheck:
+  seed: 4747
+  data_seeds: [10, 20]              # w = 0.5, p = 0 must reproduce the structure study's data on these seeds
+  flip_sd: 4.0                      # flip rate within this many binomial SDs of p
+  detector_task: rand_5             # the detector must give the structure study's stored result here
+  detector_seed: 10
+  detector_store: results/structure_pilot/detector_check.jsonl
+  detector_tol: 1.0e-9
+  shape_sample: 400000
+  mean_tol: 0.01
+  var_tol: 0.02
+  corr_tol: 0.01
+  balance_tol: 0.02
+
+report:
+  projection_workers: [1, 2, 4]
+
+hardware:                           # machine description; not part of the config hash
+  physical_cores: 2
+  logical_cpus: 4
+  default_workers: 4

@@ -1,0 +1,22 @@
+{
+  "task": "cola",
+  "shape": [
+    5652,
+    768
+  ],
+  "dtype": "float32",
+  "norm_min": 0.9999998211860657,
+  "norm_mean": 1.0,
+  "norm_max": 1.0000001192092896,
+  "rows_per_split": {
+    "train": 3768,
+    "val": 628,
+    "test": 1256
+  },
+  "parts_embedded_this_run": 6,
+  "recheck_max_abs_diff": 7.450580596923828e-08,
+  "splits_sha256": "ad3a30afec2c364a21456ed63eb2044ea552a471cb1dc3c9ee8e575ed0605787",
+  "embedder": "sentence-transformers/all-mpnet-base-v2",
+  "max_seq_length": 128,
+  "chunk_size": 1024
+}

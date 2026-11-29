@@ -1,0 +1,9 @@
+task,seed,model,param,side,selected_value,inward_value,val_acc_selected,val_acc_inward,diff_points,classification
+int_8,0,svm,gamma,high,3.0,1.0,0.616,0.584,3.2,true edge
+int_8,1,lr,C,low,0.001,0.01,0.502,0.5,0.2,tie-driven
+int_8,1,additive,C,low,0.001,0.01,0.51,0.504,0.6,true edge
+int_8,2,lr,C,low,0.001,0.01,0.498,0.496,0.2,tie-driven
+int_8,2,additive,C,high,1000.0,100.0,0.514,0.512,0.2,tie-driven
+int_8,3,svm,gamma,high,3.0,1.0,0.588,0.56,2.8,true edge
+int_8,3,additive,C,low,0.001,0.01,0.504,0.496,0.8,true edge
+int_8,4,svm,gamma,high,3.0,1.0,0.558,0.544,1.4,true edge

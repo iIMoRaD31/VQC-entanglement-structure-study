@@ -1,0 +1,977 @@
+{
+  "P1": {
+    "passed": true,
+    "rows": [
+      {
+        "best": "oracle",
+        "mismatched_gain_points": -0.10000000000000009,
+        "mismatched_ok": true,
+        "oracle_within_best": true,
+        "passed": true,
+        "task": "pair_01",
+        "tolerance_points": 0.5
+      },
+      {
+        "best": "oracle",
+        "chain_gain_points": -0.06666666666667043,
+        "chain_ok": true,
+        "mismatched_gain_points": -0.30000000000000027,
+        "mismatched_ok": true,
+        "oracle_within_best": true,
+        "passed": true,
+        "task": "pair_67",
+        "tolerance_points": 0.5
+      },
+      {
+        "best": "oracle",
+        "chain_gain_points": 0.13333333333334085,
+        "chain_ok": true,
+        "mismatched_gain_points": -0.10000000000000009,
+        "mismatched_ok": true,
+        "oracle_within_best": true,
+        "passed": true,
+        "task": "pair_02",
+        "tolerance_points": 0.5
+      },
+      {
+        "best": "oracle",
+        "chain_gain_points": -0.6666666666666488,
+        "chain_ok": true,
+        "mismatched_gain_points": -0.5333333333333301,
+        "mismatched_ok": true,
+        "oracle_within_best": true,
+        "passed": true,
+        "task": "pair_05",
+        "tolerance_points": 0.5
+      }
+    ]
+  },
+  "P2": {
+    "count": 12,
+    "of": 12,
+    "passed": true,
+    "rows": [
+      {
+        "holds": true,
+        "oracle_minus_complete_points": 13.233333333333341,
+        "oracle_minus_ring_points": 6.633333333333324,
+        "task": "pair_01"
+      },
+      {
+        "holds": true,
+        "oracle_minus_complete_points": 11.93333333333334,
+        "oracle_minus_ring_points": 10.133333333333328,
+        "task": "pair_67"
+      },
+      {
+        "holds": true,
+        "oracle_minus_complete_points": 18.666666666666664,
+        "oracle_minus_ring_points": 11.16666666666667,
+        "task": "pair_02"
+      },
+      {
+        "holds": true,
+        "oracle_minus_complete_points": 9.899999999999986,
+        "oracle_minus_ring_points": 13.166666666666671,
+        "task": "pair_05"
+      },
+      {
+        "holds": true,
+        "oracle_minus_complete_points": 16.166666666666664,
+        "oracle_minus_ring_points": 11.26666666666667,
+        "task": "rand_1"
+      },
+      {
+        "holds": true,
+        "oracle_minus_complete_points": 14.933333333333332,
+        "oracle_minus_ring_points": 19.666666666666664,
+        "task": "rand_2"
+      },
+      {
+        "holds": true,
+        "oracle_minus_complete_points": 13.83333333333333,
+        "oracle_minus_ring_points": 15.833333333333332,
+        "task": "rand_3"
+      },
+      {
+        "holds": true,
+        "oracle_minus_complete_points": 17.499999999999993,
+        "oracle_minus_ring_points": 16.299999999999994,
+        "task": "rand_4"
+      },
+      {
+        "holds": true,
+        "oracle_minus_complete_points": 17.899999999999995,
+        "oracle_minus_ring_points": 20.133333333333336,
+        "task": "rand_5"
+      },
+      {
+        "holds": true,
+        "oracle_minus_complete_points": 20.466666666666665,
+        "oracle_minus_ring_points": 12.2,
+        "task": "rand_6"
+      },
+      {
+        "holds": true,
+        "oracle_minus_complete_points": 16.033333333333346,
+        "oracle_minus_ring_points": 16.066666666666674,
+        "task": "rand_7"
+      },
+      {
+        "holds": true,
+        "oracle_minus_complete_points": 17.933333333333344,
+        "oracle_minus_ring_points": 13.3,
+        "task": "rand_8"
+      }
+    ]
+  },
+  "P3": {
+    "exact": 36,
+    "of": 36,
+    "passed": true,
+    "rate": 1.0
+  },
+  "P4": {
+    "above": 12,
+    "of": 12,
+    "passed": true,
+    "rows": [
+      {
+        "above": true,
+        "detected_minus_oracle_points": 0.0,
+        "task": "pair_01",
+        "tolerance_points": 0.5,
+        "within": true
+      },
+      {
+        "above": true,
+        "detected_minus_oracle_points": 0.0,
+        "task": "pair_67",
+        "tolerance_points": 0.5,
+        "within": true
+      },
+      {
+        "above": true,
+        "detected_minus_oracle_points": 0.0,
+        "task": "pair_02",
+        "tolerance_points": 0.5,
+        "within": true
+      },
+      {
+        "above": true,
+        "detected_minus_oracle_points": 0.0,
+        "task": "pair_05",
+        "tolerance_points": 0.5,
+        "within": true
+      },
+      {
+        "above": true,
+        "detected_minus_oracle_points": 0.0,
+        "task": "rand_1",
+        "tolerance_points": 0.5,
+        "within": true
+      },
+      {
+        "above": true,
+        "detected_minus_oracle_points": 0.0,
+        "task": "rand_2",
+        "tolerance_points": 0.5,
+        "within": true
+      },
+      {
+        "above": true,
+        "detected_minus_oracle_points": 0.0,
+        "task": "rand_3",
+        "tolerance_points": 0.5,
+        "within": true
+      },
+      {
+        "above": true,
+        "detected_minus_oracle_points": 0.0,
+        "task": "rand_4",
+        "tolerance_points": 0.5,
+        "within": true
+      },
+      {
+        "above": true,
+        "detected_minus_oracle_points": 0.0,
+        "task": "rand_5",
+        "tolerance_points": 0.5,
+        "within": true
+      },
+      {
+        "above": true,
+        "detected_minus_oracle_points": 0.0,
+        "task": "rand_6",
+        "tolerance_points": 0.5,
+        "within": true
+      },
+      {
+        "above": true,
+        "detected_minus_oracle_points": 0.0,
+        "task": "rand_7",
+        "tolerance_points": 0.5,
+        "within": true
+      },
+      {
+        "above": true,
+        "detected_minus_oracle_points": 0.0,
+        "task": "rand_8",
+        "tolerance_points": 0.5,
+        "within": true
+      }
+    ],
+    "within": 12
+  },
+  "accuracies": {
+    "pair_01": {
+      "chain_same_count": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "complete": {
+        "10": 0.865,
+        "11": 0.863,
+        "12": 0.875
+      },
+      "detected": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "mismatched": {
+        "10": 0.783,
+        "11": 0.788,
+        "12": 0.747
+      },
+      "none": {
+        "10": 0.778,
+        "11": 0.794,
+        "12": 0.749
+      },
+      "oracle": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "ring": {
+        "10": 0.938,
+        "11": 0.927,
+        "12": 0.936
+      }
+    },
+    "pair_02": {
+      "chain_same_count": {
+        "10": 0.778,
+        "11": 0.761,
+        "12": 0.755
+      },
+      "complete": {
+        "10": 0.772,
+        "11": 0.843,
+        "12": 0.825
+      },
+      "detected": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "mismatched": {
+        "10": 0.777,
+        "11": 0.754,
+        "12": 0.756
+      },
+      "none": {
+        "10": 0.775,
+        "11": 0.755,
+        "12": 0.76
+      },
+      "oracle": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "ring": {
+        "10": 0.852,
+        "11": 0.88,
+        "12": 0.933
+      }
+    },
+    "pair_05": {
+      "chain_same_count": {
+        "10": 0.777,
+        "11": 0.75,
+        "12": 0.769
+      },
+      "complete": {
+        "10": 0.915,
+        "11": 0.889,
+        "12": 0.899
+      },
+      "detected": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "mismatched": {
+        "10": 0.768,
+        "11": 0.753,
+        "12": 0.779
+      },
+      "none": {
+        "10": 0.78,
+        "11": 0.756,
+        "12": 0.78
+      },
+      "oracle": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "ring": {
+        "10": 0.861,
+        "11": 0.856,
+        "12": 0.888
+      }
+    },
+    "pair_67": {
+      "chain_same_count": {
+        "10": 0.776,
+        "11": 0.777,
+        "12": 0.766
+      },
+      "complete": {
+        "10": 0.864,
+        "11": 0.902,
+        "12": 0.876
+      },
+      "detected": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "mismatched": {
+        "10": 0.777,
+        "11": 0.777,
+        "12": 0.758
+      },
+      "none": {
+        "10": 0.777,
+        "11": 0.781,
+        "12": 0.763
+      },
+      "oracle": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "ring": {
+        "10": 0.956,
+        "11": 0.862,
+        "12": 0.878
+      }
+    },
+    "rand_1": {
+      "chain_same_count": {
+        "10": 0.759,
+        "11": 0.785,
+        "12": 0.76
+      },
+      "complete": {
+        "10": 0.846,
+        "11": 0.851,
+        "12": 0.818
+      },
+      "detected": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "mismatched": {
+        "10": 0.757,
+        "11": 0.783,
+        "12": 0.755
+      },
+      "none": {
+        "10": 0.755,
+        "11": 0.785,
+        "12": 0.757
+      },
+      "oracle": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "ring": {
+        "10": 0.881,
+        "11": 0.902,
+        "12": 0.879
+      }
+    },
+    "rand_2": {
+      "chain_same_count": {
+        "10": 0.767,
+        "11": 0.774,
+        "12": 0.781
+      },
+      "complete": {
+        "10": 0.781,
+        "11": 0.895,
+        "12": 0.876
+      },
+      "detected": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "mismatched": {
+        "10": 0.753,
+        "11": 0.769,
+        "12": 0.787
+      },
+      "none": {
+        "10": 0.77,
+        "11": 0.769,
+        "12": 0.78
+      },
+      "oracle": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "ring": {
+        "10": 0.788,
+        "11": 0.756,
+        "12": 0.866
+      }
+    },
+    "rand_3": {
+      "chain_same_count": {
+        "10": 0.836,
+        "11": 0.82,
+        "12": 0.834
+      },
+      "complete": {
+        "10": 0.859,
+        "11": 0.837,
+        "12": 0.889
+      },
+      "detected": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "mismatched": {
+        "10": 0.798,
+        "11": 0.773,
+        "12": 0.8
+      },
+      "none": {
+        "10": 0.8,
+        "11": 0.768,
+        "12": 0.804
+      },
+      "oracle": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "ring": {
+        "10": 0.845,
+        "11": 0.827,
+        "12": 0.853
+      }
+    },
+    "rand_4": {
+      "chain_same_count": {
+        "10": 0.798,
+        "11": 0.779,
+        "12": 0.774
+      },
+      "complete": {
+        "10": 0.817,
+        "11": 0.802,
+        "12": 0.856
+      },
+      "detected": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "mismatched": {
+        "10": 0.799,
+        "11": 0.779,
+        "12": 0.782
+      },
+      "none": {
+        "10": 0.799,
+        "11": 0.78,
+        "12": 0.772
+      },
+      "oracle": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "ring": {
+        "10": 0.848,
+        "11": 0.925,
+        "12": 0.738
+      }
+    },
+    "rand_5": {
+      "chain_same_count": {
+        "10": 0.779,
+        "11": 0.755,
+        "12": 0.771
+      },
+      "complete": {
+        "10": 0.864,
+        "11": 0.79,
+        "12": 0.809
+      },
+      "detected": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "mismatched": {
+        "10": 0.799,
+        "11": 0.775,
+        "12": 0.78
+      },
+      "none": {
+        "10": 0.792,
+        "11": 0.771,
+        "12": 0.777
+      },
+      "oracle": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "ring": {
+        "10": 0.799,
+        "11": 0.765,
+        "12": 0.832
+      }
+    },
+    "rand_6": {
+      "chain_same_count": {
+        "10": 0.87,
+        "11": 0.858,
+        "12": 0.85
+      },
+      "complete": {
+        "10": 0.836,
+        "11": 0.796,
+        "12": 0.754
+      },
+      "detected": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "mismatched": {
+        "10": 0.794,
+        "11": 0.779,
+        "12": 0.774
+      },
+      "none": {
+        "10": 0.797,
+        "11": 0.776,
+        "12": 0.777
+      },
+      "oracle": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "ring": {
+        "10": 0.877,
+        "11": 0.877,
+        "12": 0.88
+      }
+    },
+    "rand_7": {
+      "chain_same_count": {
+        "10": 0.878,
+        "11": 0.873,
+        "12": 0.871
+      },
+      "complete": {
+        "10": 0.849,
+        "11": 0.83,
+        "12": 0.84
+      },
+      "detected": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "mismatched": {
+        "10": 0.821,
+        "11": 0.809,
+        "12": 0.79
+      },
+      "none": {
+        "10": 0.83,
+        "11": 0.816,
+        "12": 0.813
+      },
+      "oracle": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "ring": {
+        "10": 0.844,
+        "11": 0.834,
+        "12": 0.84
+      }
+    },
+    "rand_8": {
+      "chain_same_count": {
+        "10": 0.878,
+        "11": 0.863,
+        "12": 0.899
+      },
+      "complete": {
+        "10": 0.82,
+        "11": 0.793,
+        "12": 0.849
+      },
+      "detected": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "mismatched": {
+        "10": 0.759,
+        "11": 0.771,
+        "12": 0.798
+      },
+      "none": {
+        "10": 0.759,
+        "11": 0.766,
+        "12": 0.798
+      },
+      "oracle": {
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0
+      },
+      "ring": {
+        "10": 0.875,
+        "11": 0.836,
+        "12": 0.89
+      }
+    }
+  },
+  "repair": {},
+  "spearman": {
+    "pair_01": 0.49999999999999994,
+    "pair_02": 0.7142857142857143,
+    "pair_05": 0.6,
+    "pair_67": 0.5428571428571429,
+    "rand_1": 0.7142857142857143,
+    "rand_2": 0.3142857142857143,
+    "rand_3": 0.3142857142857143,
+    "rand_4": 0.3188740696088466,
+    "rand_5": 0.3714285714285715,
+    "rand_6": 0.4285714285714286,
+    "rand_7": 0.4285714285714286,
+    "rand_8": 0.4285714285714286
+  },
+  "stats": {
+    "pair_01": {
+      "best": "oracle",
+      "best_mean": 1.0,
+      "best_sd": 0.0,
+      "means": {
+        "chain_same_count": 1.0,
+        "complete": 0.8676666666666666,
+        "detected": 1.0,
+        "mismatched": 0.7726666666666667,
+        "none": 0.7736666666666667,
+        "oracle": 1.0,
+        "ring": 0.9336666666666668
+      },
+      "sds": {
+        "chain_same_count": 0.0,
+        "complete": 0.006429100507328643,
+        "detected": 0.0,
+        "mismatched": 0.02236813209307684,
+        "none": 0.022810816147900852,
+        "oracle": 0.0,
+        "ring": 0.005859465277082279
+      },
+      "tolerance": 0.005
+    },
+    "pair_02": {
+      "best": "oracle",
+      "best_mean": 1.0,
+      "best_sd": 0.0,
+      "means": {
+        "chain_same_count": 0.7646666666666667,
+        "complete": 0.8133333333333334,
+        "detected": 1.0,
+        "mismatched": 0.7623333333333333,
+        "none": 0.7633333333333333,
+        "oracle": 1.0,
+        "ring": 0.8883333333333333
+      },
+      "sds": {
+        "chain_same_count": 0.011930353445448865,
+        "complete": 0.03690979996333401,
+        "detected": 0.0,
+        "mismatched": 0.01274100990241094,
+        "none": 0.010408329997330672,
+        "oracle": 0.0,
+        "ring": 0.04113797920818835
+      },
+      "tolerance": 0.005
+    },
+    "pair_05": {
+      "best": "oracle",
+      "best_mean": 1.0,
+      "best_sd": 0.0,
+      "means": {
+        "chain_same_count": 0.7653333333333334,
+        "complete": 0.9010000000000001,
+        "detected": 1.0,
+        "mismatched": 0.7666666666666666,
+        "none": 0.7719999999999999,
+        "oracle": 1.0,
+        "ring": 0.8683333333333333
+      },
+      "sds": {
+        "chain_same_count": 0.01386842937514316,
+        "complete": 0.013114877048604014,
+        "detected": 0.0,
+        "mismatched": 0.013051181300301274,
+        "none": 0.01385640646055103,
+        "oracle": 0.0,
+        "ring": 0.01721433511156716
+      },
+      "tolerance": 0.005
+    },
+    "pair_67": {
+      "best": "oracle",
+      "best_mean": 1.0,
+      "best_sd": 0.0,
+      "means": {
+        "chain_same_count": 0.773,
+        "complete": 0.8806666666666666,
+        "detected": 1.0,
+        "mismatched": 0.7706666666666667,
+        "none": 0.7736666666666667,
+        "oracle": 1.0,
+        "ring": 0.8986666666666667
+      },
+      "sds": {
+        "chain_same_count": 0.006082762530298225,
+        "complete": 0.019425069712444638,
+        "detected": 0.0,
+        "mismatched": 0.010969655114602898,
+        "none": 0.009451631252505225,
+        "oracle": 0.0,
+        "ring": 0.05029247790011277
+      },
+      "tolerance": 0.005
+    },
+    "rand_1": {
+      "best": "oracle",
+      "best_mean": 1.0,
+      "best_sd": 0.0,
+      "means": {
+        "chain_same_count": 0.7680000000000001,
+        "complete": 0.8383333333333334,
+        "detected": 1.0,
+        "mismatched": 0.765,
+        "none": 0.7656666666666667,
+        "oracle": 1.0,
+        "ring": 0.8873333333333333
+      },
+      "sds": {
+        "chain_same_count": 0.014730919862656247,
+        "complete": 0.017785762095938816,
+        "detected": 0.0,
+        "mismatched": 0.015620499351813321,
+        "none": 0.01677299416721218,
+        "oracle": 0.0,
+        "ring": 0.01274100990241094
+      },
+      "tolerance": 0.005
+    },
+    "rand_2": {
+      "best": "oracle",
+      "best_mean": 1.0,
+      "best_sd": 0.0,
+      "means": {
+        "chain_same_count": 0.774,
+        "complete": 0.8506666666666667,
+        "detected": 1.0,
+        "mismatched": 0.7696666666666667,
+        "none": 0.773,
+        "oracle": 1.0,
+        "ring": 0.8033333333333333
+      },
+      "sds": {
+        "chain_same_count": 0.007000000000000006,
+        "complete": 0.06107645481962203,
+        "detected": 0.0,
+        "mismatched": 0.01700980109623078,
+        "none": 0.006082762530298225,
+        "oracle": 0.0,
+        "ring": 0.056580326380583315
+      },
+      "tolerance": 0.005
+    },
+    "rand_3": {
+      "best": "oracle",
+      "best_mean": 1.0,
+      "best_sd": 0.0,
+      "means": {
+        "chain_same_count": 0.83,
+        "complete": 0.8616666666666667,
+        "detected": 1.0,
+        "mismatched": 0.7903333333333334,
+        "none": 0.7906666666666666,
+        "oracle": 1.0,
+        "ring": 0.8416666666666667
+      },
+      "sds": {
+        "chain_same_count": 0.008717797887081356,
+        "complete": 0.026102362600602547,
+        "detected": 0.0,
+        "mismatched": 0.015044378795195691,
+        "none": 0.019731531449265007,
+        "oracle": 0.0,
+        "ring": 0.013316656236958798
+      },
+      "tolerance": 0.005
+    },
+    "rand_4": {
+      "best": "oracle",
+      "best_mean": 1.0,
+      "best_sd": 0.0,
+      "means": {
+        "chain_same_count": 0.7836666666666666,
+        "complete": 0.8250000000000001,
+        "detected": 1.0,
+        "mismatched": 0.7866666666666667,
+        "none": 0.7836666666666666,
+        "oracle": 1.0,
+        "ring": 0.8370000000000001
+      },
+      "sds": {
+        "chain_same_count": 0.012662279942148398,
+        "complete": 0.027874719729532687,
+        "detected": 0.0,
+        "mismatched": 0.010785793124908967,
+        "none": 0.01386842937514316,
+        "oracle": 0.0,
+        "ring": 0.09398404119849287
+      },
+      "tolerance": 0.005
+    },
+    "rand_5": {
+      "best": "oracle",
+      "best_mean": 1.0,
+      "best_sd": 0.0,
+      "means": {
+        "chain_same_count": 0.7683333333333334,
+        "complete": 0.8210000000000001,
+        "detected": 1.0,
+        "mismatched": 0.7846666666666667,
+        "none": 0.7800000000000001,
+        "oracle": 1.0,
+        "ring": 0.7986666666666666
+      },
+      "sds": {
+        "chain_same_count": 0.012220201853215583,
+        "complete": 0.038431757701151245,
+        "detected": 0.0,
+        "mismatched": 0.012662279942148398,
+        "none": 0.010816653826391976,
+        "oracle": 0.0,
+        "ring": 0.033501243758005936
+      },
+      "tolerance": 0.005
+    },
+    "rand_6": {
+      "best": "oracle",
+      "best_mean": 1.0,
+      "best_sd": 0.0,
+      "means": {
+        "chain_same_count": 0.8593333333333333,
+        "complete": 0.7953333333333333,
+        "detected": 1.0,
+        "mismatched": 0.7823333333333333,
+        "none": 0.7833333333333333,
+        "oracle": 1.0,
+        "ring": 0.878
+      },
+      "sds": {
+        "chain_same_count": 0.010066445913694341,
+        "complete": 0.041004064839151394,
+        "detected": 0.0,
+        "mismatched": 0.010408329997330672,
+        "none": 0.011846237095944585,
+        "oracle": 0.0,
+        "ring": 0.001732050807568879
+      },
+      "tolerance": 0.005
+    },
+    "rand_7": {
+      "best": "oracle",
+      "best_mean": 1.0,
+      "best_sd": 0.0,
+      "means": {
+        "chain_same_count": 0.874,
+        "complete": 0.8396666666666666,
+        "detected": 1.0,
+        "mismatched": 0.8066666666666666,
+        "none": 0.8196666666666665,
+        "oracle": 1.0,
+        "ring": 0.8393333333333333
+      },
+      "sds": {
+        "chain_same_count": 0.0036055512754639926,
+        "complete": 0.009504384952922176,
+        "detected": 0.0,
+        "mismatched": 0.01563116545025777,
+        "none": 0.009073771725877474,
+        "oracle": 0.0,
+        "ring": 0.005033222956847171
+      },
+      "tolerance": 0.005
+    },
+    "rand_8": {
+      "best": "oracle",
+      "best_mean": 1.0,
+      "best_sd": 0.0,
+      "means": {
+        "chain_same_count": 0.88,
+        "complete": 0.8206666666666665,
+        "detected": 1.0,
+        "mismatched": 0.7760000000000001,
+        "none": 0.7743333333333333,
+        "oracle": 1.0,
+        "ring": 0.867
+      },
+      "sds": {
+        "chain_same_count": 0.01808314132002514,
+        "complete": 0.02800595174839326,
+        "detected": 0.0,
+        "mismatched": 0.019974984355438197,
+        "none": 0.020792626898334277,
+        "oracle": 0.0,
+        "ring": 0.027874719729532732
+      },
+      "tolerance": 0.005
+    }
+  }
+}

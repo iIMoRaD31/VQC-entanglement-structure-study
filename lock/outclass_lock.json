@@ -1,0 +1,4955 @@
+{
+  "capability": {
+    "0-1": {
+      "edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "mean": 0.09242079821336108,
+      "n_pairs": 1,
+      "sd": 0.06596472302408724
+    },
+    "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0": {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "mean": 0.9301560145270127,
+      "n_pairs": 8,
+      "sd": 0.04611504541375542
+    },
+    "0-1,4-5,5-6": {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "mean": 0.3192812631480033,
+      "n_pairs": 3,
+      "sd": 0.10502062768540445
+    },
+    "0-3,3-6": {
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "mean": 0.22670191253115507,
+      "n_pairs": 2,
+      "sd": 0.07934605826242053
+    },
+    "0-4": {
+      "edges": [
+        [
+          0,
+          4
+        ]
+      ],
+      "mean": 0.09015066491807307,
+      "n_pairs": 1,
+      "sd": 0.06688256349803376
+    },
+    "0-4,3-7": {
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "mean": 0.18220416227245823,
+      "n_pairs": 2,
+      "sd": 0.09418827771768067
+    },
+    "1-2,3-4": {
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "mean": 0.18312731216967204,
+      "n_pairs": 2,
+      "sd": 0.09435534171501041
+    },
+    "1-2,6-7,2-3": {
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mean": 0.3220114172959873,
+      "n_pairs": 3,
+      "sd": 0.10263201880455357
+    },
+    "1-3": {
+      "edges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "mean": 0.09242028525374132,
+      "n_pairs": 1,
+      "sd": 0.06854091400452313
+    },
+    "1-4": {
+      "edges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "mean": 0.09376094977346608,
+      "n_pairs": 1,
+      "sd": 0.06826007141908441
+    },
+    "1-5": {
+      "edges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "mean": 0.09137455408051738,
+      "n_pairs": 1,
+      "sd": 0.0663509807891759
+    },
+    "1-6,4-7": {
+      "edges": [
+        [
+          1,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "mean": 0.1831885169711906,
+      "n_pairs": 2,
+      "sd": 0.09316152516356134
+    },
+    "2-4": {
+      "edges": [
+        [
+          2,
+          4
+        ]
+      ],
+      "mean": 0.09183359804770332,
+      "n_pairs": 1,
+      "sd": 0.06708221559189886
+    },
+    "2-5": {
+      "edges": [
+        [
+          2,
+          5
+        ]
+      ],
+      "mean": 0.09110752849721102,
+      "n_pairs": 1,
+      "sd": 0.06804009805069318
+    },
+    "2-6": {
+      "edges": [
+        [
+          2,
+          6
+        ]
+      ],
+      "mean": 0.0909036879002314,
+      "n_pairs": 1,
+      "sd": 0.06906353863753673
+    },
+    "3-4,2-3,1-6": {
+      "edges": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "mean": 0.30071148371665685,
+      "n_pairs": 3,
+      "sd": 0.10616538085073841
+    },
+    "3-6": {
+      "edges": [
+        [
+          3,
+          6
+        ]
+      ],
+      "mean": 0.09033571481535423,
+      "n_pairs": 1,
+      "sd": 0.06766535312133591
+    },
+    "5-7": {
+      "edges": [
+        [
+          5,
+          7
+        ]
+      ],
+      "mean": 0.09109934577256072,
+      "n_pairs": 1,
+      "sd": 0.0679061604901055
+    },
+    "5-7,2-6,0-2": {
+      "edges": [
+        [
+          5,
+          7
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "mean": 0.30079382983588016,
+      "n_pairs": 3,
+      "sd": 0.10892174054671995
+    },
+    "none": {
+      "edges": [],
+      "mean": 0.0,
+      "n_pairs": 0,
+      "sd": 0.0
+    }
+  },
+  "ceiling_b": {
+    "freq2_pair": 0.9726666666666667,
+    "freq3_pair": 0.7636666666666666,
+    "freq_none": 0.9696666666666666,
+    "nonmono_pair": 0.9826666666666667,
+    "raw_pair": 0.9843333333333333,
+    "raw_triple": 0.9823333333333334,
+    "two_groups": 0.9863333333333334
+  },
+  "cells": {
+    "freq2_pair|40": {
+      "detected_groups": [
+        [
+          2,
+          5
+        ]
+      ],
+      "exact": true,
+      "labels": {
+        "detected": "2-5",
+        "mismatched": "2-4",
+        "none": "none",
+        "oracle": "2-5",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "ok",
+      "n_pairs": {
+        "detected": 1,
+        "mismatched": 1,
+        "none": 0,
+        "oracle": 1,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none"
+          ]
+        },
+        {
+          "edges": [
+            [
+              2,
+              5
+            ]
+          ],
+          "key": "2-5",
+          "labels": [
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              2,
+              4
+            ]
+          ],
+          "key": "2-4",
+          "labels": [
+            "mismatched"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 40,
+      "task": "freq2_pair",
+      "true_groups": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "freq2_pair|41": {
+      "detected_groups": [
+        [
+          2,
+          5
+        ]
+      ],
+      "exact": true,
+      "labels": {
+        "detected": "2-5",
+        "mismatched": "1-5",
+        "none": "none",
+        "oracle": "2-5",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "ok",
+      "n_pairs": {
+        "detected": 1,
+        "mismatched": 1,
+        "none": 0,
+        "oracle": 1,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none"
+          ]
+        },
+        {
+          "edges": [
+            [
+              2,
+              5
+            ]
+          ],
+          "key": "2-5",
+          "labels": [
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              1,
+              5
+            ]
+          ],
+          "key": "1-5",
+          "labels": [
+            "mismatched"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 41,
+      "task": "freq2_pair",
+      "true_groups": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "freq2_pair|42": {
+      "detected_groups": [
+        [
+          2,
+          5
+        ]
+      ],
+      "exact": true,
+      "labels": {
+        "detected": "2-5",
+        "mismatched": "3-6",
+        "none": "none",
+        "oracle": "2-5",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "ok",
+      "n_pairs": {
+        "detected": 1,
+        "mismatched": 1,
+        "none": 0,
+        "oracle": 1,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none"
+          ]
+        },
+        {
+          "edges": [
+            [
+              2,
+              5
+            ]
+          ],
+          "key": "2-5",
+          "labels": [
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              3,
+              6
+            ]
+          ],
+          "key": "3-6",
+          "labels": [
+            "mismatched"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 42,
+      "task": "freq2_pair",
+      "true_groups": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "freq3_pair|40": {
+      "detected_groups": [],
+      "exact": false,
+      "labels": {
+        "detected": "none",
+        "none": "none",
+        "oracle": "2-5",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "no detected group",
+      "n_pairs": {
+        "detected": 0,
+        "none": 0,
+        "oracle": 1,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              2,
+              5
+            ]
+          ],
+          "key": "2-5",
+          "labels": [
+            "oracle"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 40,
+      "task": "freq3_pair",
+      "true_groups": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "freq3_pair|41": {
+      "detected_groups": [],
+      "exact": false,
+      "labels": {
+        "detected": "none",
+        "none": "none",
+        "oracle": "2-5",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "no detected group",
+      "n_pairs": {
+        "detected": 0,
+        "none": 0,
+        "oracle": 1,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              2,
+              5
+            ]
+          ],
+          "key": "2-5",
+          "labels": [
+            "oracle"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 41,
+      "task": "freq3_pair",
+      "true_groups": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "freq3_pair|42": {
+      "detected_groups": [],
+      "exact": false,
+      "labels": {
+        "detected": "none",
+        "none": "none",
+        "oracle": "2-5",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "no detected group",
+      "n_pairs": {
+        "detected": 0,
+        "none": 0,
+        "oracle": 1,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              2,
+              5
+            ]
+          ],
+          "key": "2-5",
+          "labels": [
+            "oracle"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 42,
+      "task": "freq3_pair",
+      "true_groups": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "freq_none|40": {
+      "detected_groups": [],
+      "exact": true,
+      "labels": {
+        "detected": "none",
+        "none": "none",
+        "oracle": "none",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "no detected group",
+      "n_pairs": {
+        "detected": 0,
+        "none": 0,
+        "oracle": 0,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none",
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 40,
+      "task": "freq_none",
+      "true_groups": []
+    },
+    "freq_none|41": {
+      "detected_groups": [],
+      "exact": true,
+      "labels": {
+        "detected": "none",
+        "none": "none",
+        "oracle": "none",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "no detected group",
+      "n_pairs": {
+        "detected": 0,
+        "none": 0,
+        "oracle": 0,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none",
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 41,
+      "task": "freq_none",
+      "true_groups": []
+    },
+    "freq_none|42": {
+      "detected_groups": [],
+      "exact": true,
+      "labels": {
+        "detected": "none",
+        "none": "none",
+        "oracle": "none",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "no detected group",
+      "n_pairs": {
+        "detected": 0,
+        "none": 0,
+        "oracle": 0,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none",
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 42,
+      "task": "freq_none",
+      "true_groups": []
+    },
+    "nonmono_pair|40": {
+      "detected_groups": [
+        [
+          1,
+          3
+        ]
+      ],
+      "exact": true,
+      "labels": {
+        "detected": "1-3",
+        "mismatched": "5-7",
+        "none": "none",
+        "oracle": "1-3",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "ok",
+      "n_pairs": {
+        "detected": 1,
+        "mismatched": 1,
+        "none": 0,
+        "oracle": 1,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none"
+          ]
+        },
+        {
+          "edges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "key": "1-3",
+          "labels": [
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              5,
+              7
+            ]
+          ],
+          "key": "5-7",
+          "labels": [
+            "mismatched"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 40,
+      "task": "nonmono_pair",
+      "true_groups": [
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    "nonmono_pair|41": {
+      "detected_groups": [
+        [
+          1,
+          3
+        ]
+      ],
+      "exact": true,
+      "labels": {
+        "detected": "1-3",
+        "mismatched": "0-4",
+        "none": "none",
+        "oracle": "1-3",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "ok",
+      "n_pairs": {
+        "detected": 1,
+        "mismatched": 1,
+        "none": 0,
+        "oracle": 1,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none"
+          ]
+        },
+        {
+          "edges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "key": "1-3",
+          "labels": [
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              4
+            ]
+          ],
+          "key": "0-4",
+          "labels": [
+            "mismatched"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 41,
+      "task": "nonmono_pair",
+      "true_groups": [
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    "nonmono_pair|42": {
+      "detected_groups": [
+        [
+          1,
+          3
+        ]
+      ],
+      "exact": true,
+      "labels": {
+        "detected": "1-3",
+        "mismatched": "1-4",
+        "none": "none",
+        "oracle": "1-3",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "ok",
+      "n_pairs": {
+        "detected": 1,
+        "mismatched": 1,
+        "none": 0,
+        "oracle": 1,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none"
+          ]
+        },
+        {
+          "edges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "key": "1-3",
+          "labels": [
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "key": "1-4",
+          "labels": [
+            "mismatched"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 42,
+      "task": "nonmono_pair",
+      "true_groups": [
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    "raw_pair|40": {
+      "detected_groups": [
+        [
+          1,
+          4
+        ]
+      ],
+      "exact": true,
+      "labels": {
+        "detected": "1-4",
+        "mismatched": "0-1",
+        "none": "none",
+        "oracle": "1-4",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "ok",
+      "n_pairs": {
+        "detected": 1,
+        "mismatched": 1,
+        "none": 0,
+        "oracle": 1,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none"
+          ]
+        },
+        {
+          "edges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "key": "1-4",
+          "labels": [
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ]
+          ],
+          "key": "0-1",
+          "labels": [
+            "mismatched"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 40,
+      "task": "raw_pair",
+      "true_groups": [
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "raw_pair|41": {
+      "detected_groups": [
+        [
+          1,
+          4
+        ]
+      ],
+      "exact": true,
+      "labels": {
+        "detected": "1-4",
+        "mismatched": "2-6",
+        "none": "none",
+        "oracle": "1-4",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "ok",
+      "n_pairs": {
+        "detected": 1,
+        "mismatched": 1,
+        "none": 0,
+        "oracle": 1,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none"
+          ]
+        },
+        {
+          "edges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "key": "1-4",
+          "labels": [
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              2,
+              6
+            ]
+          ],
+          "key": "2-6",
+          "labels": [
+            "mismatched"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 41,
+      "task": "raw_pair",
+      "true_groups": [
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "raw_pair|42": {
+      "detected_groups": [
+        [
+          1,
+          4
+        ]
+      ],
+      "exact": true,
+      "labels": {
+        "detected": "1-4",
+        "mismatched": "5-7",
+        "none": "none",
+        "oracle": "1-4",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "ok",
+      "n_pairs": {
+        "detected": 1,
+        "mismatched": 1,
+        "none": 0,
+        "oracle": 1,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none"
+          ]
+        },
+        {
+          "edges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "key": "1-4",
+          "labels": [
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              5,
+              7
+            ]
+          ],
+          "key": "5-7",
+          "labels": [
+            "mismatched"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 42,
+      "task": "raw_pair",
+      "true_groups": [
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "raw_triple|40": {
+      "detected_groups": [
+        [
+          0,
+          3,
+          6
+        ]
+      ],
+      "exact": true,
+      "labels": {
+        "detected": "0-3,3-6",
+        "mismatched": "1-2,3-4",
+        "none": "none",
+        "oracle": "0-3,3-6",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "ok",
+      "n_pairs": {
+        "detected": 2,
+        "mismatched": 2,
+        "none": 0,
+        "oracle": 2,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "key": "0-3,3-6",
+          "labels": [
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "key": "1-2,3-4",
+          "labels": [
+            "mismatched"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 40,
+      "task": "raw_triple",
+      "true_groups": [
+        [
+          0,
+          3,
+          6
+        ]
+      ]
+    },
+    "raw_triple|41": {
+      "detected_groups": [
+        [
+          0,
+          3,
+          6
+        ]
+      ],
+      "exact": true,
+      "labels": {
+        "detected": "0-3,3-6",
+        "mismatched": "1-6,4-7",
+        "none": "none",
+        "oracle": "0-3,3-6",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "ok",
+      "n_pairs": {
+        "detected": 2,
+        "mismatched": 2,
+        "none": 0,
+        "oracle": 2,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "key": "0-3,3-6",
+          "labels": [
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              1,
+              6
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "key": "1-6,4-7",
+          "labels": [
+            "mismatched"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 41,
+      "task": "raw_triple",
+      "true_groups": [
+        [
+          0,
+          3,
+          6
+        ]
+      ]
+    },
+    "raw_triple|42": {
+      "detected_groups": [
+        [
+          0,
+          3,
+          6
+        ]
+      ],
+      "exact": true,
+      "labels": {
+        "detected": "0-3,3-6",
+        "mismatched": "0-4,3-7",
+        "none": "none",
+        "oracle": "0-3,3-6",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "ok",
+      "n_pairs": {
+        "detected": 2,
+        "mismatched": 2,
+        "none": 0,
+        "oracle": 2,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "key": "0-3,3-6",
+          "labels": [
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "key": "0-4,3-7",
+          "labels": [
+            "mismatched"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 42,
+      "task": "raw_triple",
+      "true_groups": [
+        [
+          0,
+          3,
+          6
+        ]
+      ]
+    },
+    "two_groups|40": {
+      "detected_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "exact": true,
+      "labels": {
+        "detected": "0-1,4-5,5-6",
+        "mismatched": "1-2,6-7,2-3",
+        "none": "none",
+        "oracle": "0-1,4-5,5-6",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "ok",
+      "n_pairs": {
+        "detected": 3,
+        "mismatched": 3,
+        "none": 0,
+        "oracle": 3,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "key": "0-1,4-5,5-6",
+          "labels": [
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              1,
+              2
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "key": "1-2,6-7,2-3",
+          "labels": [
+            "mismatched"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 40,
+      "task": "two_groups",
+      "true_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    "two_groups|41": {
+      "detected_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "exact": true,
+      "labels": {
+        "detected": "0-1,4-5,5-6",
+        "mismatched": "3-4,2-3,1-6",
+        "none": "none",
+        "oracle": "0-1,4-5,5-6",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "ok",
+      "n_pairs": {
+        "detected": 3,
+        "mismatched": 3,
+        "none": 0,
+        "oracle": 3,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "key": "0-1,4-5,5-6",
+          "labels": [
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "key": "3-4,2-3,1-6",
+          "labels": [
+            "mismatched"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 41,
+      "task": "two_groups",
+      "true_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    "two_groups|42": {
+      "detected_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "exact": true,
+      "labels": {
+        "detected": "0-1,4-5,5-6",
+        "mismatched": "5-7,2-6,0-2",
+        "none": "none",
+        "oracle": "0-1,4-5,5-6",
+        "ring": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0"
+      },
+      "mismatched_status": "ok",
+      "n_pairs": {
+        "detected": 3,
+        "mismatched": 3,
+        "none": 0,
+        "oracle": 3,
+        "ring": 8
+      },
+      "runs": [
+        {
+          "edges": [],
+          "key": "none",
+          "labels": [
+            "none"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "key": "0-1,4-5,5-6",
+          "labels": [
+            "oracle",
+            "detected"
+          ]
+        },
+        {
+          "edges": [
+            [
+              5,
+              7
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "key": "5-7,2-6,0-2",
+          "labels": [
+            "mismatched"
+          ]
+        },
+        {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "key": "0-1,1-2,2-3,3-4,4-5,5-6,6-7,7-0",
+          "labels": [
+            "ring"
+          ]
+        }
+      ],
+      "seed": 42,
+      "task": "two_groups",
+      "true_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  "classical": {
+    "freq2_pair|40": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.1,
+          "max_leaf_nodes": 31
+        },
+        "test_acc": 0.947,
+        "train_acc": 1.0,
+        "val_acc": 0.954
+      },
+      "native": {
+        "additive": {
+          "C": 1.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.775,
+          "train_acc": 0.772,
+          "val_acc": 0.75
+        },
+        "detected": {
+          "C": 100.0,
+          "groups": [
+            [
+              2,
+              5
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.979,
+          "train_acc": 0.977,
+          "val_acc": 0.972
+        },
+        "true": {
+          "C": 100.0,
+          "groups": [
+            [
+              2,
+              5
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.979,
+          "train_acc": 0.977,
+          "val_acc": 0.972
+        }
+      }
+    },
+    "freq2_pair|41": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.2,
+          "max_leaf_nodes": 15
+        },
+        "test_acc": 0.946,
+        "train_acc": 1.0,
+        "val_acc": 0.932
+      },
+      "native": {
+        "additive": {
+          "C": 10.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.765,
+          "train_acc": 0.7763333333333333,
+          "val_acc": 0.766
+        },
+        "detected": {
+          "C": 100.0,
+          "groups": [
+            [
+              2,
+              5
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.971,
+          "train_acc": 0.9756666666666667,
+          "val_acc": 0.974
+        },
+        "true": {
+          "C": 100.0,
+          "groups": [
+            [
+              2,
+              5
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.971,
+          "train_acc": 0.9756666666666667,
+          "val_acc": 0.974
+        }
+      }
+    },
+    "freq2_pair|42": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.2,
+          "max_leaf_nodes": 15
+        },
+        "test_acc": 0.95,
+        "train_acc": 1.0,
+        "val_acc": 0.96
+      },
+      "native": {
+        "additive": {
+          "C": 0.1,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.74,
+          "train_acc": 0.7633333333333333,
+          "val_acc": 0.794
+        },
+        "detected": {
+          "C": 100.0,
+          "groups": [
+            [
+              2,
+              5
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.968,
+          "train_acc": 0.9716666666666667,
+          "val_acc": 0.968
+        },
+        "true": {
+          "C": 100.0,
+          "groups": [
+            [
+              2,
+              5
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.968,
+          "train_acc": 0.9716666666666667,
+          "val_acc": 0.968
+        }
+      }
+    },
+    "freq3_pair|40": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.2,
+          "max_leaf_nodes": 15
+        },
+        "test_acc": 0.903,
+        "train_acc": 1.0,
+        "val_acc": 0.898
+      },
+      "native": {
+        "additive": {
+          "C": 10.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.788,
+          "train_acc": 0.7766666666666666,
+          "val_acc": 0.756
+        },
+        "detected": {
+          "C": 10.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.788,
+          "train_acc": 0.7766666666666666,
+          "val_acc": 0.756
+        },
+        "true": {
+          "C": 10.0,
+          "groups": [
+            [
+              2,
+              5
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.783,
+          "train_acc": 0.7753333333333333,
+          "val_acc": 0.756
+        }
+      }
+    },
+    "freq3_pair|41": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.2,
+          "max_leaf_nodes": 31
+        },
+        "test_acc": 0.888,
+        "train_acc": 1.0,
+        "val_acc": 0.928
+      },
+      "native": {
+        "additive": {
+          "C": 0.1,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.748,
+          "train_acc": 0.7626666666666667,
+          "val_acc": 0.78
+        },
+        "detected": {
+          "C": 0.1,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.748,
+          "train_acc": 0.7626666666666667,
+          "val_acc": 0.78
+        },
+        "true": {
+          "C": 0.1,
+          "groups": [
+            [
+              2,
+              5
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.747,
+          "train_acc": 0.7666666666666667,
+          "val_acc": 0.784
+        }
+      }
+    },
+    "freq3_pair|42": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.2,
+          "max_leaf_nodes": 31
+        },
+        "test_acc": 0.889,
+        "train_acc": 1.0,
+        "val_acc": 0.88
+      },
+      "native": {
+        "additive": {
+          "C": 10.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.755,
+          "train_acc": 0.7733333333333333,
+          "val_acc": 0.768
+        },
+        "detected": {
+          "C": 10.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.755,
+          "train_acc": 0.7733333333333333,
+          "val_acc": 0.768
+        },
+        "true": {
+          "C": 0.1,
+          "groups": [
+            [
+              2,
+              5
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.746,
+          "train_acc": 0.7723333333333333,
+          "val_acc": 0.762
+        }
+      }
+    },
+    "freq_none|40": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.1,
+          "max_leaf_nodes": 15
+        },
+        "test_acc": 0.982,
+        "train_acc": 1.0,
+        "val_acc": 0.988
+      },
+      "native": {
+        "additive": {
+          "C": 1.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.974,
+          "train_acc": 0.9763333333333334,
+          "val_acc": 0.986
+        },
+        "detected": {
+          "C": 1.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.974,
+          "train_acc": 0.9763333333333334,
+          "val_acc": 0.986
+        },
+        "true": {
+          "C": 1.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.974,
+          "train_acc": 0.9763333333333334,
+          "val_acc": 0.986
+        }
+      }
+    },
+    "freq_none|41": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.2,
+          "max_leaf_nodes": 15
+        },
+        "test_acc": 0.97,
+        "train_acc": 1.0,
+        "val_acc": 0.962
+      },
+      "native": {
+        "additive": {
+          "C": 1.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.962,
+          "train_acc": 0.9673333333333334,
+          "val_acc": 0.97
+        },
+        "detected": {
+          "C": 1.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.962,
+          "train_acc": 0.9673333333333334,
+          "val_acc": 0.97
+        },
+        "true": {
+          "C": 1.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.962,
+          "train_acc": 0.9673333333333334,
+          "val_acc": 0.97
+        }
+      }
+    },
+    "freq_none|42": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.2,
+          "max_leaf_nodes": 15
+        },
+        "test_acc": 0.965,
+        "train_acc": 1.0,
+        "val_acc": 0.976
+      },
+      "native": {
+        "additive": {
+          "C": 100.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.973,
+          "train_acc": 0.978,
+          "val_acc": 0.978
+        },
+        "detected": {
+          "C": 100.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.973,
+          "train_acc": 0.978,
+          "val_acc": 0.978
+        },
+        "true": {
+          "C": 100.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.973,
+          "train_acc": 0.978,
+          "val_acc": 0.978
+        }
+      }
+    },
+    "nonmono_pair|40": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.2,
+          "max_leaf_nodes": 15
+        },
+        "test_acc": 0.981,
+        "train_acc": 1.0,
+        "val_acc": 0.978
+      },
+      "native": {
+        "additive": {
+          "C": 0.1,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.912,
+          "train_acc": 0.886,
+          "val_acc": 0.91
+        },
+        "detected": {
+          "C": 100.0,
+          "groups": [
+            [
+              1,
+              3
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.978,
+          "train_acc": 0.9863333333333333,
+          "val_acc": 0.978
+        },
+        "true": {
+          "C": 100.0,
+          "groups": [
+            [
+              1,
+              3
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.978,
+          "train_acc": 0.9863333333333333,
+          "val_acc": 0.978
+        }
+      }
+    },
+    "nonmono_pair|41": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.1,
+          "max_leaf_nodes": 15
+        },
+        "test_acc": 0.977,
+        "train_acc": 1.0,
+        "val_acc": 0.986
+      },
+      "native": {
+        "additive": {
+          "C": 10.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.904,
+          "train_acc": 0.897,
+          "val_acc": 0.896
+        },
+        "detected": {
+          "C": 1.0,
+          "groups": [
+            [
+              1,
+              3
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.982,
+          "train_acc": 0.986,
+          "val_acc": 0.99
+        },
+        "true": {
+          "C": 1.0,
+          "groups": [
+            [
+              1,
+              3
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.982,
+          "train_acc": 0.986,
+          "val_acc": 0.99
+        }
+      }
+    },
+    "nonmono_pair|42": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.1,
+          "max_leaf_nodes": 15
+        },
+        "test_acc": 0.966,
+        "train_acc": 1.0,
+        "val_acc": 0.984
+      },
+      "native": {
+        "additive": {
+          "C": 1.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.891,
+          "train_acc": 0.8993333333333333,
+          "val_acc": 0.912
+        },
+        "detected": {
+          "C": 10.0,
+          "groups": [
+            [
+              1,
+              3
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.988,
+          "train_acc": 0.987,
+          "val_acc": 0.992
+        },
+        "true": {
+          "C": 10.0,
+          "groups": [
+            [
+              1,
+              3
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.988,
+          "train_acc": 0.987,
+          "val_acc": 0.992
+        }
+      }
+    },
+    "raw_pair|40": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.05,
+          "max_leaf_nodes": 15
+        },
+        "test_acc": 0.963,
+        "train_acc": 1.0,
+        "val_acc": 0.98
+      },
+      "native": {
+        "additive": {
+          "C": 1.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.793,
+          "train_acc": 0.7923333333333333,
+          "val_acc": 0.812
+        },
+        "detected": {
+          "C": 1.0,
+          "groups": [
+            [
+              1,
+              4
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.988,
+          "train_acc": 0.989,
+          "val_acc": 0.994
+        },
+        "true": {
+          "C": 1.0,
+          "groups": [
+            [
+              1,
+              4
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.988,
+          "train_acc": 0.989,
+          "val_acc": 0.994
+        }
+      }
+    },
+    "raw_pair|41": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.2,
+          "max_leaf_nodes": 15
+        },
+        "test_acc": 0.965,
+        "train_acc": 1.0,
+        "val_acc": 0.984
+      },
+      "native": {
+        "additive": {
+          "C": 0.1,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.804,
+          "train_acc": 0.7946666666666666,
+          "val_acc": 0.814
+        },
+        "detected": {
+          "C": 1.0,
+          "groups": [
+            [
+              1,
+              4
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.982,
+          "train_acc": 0.9906666666666667,
+          "val_acc": 0.994
+        },
+        "true": {
+          "C": 1.0,
+          "groups": [
+            [
+              1,
+              4
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.982,
+          "train_acc": 0.9906666666666667,
+          "val_acc": 0.994
+        }
+      }
+    },
+    "raw_pair|42": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.2,
+          "max_leaf_nodes": 15
+        },
+        "test_acc": 0.972,
+        "train_acc": 1.0,
+        "val_acc": 0.978
+      },
+      "native": {
+        "additive": {
+          "C": 10.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.778,
+          "train_acc": 0.7966666666666666,
+          "val_acc": 0.802
+        },
+        "detected": {
+          "C": 1.0,
+          "groups": [
+            [
+              1,
+              4
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.983,
+          "train_acc": 0.9883333333333333,
+          "val_acc": 0.99
+        },
+        "true": {
+          "C": 1.0,
+          "groups": [
+            [
+              1,
+              4
+            ]
+          ],
+          "n_columns": 20,
+          "test_acc": 0.983,
+          "train_acc": 0.9883333333333333,
+          "val_acc": 0.99
+        }
+      }
+    },
+    "raw_triple|40": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.1,
+          "max_leaf_nodes": 31
+        },
+        "test_acc": 0.901,
+        "train_acc": 1.0,
+        "val_acc": 0.9
+      },
+      "native": {
+        "additive": {
+          "C": 1.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.813,
+          "train_acc": 0.8363333333333334,
+          "val_acc": 0.832
+        },
+        "detected": {
+          "C": 10.0,
+          "groups": [
+            [
+              0,
+              3,
+              6
+            ]
+          ],
+          "n_columns": 24,
+          "test_acc": 0.983,
+          "train_acc": 0.99,
+          "val_acc": 0.982
+        },
+        "true": {
+          "C": 10.0,
+          "groups": [
+            [
+              0,
+              3,
+              6
+            ]
+          ],
+          "n_columns": 24,
+          "test_acc": 0.983,
+          "train_acc": 0.99,
+          "val_acc": 0.982
+        }
+      }
+    },
+    "raw_triple|41": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.2,
+          "max_leaf_nodes": 15
+        },
+        "test_acc": 0.913,
+        "train_acc": 1.0,
+        "val_acc": 0.926
+      },
+      "native": {
+        "additive": {
+          "C": 1.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.839,
+          "train_acc": 0.836,
+          "val_acc": 0.812
+        },
+        "detected": {
+          "C": 100.0,
+          "groups": [
+            [
+              0,
+              3,
+              6
+            ]
+          ],
+          "n_columns": 24,
+          "test_acc": 0.981,
+          "train_acc": 0.99,
+          "val_acc": 0.996
+        },
+        "true": {
+          "C": 100.0,
+          "groups": [
+            [
+              0,
+              3,
+              6
+            ]
+          ],
+          "n_columns": 24,
+          "test_acc": 0.981,
+          "train_acc": 0.99,
+          "val_acc": 0.996
+        }
+      }
+    },
+    "raw_triple|42": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.1,
+          "max_leaf_nodes": 31
+        },
+        "test_acc": 0.926,
+        "train_acc": 1.0,
+        "val_acc": 0.928
+      },
+      "native": {
+        "additive": {
+          "C": 1.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.842,
+          "train_acc": 0.8246666666666667,
+          "val_acc": 0.82
+        },
+        "detected": {
+          "C": 1.0,
+          "groups": [
+            [
+              0,
+              3,
+              6
+            ]
+          ],
+          "n_columns": 24,
+          "test_acc": 0.983,
+          "train_acc": 0.9856666666666667,
+          "val_acc": 0.988
+        },
+        "true": {
+          "C": 1.0,
+          "groups": [
+            [
+              0,
+              3,
+              6
+            ]
+          ],
+          "n_columns": 24,
+          "test_acc": 0.983,
+          "train_acc": 0.9856666666666667,
+          "val_acc": 0.988
+        }
+      }
+    },
+    "two_groups|40": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.2,
+          "max_leaf_nodes": 31
+        },
+        "test_acc": 0.917,
+        "train_acc": 1.0,
+        "val_acc": 0.922
+      },
+      "native": {
+        "additive": {
+          "C": 1.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.8,
+          "train_acc": 0.7986666666666666,
+          "val_acc": 0.792
+        },
+        "detected": {
+          "C": 1.0,
+          "groups": [
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              5,
+              6
+            ]
+          ],
+          "n_columns": 28,
+          "test_acc": 0.982,
+          "train_acc": 0.9926666666666667,
+          "val_acc": 0.99
+        },
+        "true": {
+          "C": 1.0,
+          "groups": [
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              5,
+              6
+            ]
+          ],
+          "n_columns": 28,
+          "test_acc": 0.982,
+          "train_acc": 0.9926666666666667,
+          "val_acc": 0.99
+        }
+      }
+    },
+    "two_groups|41": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.2,
+          "max_leaf_nodes": 15
+        },
+        "test_acc": 0.927,
+        "train_acc": 1.0,
+        "val_acc": 0.928
+      },
+      "native": {
+        "additive": {
+          "C": 0.1,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.794,
+          "train_acc": 0.789,
+          "val_acc": 0.794
+        },
+        "detected": {
+          "C": 100.0,
+          "groups": [
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              5,
+              6
+            ]
+          ],
+          "n_columns": 28,
+          "test_acc": 0.99,
+          "train_acc": 0.9916666666666667,
+          "val_acc": 0.986
+        },
+        "true": {
+          "C": 100.0,
+          "groups": [
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              5,
+              6
+            ]
+          ],
+          "n_columns": 28,
+          "test_acc": 0.99,
+          "train_acc": 0.9916666666666667,
+          "val_acc": 0.986
+        }
+      }
+    },
+    "two_groups|42": {
+      "hgb": {
+        "params": {
+          "learning_rate": 0.2,
+          "max_leaf_nodes": 31
+        },
+        "test_acc": 0.885,
+        "train_acc": 1.0,
+        "val_acc": 0.918
+      },
+      "native": {
+        "additive": {
+          "C": 1.0,
+          "groups": [],
+          "n_columns": 16,
+          "test_acc": 0.772,
+          "train_acc": 0.7973333333333333,
+          "val_acc": 0.81
+        },
+        "detected": {
+          "C": 100.0,
+          "groups": [
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              5,
+              6
+            ]
+          ],
+          "n_columns": 28,
+          "test_acc": 0.987,
+          "train_acc": 0.9916666666666667,
+          "val_acc": 0.984
+        },
+        "true": {
+          "C": 100.0,
+          "groups": [
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              5,
+              6
+            ]
+          ],
+          "n_columns": 28,
+          "test_acc": 0.987,
+          "train_acc": 0.9916666666666667,
+          "val_acc": 0.984
+        }
+      }
+    }
+  },
+  "code_hash": "42b608c75c9b5f6f3eaeee1651a98bc3b31b4010d4fe1e9189c015c6ff5a7242",
+  "config_hash": "d3a976bfc13e6529cdb50017a6539ff6750e8c069fa2a079cb79a973d2bec4e7",
+  "config_path": "configs/outclass_main.yaml",
+  "created_utc": "2026-11-28T09:12:10.988895+00:00",
+  "descriptive_not_locked": [
+    "freq_none: the frozen detections and whether detected shares the none run",
+    "freq3_pair (expected limit): every number, labelled 'expected limit'",
+    "oracle versus detected on every task",
+    "every per-seed number",
+    "the best topology per task and its tolerance",
+    "the SVM and HGB references",
+    "the paired differences detected - none, detected - mismatched, detected - ring"
+  ],
+  "detections": {
+    "freq2_pair|40": {
+      "accepted": [
+        {
+          "candidate": [
+            2,
+            5
+          ],
+          "mean_improvement": 0.2801349087171334,
+          "se": 0.005433334396399067
+        }
+      ],
+      "best_rejected": {
+        "candidate": [
+          0,
+          2,
+          5
+        ],
+        "mean_improvement": 0.0004642230279706838,
+        "se": 0.00027001112851649965,
+        "threshold": 0.003
+      },
+      "detected_groups": [
+        [
+          2,
+          5
+        ]
+      ],
+      "exact": true,
+      "final_cv_logloss": 0.198059436739707,
+      "initial_cv_logloss": 0.4781943454568404,
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "freq2_pair|41": {
+      "accepted": [
+        {
+          "candidate": [
+            2,
+            5
+          ],
+          "mean_improvement": 0.2697016088588199,
+          "se": 0.005886226686697886
+        }
+      ],
+      "best_rejected": {
+        "candidate": [
+          1,
+          5,
+          6
+        ],
+        "mean_improvement": 0.00020690665080864702,
+        "se": 0.0004097263735995513,
+        "threshold": 0.003
+      },
+      "detected_groups": [
+        [
+          2,
+          5
+        ]
+      ],
+      "exact": true,
+      "final_cv_logloss": 0.19754960728517523,
+      "initial_cv_logloss": 0.4672512161439951,
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "freq2_pair|42": {
+      "accepted": [
+        {
+          "candidate": [
+            2,
+            5
+          ],
+          "mean_improvement": 0.28674608962715153,
+          "se": 0.006842947614439969
+        }
+      ],
+      "best_rejected": {
+        "candidate": [
+          0,
+          2
+        ],
+        "mean_improvement": 0.00031734225260460214,
+        "se": 0.00034777426259117745,
+        "threshold": 0.003
+      },
+      "detected_groups": [
+        [
+          2,
+          5
+        ]
+      ],
+      "exact": true,
+      "final_cv_logloss": 0.20860737467695514,
+      "initial_cv_logloss": 0.4953534643041066,
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "freq3_pair|40": {
+      "accepted": [],
+      "best_rejected": {
+        "candidate": [
+          0,
+          2,
+          6
+        ],
+        "mean_improvement": 0.0024630395450475294,
+        "se": 0.0011841035911485992,
+        "threshold": 0.003
+      },
+      "detected_groups": [],
+      "exact": false,
+      "final_cv_logloss": 0.47504778134891235,
+      "initial_cv_logloss": 0.47504778134891235,
+      "pair_precision": null,
+      "pair_recall": 0.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "freq3_pair|41": {
+      "accepted": [],
+      "best_rejected": {
+        "candidate": [
+          3,
+          5,
+          6
+        ],
+        "mean_improvement": 0.0014132031632064668,
+        "se": 0.00044780003014667253,
+        "threshold": 0.003
+      },
+      "detected_groups": [],
+      "exact": false,
+      "final_cv_logloss": 0.47580334971741306,
+      "initial_cv_logloss": 0.47580334971741306,
+      "pair_precision": null,
+      "pair_recall": 0.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "freq3_pair|42": {
+      "accepted": [],
+      "best_rejected": {
+        "candidate": [
+          1,
+          4,
+          6
+        ],
+        "mean_improvement": 0.0009690415309424827,
+        "se": 0.0006991793730092932,
+        "threshold": 0.003
+      },
+      "detected_groups": [],
+      "exact": false,
+      "final_cv_logloss": 0.47138873720508856,
+      "initial_cv_logloss": 0.47138873720508856,
+      "pair_precision": null,
+      "pair_recall": 0.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "freq_none|40": {
+      "accepted": [],
+      "best_rejected": {
+        "candidate": [
+          0,
+          2,
+          4
+        ],
+        "mean_improvement": 0.0005588983900041616,
+        "se": 0.00023351540970398117,
+        "threshold": 0.003
+      },
+      "detected_groups": [],
+      "exact": true,
+      "final_cv_logloss": 0.08847670541967914,
+      "initial_cv_logloss": 0.08847670541967914,
+      "pair_precision": null,
+      "pair_recall": null,
+      "stopped": "rejection",
+      "true_groups": []
+    },
+    "freq_none|41": {
+      "accepted": [],
+      "best_rejected": {
+        "candidate": [
+          5,
+          7
+        ],
+        "mean_improvement": 0.0015562837637173755,
+        "se": 0.00016472034414352328,
+        "threshold": 0.003
+      },
+      "detected_groups": [],
+      "exact": true,
+      "final_cv_logloss": 0.09926166730327608,
+      "initial_cv_logloss": 0.09926166730327608,
+      "pair_precision": null,
+      "pair_recall": null,
+      "stopped": "rejection",
+      "true_groups": []
+    },
+    "freq_none|42": {
+      "accepted": [],
+      "best_rejected": {
+        "candidate": [
+          1,
+          2
+        ],
+        "mean_improvement": 0.0006172551328269161,
+        "se": 0.0003407472956885503,
+        "threshold": 0.003
+      },
+      "detected_groups": [],
+      "exact": true,
+      "final_cv_logloss": 0.09010034379370226,
+      "initial_cv_logloss": 0.09010034379370226,
+      "pair_precision": null,
+      "pair_recall": null,
+      "stopped": "rejection",
+      "true_groups": []
+    },
+    "nonmono_pair|40": {
+      "accepted": [
+        {
+          "candidate": [
+            1,
+            3
+          ],
+          "mean_improvement": 0.15859901561840753,
+          "se": 0.008548576671627091
+        }
+      ],
+      "best_rejected": {
+        "candidate": [
+          0,
+          3
+        ],
+        "mean_improvement": 0.0009108304358528524,
+        "se": 0.00044428555686566376,
+        "threshold": 0.003
+      },
+      "detected_groups": [
+        [
+          1,
+          3
+        ]
+      ],
+      "exact": true,
+      "final_cv_logloss": 0.0906560205754863,
+      "initial_cv_logloss": 0.2492550361938938,
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    "nonmono_pair|41": {
+      "accepted": [
+        {
+          "candidate": [
+            1,
+            3
+          ],
+          "mean_improvement": 0.15782244399992434,
+          "se": 0.004633079944719799
+        }
+      ],
+      "best_rejected": {
+        "candidate": [
+          3,
+          5
+        ],
+        "mean_improvement": 0.0010975176676656761,
+        "se": 0.0004417689171527005,
+        "threshold": 0.003
+      },
+      "detected_groups": [
+        [
+          1,
+          3
+        ]
+      ],
+      "exact": true,
+      "final_cv_logloss": 0.08559005199369532,
+      "initial_cv_logloss": 0.24341249599361964,
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    "nonmono_pair|42": {
+      "accepted": [
+        {
+          "candidate": [
+            1,
+            3
+          ],
+          "mean_improvement": 0.15110047030263093,
+          "se": 0.003781331660788526
+        }
+      ],
+      "best_rejected": {
+        "candidate": [
+          1,
+          6
+        ],
+        "mean_improvement": 0.0009535525093590569,
+        "se": 0.0002717036199165797,
+        "threshold": 0.003
+      },
+      "detected_groups": [
+        [
+          1,
+          3
+        ]
+      ],
+      "exact": true,
+      "final_cv_logloss": 0.09086555383702033,
+      "initial_cv_logloss": 0.24196602413965124,
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    "raw_pair|40": {
+      "accepted": [
+        {
+          "candidate": [
+            1,
+            4
+          ],
+          "mean_improvement": 0.3947243126708875,
+          "se": 0.009914388746692107
+        }
+      ],
+      "best_rejected": {
+        "candidate": [
+          3,
+          4
+        ],
+        "mean_improvement": 0.0013525486356302991,
+        "se": 0.00035096530605778823,
+        "threshold": 0.003
+      },
+      "detected_groups": [
+        [
+          1,
+          4
+        ]
+      ],
+      "exact": true,
+      "final_cv_logloss": 0.06599100046193285,
+      "initial_cv_logloss": 0.4607153131328204,
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "raw_pair|41": {
+      "accepted": [
+        {
+          "candidate": [
+            1,
+            4
+          ],
+          "mean_improvement": 0.3930999412912481,
+          "se": 0.011892161083680663
+        }
+      ],
+      "best_rejected": {
+        "candidate": [
+          3,
+          7
+        ],
+        "mean_improvement": 0.0009921928873602103,
+        "se": 0.000634909740068488,
+        "threshold": 0.003
+      },
+      "detected_groups": [
+        [
+          1,
+          4
+        ]
+      ],
+      "exact": true,
+      "final_cv_logloss": 0.06602463423602939,
+      "initial_cv_logloss": 0.4591245755272775,
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "raw_pair|42": {
+      "accepted": [
+        {
+          "candidate": [
+            1,
+            4
+          ],
+          "mean_improvement": 0.38721619934484475,
+          "se": 0.012658773994399427
+        }
+      ],
+      "best_rejected": {
+        "candidate": [
+          3,
+          4
+        ],
+        "mean_improvement": 0.0016659256251679328,
+        "se": 0.0008221734917120497,
+        "threshold": 0.003
+      },
+      "detected_groups": [
+        [
+          1,
+          4
+        ]
+      ],
+      "exact": true,
+      "final_cv_logloss": 0.06928593710547512,
+      "initial_cv_logloss": 0.4565021364503198,
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "raw_triple|40": {
+      "accepted": [
+        {
+          "candidate": [
+            0,
+            3,
+            6
+          ],
+          "mean_improvement": 0.3213318245261193,
+          "se": 0.007344359346546934
+        }
+      ],
+      "best_rejected": {
+        "candidate": [
+          1,
+          7
+        ],
+        "mean_improvement": 0.0011914929284114971,
+        "se": 0.00022833393305801092,
+        "threshold": 0.003
+      },
+      "detected_groups": [
+        [
+          0,
+          3,
+          6
+        ]
+      ],
+      "exact": true,
+      "final_cv_logloss": 0.0796665941511484,
+      "initial_cv_logloss": 0.4009984186772676,
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          0,
+          3,
+          6
+        ]
+      ]
+    },
+    "raw_triple|41": {
+      "accepted": [
+        {
+          "candidate": [
+            0,
+            3,
+            6
+          ],
+          "mean_improvement": 0.3311616027000735,
+          "se": 0.010334745590235514
+        }
+      ],
+      "best_rejected": {
+        "candidate": [
+          2,
+          3,
+          5
+        ],
+        "mean_improvement": 0.0007887285470382949,
+        "se": 0.00014545567206367526,
+        "threshold": 0.003
+      },
+      "detected_groups": [
+        [
+          0,
+          3,
+          6
+        ]
+      ],
+      "exact": true,
+      "final_cv_logloss": 0.08243055287293674,
+      "initial_cv_logloss": 0.41359215557301027,
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          0,
+          3,
+          6
+        ]
+      ]
+    },
+    "raw_triple|42": {
+      "accepted": [
+        {
+          "candidate": [
+            0,
+            3,
+            6
+          ],
+          "mean_improvement": 0.3399736731650858,
+          "se": 0.007347554511120621
+        }
+      ],
+      "best_rejected": {
+        "candidate": [
+          2,
+          3,
+          4
+        ],
+        "mean_improvement": 0.00029595602708952506,
+        "se": 0.00043982887866488593,
+        "threshold": 0.003
+      },
+      "detected_groups": [
+        [
+          0,
+          3,
+          6
+        ]
+      ],
+      "exact": true,
+      "final_cv_logloss": 0.08448207810088662,
+      "initial_cv_logloss": 0.4244557512659724,
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          0,
+          3,
+          6
+        ]
+      ]
+    },
+    "two_groups|40": {
+      "accepted": [
+        {
+          "candidate": [
+            0,
+            1
+          ],
+          "mean_improvement": 0.16725728557128303,
+          "se": 0.011268633014261323
+        },
+        {
+          "candidate": [
+            4,
+            5,
+            6
+          ],
+          "mean_improvement": 0.20351312287298656,
+          "se": 0.008523573859420748
+        }
+      ],
+      "best_rejected": {
+        "candidate": [
+          3,
+          7
+        ],
+        "mean_improvement": 0.0008554882869320546,
+        "se": 0.0004325229469562062,
+        "threshold": 0.003
+      },
+      "detected_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "exact": true,
+      "final_cv_logloss": 0.07333805699680418,
+      "initial_cv_logloss": 0.44410846544107374,
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    "two_groups|41": {
+      "accepted": [
+        {
+          "candidate": [
+            0,
+            1
+          ],
+          "mean_improvement": 0.1603885426912074,
+          "se": 0.008499710080301991
+        },
+        {
+          "candidate": [
+            4,
+            5,
+            6
+          ],
+          "mean_improvement": 0.21941882336670746,
+          "se": 0.003720374891896976
+        }
+      ],
+      "best_rejected": {
+        "candidate": [
+          1,
+          7
+        ],
+        "mean_improvement": 0.0008753381003517163,
+        "se": 0.00042393227237751726,
+        "threshold": 0.003
+      },
+      "detected_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "exact": true,
+      "final_cv_logloss": 0.07618692150584991,
+      "initial_cv_logloss": 0.4559942875637648,
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    "two_groups|42": {
+      "accepted": [
+        {
+          "candidate": [
+            0,
+            1
+          ],
+          "mean_improvement": 0.15602121435117328,
+          "se": 0.007665912546109446
+        },
+        {
+          "candidate": [
+            4,
+            5,
+            6
+          ],
+          "mean_improvement": 0.22709521854686074,
+          "se": 0.014767177503179256
+        }
+      ],
+      "best_rejected": {
+        "candidate": [
+          1,
+          2
+        ],
+        "mean_improvement": 0.0011166972424753619,
+        "se": 0.00036216490166097207,
+        "threshold": 0.003
+      },
+      "detected_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "exact": true,
+      "final_cv_logloss": 0.07256508568645458,
+      "initial_cv_logloss": 0.45568151858448863,
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "stopped": "rejection",
+      "true_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  "detector": {
+    "detector_hash": "ec0a401b75ef4c7af7e103a08f71f2ff1b4229e56976db828a83abed290418bf",
+    "native": {
+      "standardize": false
+    },
+    "settings": {
+      "C": 1.0,
+      "fold_seed": 777,
+      "folds": 5,
+      "lr_max_iter": 1000,
+      "max_order": 3,
+      "max_steps": 6,
+      "min_improvement": 0.003,
+      "se_multiplier": 2.0,
+      "solver": "newton-cholesky"
+    }
+  },
+  "equivalence": {
+    "max_abs_diff": 2.6645352591003757e-15,
+    "n_lists": 20,
+    "tol": 1e-08
+  },
+  "n_qubits": 8,
+  "outcome_text": {
+    "i": "Outcome (i): O1 and O2 hold. On these tasks ({tasks}), whose interactions are not frequency-1 cos / sin products, the circuit with CNOTs on the groups found by the k = 1 detector improved by at least 3 points on no entanglement and on a mismatched placement, and came within 5 points of the classical ceiling (b), on at least 4 of the 5 tasks. Explanation B of the real-task null (the method fails outside the circuit's function class) is therefore not supported on tasks of this kind at n = 3000 without label noise, which leaves explanation A (the interactions in the real tasks are too weak to improve prediction) as the remaining explanation. These tasks have strong, low-order interactions and noise-free labels; the result does not show that the method works for weak interactions or for interactions the k = 1 detector cannot see, which remain stated limits.",
+    "ii": "Outcome (ii): O1 holds and O2 fails. On these tasks ({tasks}) the detected placement improved on no entanglement and on a mismatched placement by at least 3 points on at least 4 of the 5 tasks, but the circuit stayed more than 5 points below the classical ceiling (b) on at least 2 of the 5 tasks. The design helps outside the circuit's function class, but part of the available gain is not reached. For the real-task null this means that explanation B is not supported as a failure of detection or placement, but a circuit limit (representability or optimisation) remains possible; the repair block (n_inits 3) is the prepared test of the optimisation part.",
+    "iii": "Outcome (iii): O1 fails. On these tasks ({tasks}) the detected placement did not improve on both no entanglement and a mismatched placement by at least 3 points on at least 4 of the 5 tasks, although the interactions are strong and the labels noise-free. On tasks of this kind the method does not carry over outside the circuit's own function class, so explanation B cannot be ruled out, and the real-task null cannot be attributed to weak interactions (explanation A) on the basis of this study."
+  },
+  "plan": {
+    "cells": 21,
+    "labels_present": 99,
+    "nominal_runs": 105,
+    "runs": 75,
+    "shared_or_absent": 30
+  },
+  "power_config": "configs/power_sweep.yaml",
+  "predictions": {
+    "operationalization": {
+      "O1": "a task meets O1 if mismatched exists on at least one seed and mean(detected) - mean(none) >= 3.0 points and mean(detected) - mean(mismatched) >= 3.0 points; O1 holds if at least 4 of the 5 interaction tasks meet it.",
+      "O2": "ceiling (b) of a task = the mean over the seeds of the test accuracy of the k = 1 native logistic model with the detected groups (C chosen on the validation split), frozen in this lock; a task meets O2 if mean(detected) >= mean(b) - 5.0 points; O2 holds if at least 4 of the 5 interaction tasks meet it.",
+      "O3": "a task meets O3 if mean(detected) > mean(ring); O3 holds if at least 4 of the 5 interaction tasks meet it.",
+      "O4": "a task meets O4 if mismatched exists on at least one seed and mean(mismatched) - mean(none) <= 2.0 points; O4 holds if every one of the 5 interaction tasks meets it.",
+      "common": "Per task, the mean over the seeds [40, 41, 42] of each label's test accuracy (labels sharing a run share its accuracies; a label missing on a seed is averaged over the seeds where it exists). Interaction tasks: raw_pair, freq2_pair, raw_triple, two_groups, nonmono_pair. A 1e-9 allowance absorbs float rounding at the thresholds.",
+      "outcome": "(i) if O1 and O2 hold; (ii) if O1 holds and O2 fails; (iii) if O1 fails."
+    },
+    "tasks": [
+      "raw_pair",
+      "freq2_pair",
+      "raw_triple",
+      "two_groups",
+      "nonmono_pair"
+    ],
+    "text": {
+      "O1": "(design works out of class): on at least 4 of the 5 interaction tasks (raw_pair, freq2_pair, raw_triple, two_groups, nonmono_pair), detected's mean test accuracy exceeds both none's and mismatched's mean by at least 3.0 points.",
+      "O2": "(circuit approaches the classical ceiling): on at least 4 of the 5 interaction tasks, detected's mean test accuracy is within 5.0 points of the classical ceiling (b)'s mean.",
+      "O3": "(generic topology): on at least 4 of the 5 interaction tasks, detected's mean exceeds ring's mean.",
+      "O4": "(placement): on each of the 5 interaction tasks, mismatched's mean is at most 2.0 points above none's mean."
+    },
+    "thresholds": {
+      "o1": {
+        "min_gain_points": 3.0,
+        "min_tasks": 4
+      },
+      "o2": {
+        "max_gap_points": 5.0,
+        "min_tasks": 4
+      },
+      "o3": {
+        "min_tasks": 4
+      },
+      "o4": {
+        "max_gain_points": 2.0
+      },
+      "tolerance_min_points": 0.5
+    }
+  },
+  "projection": {
+    "mean_s_by_label": {
+      "chain_same_count": 173.36210133459517,
+      "complete": 274.0422678224794,
+      "mismatched": 187.23604893898462,
+      "none": 160.5743506484141,
+      "oracle": 603.2210326620682,
+      "ring": 273.4143264512499
+    },
+    "mean_s_per_epoch": 3.152528131146746,
+    "reference_runs": 213,
+    "reference_workers": [
+      4
+    ],
+    "runs": 75,
+    "source": "results/structure_main/runs.jsonl",
+    "typical_hours": 1.5819639959093703,
+    "workers": 4,
+    "worst_case_hours": 3.283883469944527
+  },
+  "recipe": {
+    "data": {
+      "draw_chunk": 20000,
+      "exact_class_balance": true,
+      "margin_quantile": 0.1,
+      "n_test": 1000,
+      "n_train": 3000,
+      "n_val": 500,
+      "reference_chunk": 250000,
+      "reference_seed": 2718,
+      "reference_size": 2000000,
+      "split_seed_base": 9101
+    },
+    "layers": 2,
+    "n_qubits": 8,
+    "share": 0.5,
+    "train": {
+      "batch_size": 32,
+      "eval_chunk": 1024,
+      "init_seed_base": 0,
+      "init_seed_stride": 1000,
+      "init_std": 0.1,
+      "lr": 0.05,
+      "max_epochs": 200,
+      "n_inits": 1,
+      "patience": 30
+    }
+  },
+  "recipe_hash": "e86cad568ab8900afbd3350a0f5b7cb79cc6a1b2e67bb99dfa443113b93fdc66",
+  "roles": {
+    "expected_limit": [
+      "freq3_pair"
+    ],
+    "interaction": [
+      "raw_pair",
+      "freq2_pair",
+      "raw_triple",
+      "two_groups",
+      "nonmono_pair"
+    ],
+    "no_interaction": [
+      "freq_none"
+    ]
+  },
+  "score": "s = sqrt(1 - share) A + sqrt(share) I, share = tasks.share; labels s > tau after the margin; no label noise",
+  "seeds": [
+    40,
+    41,
+    42
+  ],
+  "sizes": {
+    "test": 1000,
+    "train": 3000,
+    "val": 500
+  },
+  "specs_hash": "739af72037d75b6c1f65b40237b48902dadc358c6a94a1f450a03daafcf2813e",
+  "splits": {
+    "freq2_pair|40": {
+      "data_hash": "ec984425f6cd54e4143e66d4bdc15492a7f3f045e232a23fe528be7615253517",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "freq2_pair|41": {
+      "data_hash": "c8d8d1cf027157a92d6b228fc2878341953fafd23e08200d22cbdef35ebc5dc4",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "freq2_pair|42": {
+      "data_hash": "6a414c65da3d5252eed7042feab95032e1ef7fd3be4442bb7ddcd5f6c62d66b0",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "freq3_pair|40": {
+      "data_hash": "a5688f6a98b6fe8b510e595e6354f43e871949188edd2c1b9db7e1d7385f20f6",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "freq3_pair|41": {
+      "data_hash": "76e01f9a14a5099b163f3ac474a3a404c2e2125b25e04e248efc84f473c5a27b",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "freq3_pair|42": {
+      "data_hash": "58f622e62c34cb9881017fe76d4b5a9c28607941f6151cbfb53e7f4e4ca2c850",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "freq_none|40": {
+      "data_hash": "2ef83f47801449a92696d8b50f4e616cb3fe86c46476e9a7ac9010e8f756cc8a",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "freq_none|41": {
+      "data_hash": "290f5608a5030a9606a6e21d6f718a08d5628862ebd19183eaec17c9fe797fe1",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "freq_none|42": {
+      "data_hash": "c006149e80a1bb4b1cf0e43bfbffc9ebc7e713bfeda942cbc6b49aa9dd6413d4",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "nonmono_pair|40": {
+      "data_hash": "e60787e28aa8c657972158a890064d8763d0fe69403111a56236569a4d976b38",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "nonmono_pair|41": {
+      "data_hash": "703e0dbf1e0aa2a84ca90698b9d7c3c8d69ea7a873d74be436da6751d11fc9e9",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "nonmono_pair|42": {
+      "data_hash": "7e994633366c295f5f018ab80925e961596b8c1b8ce7845ff83e7090ec10d5b4",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "raw_pair|40": {
+      "data_hash": "a6458d7a1392d60127975e2f95f3386341afedcb61a891a60033985c86d9f59c",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "raw_pair|41": {
+      "data_hash": "77e482156fb2316cacfd2f5baf974a83904ebc97dfd30e9142b8a1451ca706ef",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "raw_pair|42": {
+      "data_hash": "6d33b35ccddbf93ece05f7e7ad80fb331ce5705bbb684427d1542829e27c3fac",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "raw_triple|40": {
+      "data_hash": "d19e72c634ed98b56c8f9f8381758e96c746756deaf45b9e3fed513660b51d9e",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "raw_triple|41": {
+      "data_hash": "2025aea6144135d6a85d872026b0da56121d07b0e8ebfdfaabdb412751ea8115",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "raw_triple|42": {
+      "data_hash": "da207cccdbb0097b324ff661692b400999c4b5737c5dc6956cfec6b8246f98c5",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "two_groups|40": {
+      "data_hash": "11abc72c7af745912801a6d50721028efc34c4c29d0e4391f03f0f1a43f2cf3a",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "two_groups|41": {
+      "data_hash": "cd0427823749783a5863b9d004632200b7fa7e7fcf7a2599ce4846bf930406cc",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    },
+    "two_groups|42": {
+      "data_hash": "4697c656567dcc335a479a772fbbdf93fd30ce6e48dc3ee5d6c13b449c8de8dc",
+      "n": {
+        "test": 1000,
+        "train": 3000,
+        "val": 500
+      }
+    }
+  },
+  "structure_config": "configs/structure_main.yaml",
+  "study": "outclass",
+  "tasks": {
+    "freq2_pair": {
+      "reference": {
+        "kept_fraction": 0.9,
+        "margin": 0.12955977956851625,
+        "positive_fraction_after_margin": 0.5000594444444444,
+        "tau": -0.0072956453492905235
+      },
+      "spec": {
+        "additive": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "additive_shapes": [
+          "x2",
+          "cos2x",
+          "exp_half",
+          "x",
+          "abs_h",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "cos2x",
+            "cos2x"
+          ]
+        ],
+        "groups": [
+          [
+            2,
+            5
+          ]
+        ],
+        "kind": "freq",
+        "name": "freq2_pair",
+        "signature": [
+          2
+        ],
+        "weights": [
+          1.289449498448833,
+          -1.109098988951398,
+          1.104361840896794,
+          -0.6109739630125341,
+          -1.2625773792731168,
+          -0.8541558753803317
+        ]
+      }
+    },
+    "freq3_pair": {
+      "reference": {
+        "kept_fraction": 0.9,
+        "margin": 0.12973150695252644,
+        "positive_fraction_after_margin": 0.5002194444444444,
+        "tau": -0.0072003659035200784
+      },
+      "spec": {
+        "additive": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "additive_shapes": [
+          "x2",
+          "cos2x",
+          "exp_half",
+          "x",
+          "abs_h",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "cos3x",
+            "cos3x"
+          ]
+        ],
+        "groups": [
+          [
+            2,
+            5
+          ]
+        ],
+        "kind": "freq",
+        "name": "freq3_pair",
+        "signature": [
+          2
+        ],
+        "weights": [
+          1.289449498448833,
+          -1.109098988951398,
+          1.104361840896794,
+          -0.6109739630125341,
+          -1.2625773792731168,
+          -0.8541558753803317
+        ],
+        "weights_from": "freq2_pair"
+      }
+    },
+    "freq_none": {
+      "reference": {
+        "kept_fraction": 0.9,
+        "margin": 0.09025276590343335,
+        "positive_fraction_after_margin": 0.4998033333333333,
+        "tau": 0.0018747836586823791
+      },
+      "spec": {
+        "additive": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "additive_shapes": [
+          "x2",
+          "cos2x",
+          "h2",
+          "exp_half",
+          "x",
+          "cos3",
+          "abs_h",
+          "x_plus_h2"
+        ],
+        "factors": [],
+        "groups": [],
+        "kind": "freq",
+        "name": "freq_none",
+        "signature": [],
+        "weights": [
+          0.8072464195350659,
+          -0.9419410241264472,
+          0.695940620603338,
+          -0.6448443744325251,
+          -0.7496923312688014,
+          -1.0226222915385321,
+          -0.8074485827339324,
+          -1.0663659599094375
+        ]
+      }
+    },
+    "nonmono_pair": {
+      "reference": {
+        "kept_fraction": 0.9,
+        "margin": 0.11625183580755812,
+        "positive_fraction_after_margin": 0.49998444444444445,
+        "tau": -0.005655710249737354
+      },
+      "spec": {
+        "additive": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "additive_shapes": [
+          "x2",
+          "h2",
+          "x",
+          "cos3",
+          "abs_h",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "h2",
+            "h"
+          ]
+        ],
+        "groups": [
+          [
+            1,
+            3
+          ]
+        ],
+        "kind": "freq",
+        "name": "nonmono_pair",
+        "signature": [
+          2
+        ],
+        "weights": [
+          1.3971927867418845,
+          0.7659822187732452,
+          -1.2600958861170821,
+          1.2476230524274359,
+          -1.434926990186061,
+          -0.8963764129380408
+        ]
+      }
+    },
+    "raw_pair": {
+      "reference": {
+        "kept_fraction": 0.9,
+        "margin": 0.12447170917744171,
+        "positive_fraction_after_margin": 0.50021,
+        "tau": -0.012296142956072773
+      },
+      "spec": {
+        "additive": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "additive_shapes": [
+          "x2",
+          "h2",
+          "exp_half",
+          "cos3",
+          "abs_h",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "h",
+            "h"
+          ]
+        ],
+        "groups": [
+          [
+            1,
+            4
+          ]
+        ],
+        "kind": "freq",
+        "name": "raw_pair",
+        "signature": [
+          2
+        ],
+        "weights": [
+          -0.821862042955869,
+          0.5466903185676306,
+          1.471733797586356,
+          -0.6352316679432894,
+          1.0794073227267809,
+          1.4293824762723775
+        ]
+      }
+    },
+    "raw_triple": {
+      "reference": {
+        "kept_fraction": 0.9,
+        "margin": 0.11581501041489585,
+        "positive_fraction_after_margin": 0.49992055555555553,
+        "tau": 0.004576086461232212
+      },
+      "spec": {
+        "additive": [
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "additive_shapes": [
+          "cos2x",
+          "h2",
+          "x",
+          "cos3",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "h",
+            "h",
+            "h"
+          ]
+        ],
+        "groups": [
+          [
+            0,
+            3,
+            6
+          ]
+        ],
+        "kind": "freq",
+        "name": "raw_triple",
+        "signature": [
+          3
+        ],
+        "weights": [
+          -0.8993658416129071,
+          -1.1405001770827887,
+          -0.8921243856213313,
+          -0.6358016420621101,
+          1.018603986587964
+        ]
+      }
+    },
+    "two_groups": {
+      "reference": {
+        "kept_fraction": 0.9,
+        "margin": 0.12434157369621748,
+        "positive_fraction_after_margin": 0.5003261111111111,
+        "tau": -0.02461112598024684
+      },
+      "spec": {
+        "additive": [
+          2,
+          3,
+          7
+        ],
+        "additive_shapes": [
+          "h2",
+          "exp_half",
+          "x_plus_h2"
+        ],
+        "factors": [
+          [
+            "h",
+            "h"
+          ],
+          [
+            "h",
+            "h",
+            "h"
+          ]
+        ],
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ],
+        "kind": "freq",
+        "name": "two_groups",
+        "signature": [
+          3,
+          2
+        ],
+        "weights": [
+          1.3677273183251522,
+          1.3326346542756062,
+          1.4170984682464862
+        ]
+      }
+    }
+  },
+  "vqc_tasks": [
+    "freq_none",
+    "raw_pair",
+    "freq2_pair",
+    "raw_triple",
+    "two_groups",
+    "nonmono_pair",
+    "freq3_pair"
+  ]
+}

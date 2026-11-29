@@ -1,0 +1,99 @@
+# Out-of-class study, INITIALISATION SCAN (diagnostic). Entry point: python -m src.outclass.cli initscan-<command>.
+# Code: src/outclass/initscan*.py. Docs: docs/outclass.md ("Initialisation scan").
+# Question: is the shortfall of the detected circuit on freq2_pair and nonmono_pair an initialisation (optimisation)
+# effect or a representability limit? Only the start of the quantum rotation parameters changes; the tasks, seeds,
+# data, frozen detections, lists, ceilings (b) and recipe A come from the locked out-of-class study, read only.
+# Refuses to train unless lock/outclass_initscan_lock.json exists and matches this file. FROZEN once that lock exists.
+study: outclass
+stage: initscan
+outclass_config: configs/outclass_main.yaml    # read only, with lock/outclass_lock.json (data hashes, lists, ceilings)
+results_dir: results/outclass_initscan
+lock_path: lock/outclass_initscan_lock.json
+
+cells:                              # (task, topologies); lists from the out-of-class lock, per seed
+  - {task: freq2_pair, topologies: [detected, mismatched]}
+  - {task: nonmono_pair, topologies: [detected, mismatched]}
+  - {task: raw_pair, topologies: [detected]}        # control
+seeds: [40, 41, 42]                 # (= the out-of-class seeds)
+n_inits: 3                          # best of 3 by validation loss; init seed j = seed + j * 1000 (src.vqc.init_seed)
+
+arms:                               # start of the quantum rotation parameters theta, phi (32 values); head: default init
+  small: {dist: normal, sd: 0.1}    # = recipe A's N(0, 0.1^2); its initialisation 0 is outclass_main's single run
+  medium: {dist: normal, sd: 1.0}
+  wide: {dist: uniform, low: -3.141592653589793, high: 3.141592653589793}
+reference_arm: small
+
+rules:
+  tasks: [freq2_pair, nonmono_pair]
+  control_task: raw_pair
+  gain_points: 5.0                  # W1-W3: max(medium, wide) - small
+  ceiling_gap_points: 5.0           # W1 / W2: max(medium, wide) against ceiling (b) - 5
+  placement_points: 3.0             # W4: detected - mismatched in the best arm
+  control_points: 2.0               # W5: |arm - small| on raw_pair, detected
+  share_within_points: 5.0          # descriptive: share of the initialisations within this many points of (b)
+
+rule_text:                          # the locked reading rules, verbatim (user, 2026-11-28)
+  common: >-
+    For each of freq2_pair and nonmono_pair, with means over the three seeds of the selected (best-of-3) test accuracy,
+    ceiling = classical ceiling (b) from the outclass lock, small/medium/wide = arm of detected:
+  W1: "(initialisation-limited): max(medium, wide) >= small + 5.0 points and max(medium, wide) >= ceiling - 5.0 points."
+  W2: "(partly initialisation-limited): max(medium, wide) >= small + 5.0 points but max(medium, wide) < ceiling - 5.0 points."
+  W3: "(not initialisation-limited): max(medium, wide) < small + 5.0 points."
+  W4: >-
+    (placement still matters under wide initialisation), per task, for the arm that gave max(medium, wide) of detected:
+    detected exceeds mismatched in the same arm by at least 3.0 points; if not, say that wide initialisation helps any
+    CNOT placement and not specifically the detected one.
+  W5: "(control): on raw_pair, detected in the medium and wide arms is within 2.0 points of detected in the small arm."
+
+# The neutral paragraph per task, chosen by the rules (frozen in the lock before any training). Placeholders: {task},
+# {arm} (the arm that gave max(medium, wide)), {best}, {small}, {ceiling} (%), {gain}, {gap}, {d} (points).
+reading_text:
+  W1: >-
+    {task}: W1 holds (initialisation-limited). With the {arm} start, detected reaches {best} % against {small} % with
+    the small start (+{gain} points) and comes within 5 points of the classical ceiling (b) of {ceiling} %. On this
+    task the shortfall of the out-of-class study was an effect of recipe A's N(0, 0.1^2) start, not a limit of what
+    the detected circuit can represent. For outcome (ii) of the out-of-class study this means that, on this task, the
+    part of the gain it did not reach is reachable by the same circuit and placement from another start.
+  W2: >-
+    {task}: W2 holds (partly initialisation-limited). With the {arm} start, detected reaches {best} % against {small} %
+    with the small start (+{gain} points), but stays {gap} points below the classical ceiling (b) of {ceiling} %. Part
+    of the shortfall of the out-of-class study was an effect of recipe A's start; the rest is not removed by these
+    starts. For outcome (ii) this means the circuit limit it left open is partly an optimisation effect; whether the
+    remainder is representability or another optimisation problem is not decided here.
+  W3: >-
+    {task}: W3 holds (not initialisation-limited). The best other start ({arm}) gives {best} % against {small} % with
+    the small start ({gain} points, less than 5), with a classical ceiling (b) of {ceiling} %. The shortfall of the
+    out-of-class study does not look like an effect of the start on this task. For outcome (ii) this leaves a
+    representability limit of the detected circuit, or an optimisation problem that these starts do not fix, as the
+    open explanations.
+  W4_pass: "W4 holds: in the {arm} arm, detected exceeds mismatched by {d} points (need 3.0), so the detected placement still matters with this start."
+  W4_fail_helped: "W4 does not hold: in the {arm} arm, detected exceeds mismatched by {d} points (need 3.0): the {arm} initialisation helps any CNOT placement and not specifically the detected one."
+  W4_fail_not_helped: "W4 does not hold: in the {arm} arm, detected exceeds mismatched by {d} points (need 3.0); since W3 holds, the {arm} start did not help detected either, so this says nothing about other placements."
+  W5_pass: "W5 holds: on raw_pair, detected with the medium and wide starts is within 2.0 points of the small start ({diffs}), so the other starts do not by themselves harm a task the small start already solves."
+  W5_fail: "W5 does not hold: on raw_pair, detected with the medium or wide start differs from the small start by more than 2.0 points ({diffs}); the other starts change the result on a task the small start already solves, which must be kept in mind when reading W1-W3."
+  limits: >-
+    What this does not show: the rules read three seeds and three initialisations per arm of one circuit (L = 2,
+    recipe A) on synthetic tasks without label noise. They test whether other starts close the gap; they do not test
+    the proposed reason (a factor symmetric about pi/2 that needs rotation angles near pi/2): no angles or gradients
+    are analysed beyond the descriptive epoch-1 gradient norm. Other initialisation schemes, deeper circuits and the
+    real tasks are not covered.
+
+selfcheck:
+  seed: 6161
+  check_task: freq2_pair            # the cell whose outclass_main run is compared (initial parameters)
+  check_seed: 40
+  check_topology: detected
+  loop_check: {n_train: 200, n_val: 100, n_test: 100, max_epochs: 4, patience: 2}   # fit_model == src.vqc.train_one
+  dist_models: 2000                 # initial parameter sets per arm for the distribution check (64,000 values)
+  dist_seed_base: 500000
+  mean_tol: 0.02
+  sd_rel_tol: 0.02                  # |sample SD / stated SD - 1|
+  range_tol: 0.01                   # uniform: min and max within this of the bounds
+
+report:
+  projection_runs: results/outclass_main/runs.jsonl   # seconds per run of the same task and topology (4 workers)
+
+hardware:                           # machine description; not part of the config hash
+  physical_cores: 2
+  logical_cpus: 4
+  default_workers: 4

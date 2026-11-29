@@ -1,0 +1,104 @@
+{
+  "signature": {
+    "design": "disjoint",
+    "margin_quantile": 0.1,
+    "n_qubits": 8,
+    "reference_seed": 2718,
+    "reference_size": 2000000,
+    "tasks": [
+      "int_1",
+      "int_2",
+      "int_3",
+      "int_4",
+      "int_5",
+      "int_6",
+      "int_7",
+      "int_8",
+      "add_curved"
+    ],
+    "weights": [
+      -0.530742029605168,
+      0.6684574797649464,
+      -0.7939504470452664,
+      -1.0762519098518086,
+      -1.3123718764446837,
+      -1.4763563146066696,
+      0.9650014746085636,
+      -0.6440692109929382
+    ]
+  },
+  "tasks": {
+    "add_curved": {
+      "kept_fraction": 0.9,
+      "margin": 0.12895795075813746,
+      "positive_fraction_after_margin": 0.50029,
+      "score_mean": -0.0007717773689717621,
+      "score_sd": 0.9998641075679362,
+      "tau": -0.028525453785836208
+    },
+    "int_1": {
+      "kept_fraction": 0.9,
+      "margin": 0.19372380972005931,
+      "positive_fraction_after_margin": 0.49958722222222224,
+      "score_mean": 0.0003640210183030318,
+      "score_sd": 1.4138984604576739,
+      "tau": 0.0023268811019588886
+    },
+    "int_2": {
+      "kept_fraction": 0.9,
+      "margin": 0.18445498902263624,
+      "positive_fraction_after_margin": 0.5001083333333334,
+      "score_mean": -0.00017395104605483176,
+      "score_sd": 1.4146201271964711,
+      "tau": -0.0004788756311420589
+    },
+    "int_3": {
+      "kept_fraction": 0.9,
+      "margin": 0.17577828100626572,
+      "positive_fraction_after_margin": 0.5001755555555556,
+      "score_mean": -0.0011487995804572684,
+      "score_sd": 1.4144525874656995,
+      "tau": -0.0013732491008061377
+    },
+    "int_4": {
+      "kept_fraction": 0.9,
+      "margin": 0.16955844730265549,
+      "positive_fraction_after_margin": 0.5000866666666667,
+      "score_mean": -0.00021471553554682475,
+      "score_sd": 1.415087028550587,
+      "tau": -0.0008260745288431875
+    },
+    "int_5": {
+      "kept_fraction": 0.9,
+      "margin": 0.16593718550256722,
+      "positive_fraction_after_margin": 0.500095,
+      "score_mean": -3.474901882520072e-06,
+      "score_sd": 1.414147276738167,
+      "tau": -0.0009650808134681944
+    },
+    "int_6": {
+      "kept_fraction": 0.9,
+      "margin": 0.17260156969166532,
+      "positive_fraction_after_margin": 0.49992444444444445,
+      "score_mean": -2.3304683297354386e-05,
+      "score_sd": 1.4141231947014448,
+      "tau": 0.00029689939106805965
+    },
+    "int_7": {
+      "kept_fraction": 0.9,
+      "margin": 0.22166857818915997,
+      "positive_fraction_after_margin": 0.499855,
+      "score_mean": -0.0009287318270852037,
+      "score_sd": 1.4157389368773832,
+      "tau": -0.0012236086662046064
+    },
+    "int_8": {
+      "kept_fraction": 0.9,
+      "margin": 0.0019889818352824746,
+      "positive_fraction_after_margin": 0.4999827777777778,
+      "score_mean": -0.0007466190558909208,
+      "score_sd": 1.0011850814705108,
+      "tau": 1.4861127550108743e-08
+    }
+  }
+}

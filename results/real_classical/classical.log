@@ -1,0 +1,87 @@
+nohup: ignoring input
+classical step 0: features (8 principal components of the stored 768-d embeddings, fitted on train)
+  features ag_business_scitech  seed 30: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 17.0% of the standardized variance; clipped values val 1, test 5
+  features ag_business_scitech  seed 31: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 17.0% of the standardized variance; clipped values val 3, test 3
+  features ag_business_scitech  seed 32: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 17.2% of the standardized variance; clipped values val 2, test 5
+  features sst2                 seed 30: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 21.6% of the standardized variance; clipped values val 2, test 7
+  features sst2                 seed 31: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 21.5% of the standardized variance; clipped values val 3, test 8
+  features sst2                 seed 32: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 21.6% of the standardized variance; clipped values val 1, test 5
+  features enron_spam           seed 30: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 25.1% of the standardized variance; clipped values val 3, test 3
+  features enron_spam           seed 31: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 25.4% of the standardized variance; clipped values val 4, test 4
+  features enron_spam           seed 32: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 24.8% of the standardized variance; clipped values val 3, test 7
+  features liar                 seed 30: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 20.6% of the standardized variance; clipped values val 1, test 3
+  features liar                 seed 31: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 20.5% of the standardized variance; clipped values val 1, test 4
+  features liar                 seed 32: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 20.3% of the standardized variance; clipped values val 3, test 5
+  features cola                 seed 30: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 18.1% of the standardized variance; clipped values val 0, test 3
+  features cola                 seed 31: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 18.0% of the standardized variance; clipped values val 3, test 2
+  features cola                 seed 32: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 18.1% of the standardized variance; clipped values val 3, test 2
+  features snli_ent_contra      seed 30: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 24.2% of the standardized variance; clipped values val 2, test 1
+  features snli_ent_contra      seed 31: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 23.8% of the standardized variance; clipped values val 2, test 6
+  features snli_ent_contra      seed 32: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 23.9% of the standardized variance; clipped values val 1, test 7
+  features sarcasm_headlines    seed 30: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 13.9% of the standardized variance; clipped values val 2, test 3
+  features sarcasm_headlines    seed 31: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 13.9% of the standardized variance; clipped values val 1, test 0
+  features sarcasm_headlines    seed 32: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 14.1% of the standardized variance; clipped values val 1, test 5
+  features qqp                  seed 30: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 15.2% of the standardized variance; clipped values val 4, test 4
+  features qqp                  seed 31: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 15.1% of the standardized variance; clipped values val 3, test 1
+  features qqp                  seed 32: stored; train / val / test 3000 / 500 / 1000 (full); 8 components explain 15.1% of the standardized variance; clipped values val 3, test 7
+  features tweet_irony          seed 30: stored; train / val / test 2940 / 490 / 980 (6:1:2); 8 components explain 19.2% of the standardized variance; clipped values val 0, test 4
+  features tweet_irony          seed 31: stored; train / val / test 2940 / 490 / 980 (6:1:2); 8 components explain 18.9% of the standardized variance; clipped values val 3, test 4
+  features tweet_irony          seed 32: stored; train / val / test 2940 / 490 / 980 (6:1:2); 8 components explain 19.2% of the standardized variance; clipped values val 1, test 2
+classical step 1 (LR, additive, detector, native k = 1..3, HGB): 27 (task, seed), 0 done, 27 to run (3 worker(s))
+  [1/27] sst2                 seed 30  LR 89.5  additive 89.2  HGB 87.8  detected {2,5}  (19 s; about 9 min left)
+  [2/27] enron_spam           seed 30  LR 94.3  additive 95.2  HGB 95.5  detected {1,2,7}  (20 s; about 5 min left)
+  [3/27] ag_business_scitech  seed 30  LR 86.8  additive 86.3  HGB 86.8  detected {0,2,3,5,6,7} (too many columns, not fitted: k2 detected, k3 detected)  (31 s; about 4 min left)
+  [4/27] liar                 seed 30  LR 60.1  additive 60.4  HGB 58.1  detected none  (12 s; about 3 min left)
+  [5/27] cola                 seed 30  LR 51.3  additive 51.0  HGB 50.6  detected none  (11 s; about 2 min left)
+  [6/27] snli_ent_contra      seed 30  LR 55.2  additive 55.0  HGB 59.8  detected none  (13 s; about 3 min left)
+  [7/27] qqp                  seed 30  LR 61.8  additive 59.9  HGB 62.3  detected {0,6,7} {1,2,3}  (26 s; about 3 min left)
+  [8/27] tweet_irony          seed 30  LR 63.2  additive 62.8  HGB 61.5  detected {1,2,7}  (18 s; about 3 min left)
+  [9/27] sarcasm_headlines    seed 30  LR 69.3  additive 71.4  HGB 71.4  detected {0,1,2,3,4,5,6} (too many columns, not fitted: k2 detected, k3 detected)  (39 s; about 2 min left)
+  [10/27] sst2                 seed 31  LR 88.3  additive 88.6  HGB 86.0  detected {2,5}  (19 s; about 2 min left)
+  [11/27] enron_spam           seed 31  LR 95.1  additive 95.9  HGB 96.3  detected none  (16 s; about 2 min left)
+  [12/27] ag_business_scitech  seed 31  LR 87.2  additive 86.6  HGB 88.2  detected {0,2,3,5,6} (too many columns, not fitted: k3 detected)  (33 s; about 2 min left)
+  [13/27] liar                 seed 31  LR 61.3  additive 59.3  HGB 57.9  detected {0,1,7}  (16 s; about 2 min left)
+  [14/27] cola                 seed 31  LR 52.5  additive 53.4  HGB 50.9  detected none  (12 s; about 2 min left)
+  [15/27] snli_ent_contra      seed 31  LR 55.9  additive 58.1  HGB 58.8  detected none  (8 s; about 1 min left)
+  [16/27] tweet_irony          seed 31  LR 66.6  additive 64.0  HGB 63.5  detected {0,2,3}  (13 s; about 1 min left)
+  [17/27] qqp                  seed 31  LR 59.8  additive 61.6  HGB 62.9  detected {1,2,3}  (18 s; about 1 min left)
+  [18/27] sarcasm_headlines    seed 31  LR 68.7  additive 69.7  HGB 69.7  detected {0,1,2,3,4,7} (too many columns, not fitted: k2 detected, k3 detected)  (31 s; about 1 min left)
+  [19/27] sst2                 seed 32  LR 87.2  additive 87.7  HGB 87.4  detected none  (14 s; about 1 min left)
+  [20/27] enron_spam           seed 32  LR 95.5  additive 95.9  HGB 95.6  detected {1,2,7}  (17 s; about 1 min left)
+  [21/27] liar                 seed 32  LR 59.0  additive 58.1  HGB 56.2  detected {0,1,5}  (17 s; about 1 min left)
+  [22/27] ag_business_scitech  seed 32  LR 86.2  additive 87.8  HGB 87.8  detected {0,2,3,4,5,6,7} (too many columns, not fitted: k2 detected, k3 detected)  (38 s; about 1 min left)
+  [23/27] cola                 seed 32  LR 55.2  additive 54.5  HGB 50.6  detected none  (11 s; about 0 min left)
+  [24/27] snli_ent_contra      seed 32  LR 57.9  additive 58.0  HGB 58.2  detected none  (12 s; about 0 min left)
+  [25/27] sarcasm_headlines    seed 32  LR 70.2  additive 70.8  HGB 70.9  detected {0,2,3,4}  (26 s; about 0 min left)
+  [26/27] tweet_irony          seed 32  LR 62.7  additive 61.7  HGB 62.7  detected {2,4,6}  (18 s; about 0 min left)
+  [27/27] qqp                  seed 32  LR 57.9  additive 56.5  HGB 62.3  detected {1,2,3,4,5} (too many columns, not fitted: k3 detected)  (28 s; about 0 min left)
+classical step 2 (RBF-SVM, 49 grid points, 120 s limit per fit, 3 parallel fits): 27 (task, seed) to run
+  [1/27] ag_business_scitech  seed 30  SVM test 88.7  (C 1, gamma 0.3; 0 fit(s) timed out; 141 s; about 61 min left)
+  [2/27] sst2                 seed 30  SVM test 89.7  (C 0.1, gamma 0.003; 0 fit(s) timed out; 150 s; about 61 min left)
+  [3/27] enron_spam           seed 30  SVM test 96.2  (C 1, gamma 0.1; 0 fit(s) timed out; 19 s; about 41 min left)
+  [4/27] liar                 seed 30  SVM test 61.1  (C 0.1, gamma 0.1; 2 fit(s) timed out; 243 s; about 53 min left)
+  [5/27] cola                 seed 30  SVM test 51.6  (C 1, gamma 0.003; 3 fit(s) timed out; 263 s; about 60 min left)
+  [6/27] snli_ent_contra      seed 30  SVM test 59.3  (C 1, gamma 0.3; 3 fit(s) timed out; 272 s; about 63 min left)
+  [7/27] sarcasm_headlines    seed 30  SVM test 73.3  (C 100, gamma 0.01; 2 fit(s) timed out; 208 s; about 62 min left)
+  [8/27] qqp                  seed 30  SVM test 65.0  (C 1, gamma 0.1; 3 fit(s) timed out; 252 s; about 61 min left)
+  [9/27] tweet_irony          seed 30  SVM test 63.1  (C 1, gamma 0.003; 2 fit(s) timed out; 238 s; about 59 min left)
+  [10/27] ag_business_scitech  seed 31  SVM test 88.0  (C 0.1, gamma 1; 0 fit(s) timed out; 152 s; about 55 min left)
+  [11/27] sst2                 seed 31  SVM test 88.2  (C 1000, gamma 0.003; 0 fit(s) timed out; 147 s; about 51 min left)
+  [12/27] enron_spam           seed 31  SVM test 95.9  (C 10, gamma 0.03; 0 fit(s) timed out; 21 s; about 44 min left)
+  [13/27] liar                 seed 31  SVM test 60.6  (C 100, gamma 0.01; 3 fit(s) timed out; 246 s; about 42 min left)
+  [14/27] cola                 seed 31  SVM test 51.7  (C 10, gamma 3; 3 fit(s) timed out; 251 s; about 40 min left)
+  [15/27] snli_ent_contra      seed 31  SVM test 58.4  (C 100, gamma 0.1; 3 fit(s) timed out; 266 s; about 38 min left)
+  [16/27] sarcasm_headlines    seed 31  SVM test 70.0  (C 100000, gamma 0.003; 2 fit(s) timed out; 215 s; about 35 min left)
+  [17/27] qqp                  seed 31  SVM test 62.3  (C 1, gamma 0.3; 3 fit(s) timed out; 249 s; about 33 min left)
+  [18/27] tweet_irony          seed 31  SVM test 67.0  (C 1, gamma 0.1; 2 fit(s) timed out; 235 s; about 30 min left)
+  [19/27] ag_business_scitech  seed 32  SVM test 88.7  (C 1, gamma 1; 0 fit(s) timed out; 130 s; about 26 min left)
+  [20/27] sst2                 seed 32  SVM test 87.7  (C 100, gamma 0.003; 1 fit(s) timed out; 158 s; about 22 min left)
+  [21/27] enron_spam           seed 32  SVM test 96.9  (C 1, gamma 1; 0 fit(s) timed out; 24 s; about 18 min left)
+  [22/27] liar                 seed 32  SVM test 57.4  (C 100000, gamma 0.003; 3 fit(s) timed out; 247 s; about 16 min left)
+  [23/27] cola                 seed 32  SVM test 51.6  (C 10000, gamma 0.03; 4 fit(s) timed out; 282 s; about 13 min left)
+  [24/27] snli_ent_contra      seed 32  SVM test 61.2  (C 1, gamma 0.1; 3 fit(s) timed out; 269 s; about 10 min left)
+  [25/27] sarcasm_headlines    seed 32  SVM test 72.3  (C 0.1, gamma 0.3; 2 fit(s) timed out; 215 s; about 7 min left)
+  [26/27] qqp                  seed 32  SVM test 61.8  (C 10, gamma 0.1; 3 fit(s) timed out; 230 s; about 3 min left)
+  [27/27] tweet_irony          seed 32  SVM test 62.9  (C 100, gamma 0.01; 2 fit(s) timed out; 235 s; about 0 min left)
+tables -> results/real_classical/tables/<task>.md, results/real_classical/summary.md
+classical: done

@@ -1,0 +1,39 @@
+{
+  "partial": false,
+  "predictions": {
+    "D1": {
+      "detail": "exact in 12 of 12 cells (need >= 11)",
+      "status": "PASS"
+    },
+    "D2": {
+      "detail": "30 of 96 null-task cells accepted a term (allowed <= 9)",
+      "status": "FAIL"
+    },
+    "F1": {
+      "detail": "freq2_pair: headroom +2.47 points (need >= 2.0)",
+      "status": "PASS"
+    },
+    "F2": {
+      "detail": "freq_none +2.40; raw_pair +1.53; raw_triple +1.10; two_groups +0.93; nonmono_pair +1.97 points (allowed <= 3.0)",
+      "status": "PASS"
+    }
+  },
+  "weakest_reliable_w": {
+    "1000|0.0": 0.1,
+    "1000|0.1": null,
+    "1000|0.2": null,
+    "1000|0.3": null,
+    "200|0.0": 0.5,
+    "200|0.1": null,
+    "200|0.2": null,
+    "200|0.3": null,
+    "3000|0.0": 0.1,
+    "3000|0.1": 0.25,
+    "3000|0.2": 0.5,
+    "3000|0.3": 0.5,
+    "500|0.0": 0.1,
+    "500|0.1": null,
+    "500|0.2": null,
+    "500|0.3": null
+  }
+}

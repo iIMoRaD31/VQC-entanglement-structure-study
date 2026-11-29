@@ -1,0 +1,2018 @@
+{
+  "all_passed": true,
+  "code_hash": "87fa67f9b154804ed44d28f02a3319ca267fc39946387d216e7f15fd156d553c",
+  "config": "configs/structure_main.yaml",
+  "config_hash": "3eaa464b5bfcd15fcdbaca7e02d388d7ff0676bebb22564a5ad2cefa55005e49",
+  "results": {
+    "1_simulator_vs_qiskit_explicit_lists": {
+      "max_abs_diff": 3.552713678800501e-15,
+      "n_lists": 66,
+      "passed": true,
+      "per_list": {
+        "pair_01:mismatched": {
+          "max_abs_diff": 1.4432899320127035e-15,
+          "n_pairs": 1
+        },
+        "pair_01:oracle": {
+          "max_abs_diff": 8.881784197001252e-16,
+          "n_pairs": 1
+        },
+        "pair_02:mismatched": {
+          "max_abs_diff": 1.0547118733938987e-15,
+          "n_pairs": 1
+        },
+        "pair_02:oracle": {
+          "max_abs_diff": 1.3322676295501878e-15,
+          "n_pairs": 1
+        },
+        "pair_05:mismatched": {
+          "max_abs_diff": 3.552713678800501e-15,
+          "n_pairs": 1
+        },
+        "pair_05:oracle": {
+          "max_abs_diff": 1.1102230246251565e-15,
+          "n_pairs": 1
+        },
+        "pair_67:mismatched": {
+          "max_abs_diff": 1.3322676295501878e-15,
+          "n_pairs": 1
+        },
+        "pair_67:oracle": {
+          "max_abs_diff": 1.3322676295501878e-15,
+          "n_pairs": 1
+        },
+        "rand_1:mismatched": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "n_pairs": 1
+        },
+        "rand_1:oracle": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "n_pairs": 1
+        },
+        "rand_2:mismatched": {
+          "max_abs_diff": 8.881784197001252e-16,
+          "n_pairs": 2
+        },
+        "rand_2:oracle": {
+          "max_abs_diff": 7.771561172376096e-16,
+          "n_pairs": 2
+        },
+        "rand_3:mismatched": {
+          "max_abs_diff": 1.1102230246251565e-15,
+          "n_pairs": 3
+        },
+        "rand_3:oracle": {
+          "max_abs_diff": 1.1102230246251565e-15,
+          "n_pairs": 3
+        },
+        "rand_4:mismatched": {
+          "max_abs_diff": 8.881784197001252e-16,
+          "n_pairs": 2
+        },
+        "rand_4:oracle": {
+          "max_abs_diff": 1.1102230246251565e-15,
+          "n_pairs": 2
+        },
+        "rand_5:mismatched": {
+          "max_abs_diff": 1.1102230246251565e-15,
+          "n_pairs": 3
+        },
+        "rand_5:oracle": {
+          "max_abs_diff": 8.881784197001252e-16,
+          "n_pairs": 3
+        },
+        "rand_6:mismatched": {
+          "max_abs_diff": 1.3322676295501878e-15,
+          "n_pairs": 4
+        },
+        "rand_6:oracle": {
+          "max_abs_diff": 1.3322676295501878e-15,
+          "n_pairs": 4
+        },
+        "rand_7:mismatched": {
+          "max_abs_diff": 4.996003610813204e-16,
+          "n_pairs": 4
+        },
+        "rand_7:oracle": {
+          "max_abs_diff": 9.43689570931383e-16,
+          "n_pairs": 4
+        },
+        "rand_8:mismatched": {
+          "max_abs_diff": 6.661338147750939e-16,
+          "n_pairs": 3
+        },
+        "rand_8:oracle": {
+          "max_abs_diff": 4.996003610813204e-16,
+          "n_pairs": 3
+        },
+        "random_list_0": {
+          "max_abs_diff": 6.661338147750939e-16,
+          "n_pairs": 11
+        },
+        "random_list_1": {
+          "max_abs_diff": 6.661338147750939e-16,
+          "n_pairs": 11
+        },
+        "random_list_10": {
+          "max_abs_diff": 2.220446049250313e-15,
+          "n_pairs": 1
+        },
+        "random_list_11": {
+          "max_abs_diff": 6.38378239159465e-16,
+          "n_pairs": 8
+        },
+        "random_list_12": {
+          "max_abs_diff": 1.1102230246251565e-15,
+          "n_pairs": 4
+        },
+        "random_list_13": {
+          "max_abs_diff": 1.7763568394002505e-15,
+          "n_pairs": 10
+        },
+        "random_list_14": {
+          "max_abs_diff": 1.1102230246251565e-15,
+          "n_pairs": 8
+        },
+        "random_list_15": {
+          "max_abs_diff": 7.771561172376096e-16,
+          "n_pairs": 1
+        },
+        "random_list_16": {
+          "max_abs_diff": 2.220446049250313e-15,
+          "n_pairs": 3
+        },
+        "random_list_17": {
+          "max_abs_diff": 4.718447854656915e-16,
+          "n_pairs": 8
+        },
+        "random_list_18": {
+          "max_abs_diff": 6.661338147750939e-16,
+          "n_pairs": 5
+        },
+        "random_list_19": {
+          "max_abs_diff": 8.881784197001252e-16,
+          "n_pairs": 6
+        },
+        "random_list_2": {
+          "max_abs_diff": 6.661338147750939e-16,
+          "n_pairs": 12
+        },
+        "random_list_3": {
+          "max_abs_diff": 2.6645352591003757e-15,
+          "n_pairs": 5
+        },
+        "random_list_4": {
+          "max_abs_diff": 1.7763568394002505e-15,
+          "n_pairs": 1
+        },
+        "random_list_5": {
+          "max_abs_diff": 2.220446049250313e-15,
+          "n_pairs": 4
+        },
+        "random_list_6": {
+          "max_abs_diff": 1.3322676295501878e-15,
+          "n_pairs": 10
+        },
+        "random_list_7": {
+          "max_abs_diff": 6.106226635438361e-16,
+          "n_pairs": 10
+        },
+        "random_list_8": {
+          "max_abs_diff": 8.881784197001252e-16,
+          "n_pairs": 3
+        },
+        "random_list_9": {
+          "max_abs_diff": 8.881784197001252e-16,
+          "n_pairs": 12
+        },
+        "random_path_0": {
+          "max_abs_diff": 2.220446049250313e-15,
+          "n_pairs": 4
+        },
+        "random_path_1": {
+          "max_abs_diff": 1.9984014443252818e-15,
+          "n_pairs": 3
+        },
+        "random_path_2": {
+          "max_abs_diff": 1.7763568394002505e-15,
+          "n_pairs": 1
+        },
+        "random_path_3": {
+          "max_abs_diff": 1.3322676295501878e-15,
+          "n_pairs": 3
+        },
+        "random_path_4": {
+          "max_abs_diff": 6.661338147750939e-16,
+          "n_pairs": 3
+        },
+        "random_path_5": {
+          "max_abs_diff": 6.661338147750939e-16,
+          "n_pairs": 4
+        },
+        "random_path_6": {
+          "max_abs_diff": 2.4424906541753444e-15,
+          "n_pairs": 4
+        },
+        "random_path_7": {
+          "max_abs_diff": 2.6645352591003757e-15,
+          "n_pairs": 2
+        },
+        "random_path_8": {
+          "max_abs_diff": 3.1086244689504383e-15,
+          "n_pairs": 2
+        },
+        "random_path_9": {
+          "max_abs_diff": 1.1102230246251565e-15,
+          "n_pairs": 4
+        },
+        "rung_0": {
+          "max_abs_diff": 4.440892098500626e-16,
+          "n_pairs": 0
+        },
+        "rung_1": {
+          "max_abs_diff": 2.6645352591003757e-15,
+          "n_pairs": 1
+        },
+        "rung_10": {
+          "max_abs_diff": 5.30825383648903e-16,
+          "n_pairs": 24
+        },
+        "rung_11": {
+          "max_abs_diff": 3.885780586188048e-16,
+          "n_pairs": 28
+        },
+        "rung_2": {
+          "max_abs_diff": 7.771561172376096e-16,
+          "n_pairs": 2
+        },
+        "rung_3": {
+          "max_abs_diff": 8.881784197001252e-16,
+          "n_pairs": 3
+        },
+        "rung_4": {
+          "max_abs_diff": 8.881784197001252e-16,
+          "n_pairs": 4
+        },
+        "rung_5": {
+          "max_abs_diff": 6.661338147750939e-16,
+          "n_pairs": 5
+        },
+        "rung_6": {
+          "max_abs_diff": 8.881784197001252e-16,
+          "n_pairs": 6
+        },
+        "rung_7": {
+          "max_abs_diff": 4.440892098500626e-16,
+          "n_pairs": 7
+        },
+        "rung_8": {
+          "max_abs_diff": 8.881784197001252e-16,
+          "n_pairs": 8
+        },
+        "rung_9": {
+          "max_abs_diff": 6.661338147750939e-16,
+          "n_pairs": 16
+        }
+      },
+      "seconds": 1.7654659579275176,
+      "tol": 1e-08
+    },
+    "2_task_generator": {
+      "failures": [],
+      "passed": true,
+      "seconds": 25.561811793013476,
+      "tasks": {
+        "pair_01": {
+          "A_mean": 0.00418764259749237,
+          "A_var": 0.99895821171249,
+          "I_mean": 0.0022059676835766364,
+          "I_var": 0.9978342634386218,
+          "Z_mean": [
+            0.0022059676835766364
+          ],
+          "Z_var": [
+            0.9978342634386218
+          ],
+          "additive_R2_on_I": -0.0004930105175553479,
+          "corr_A_I": 0.0019090009249021352,
+          "flip_fraction_per_feature": [
+            0.308265,
+            0.30716,
+            0.178685,
+            0.06629,
+            0.143355,
+            0.17195,
+            0.101375,
+            0.07863
+          ],
+          "groups": [
+            [
+              0,
+              1
+            ]
+          ],
+          "raw_positive_fraction": 0.5022350556681567,
+          "split_positive_fraction": {
+            "test": 0.5,
+            "train": 0.5,
+            "val": 0.5
+          }
+        },
+        "pair_02": {
+          "A_mean": 0.0026810491479662413,
+          "A_var": 0.9925570210408647,
+          "I_mean": 0.004985337117979279,
+          "I_var": 1.0017193707495624,
+          "Z_mean": [
+            0.004985337117979279
+          ],
+          "Z_var": [
+            1.0017193707495624
+          ],
+          "additive_R2_on_I": -0.0006167954219955529,
+          "corr_A_I": -0.0021850574649761034,
+          "flip_fraction_per_feature": [
+            0.31155,
+            0.150095,
+            0.30809,
+            0.10675,
+            0.142045,
+            0.11589,
+            0.129135,
+            0.131775
+          ],
+          "groups": [
+            [
+              0,
+              2
+            ]
+          ],
+          "raw_positive_fraction": 0.5024697675970942,
+          "split_positive_fraction": {
+            "test": 0.5,
+            "train": 0.5,
+            "val": 0.5
+          }
+        },
+        "pair_05": {
+          "A_mean": -0.0013569758135657537,
+          "A_var": 0.9936604608256624,
+          "I_mean": -0.002764511789872205,
+          "I_var": 0.9978419922015646,
+          "Z_mean": [
+            -0.002764511789872205
+          ],
+          "Z_var": [
+            0.9978419922015646
+          ],
+          "additive_R2_on_I": -0.0007827384165917106,
+          "corr_A_I": -0.004272107446212064,
+          "flip_fraction_per_feature": [
+            0.30906,
+            0.17603,
+            0.128055,
+            0.12409,
+            0.09707,
+            0.30993,
+            0.11984,
+            0.12449
+          ],
+          "groups": [
+            [
+              0,
+              5
+            ]
+          ],
+          "raw_positive_fraction": 0.49867396126966124,
+          "split_positive_fraction": {
+            "test": 0.5,
+            "train": 0.5,
+            "val": 0.5
+          }
+        },
+        "pair_67": {
+          "A_mean": 0.0025301070711998977,
+          "A_var": 0.9938704257601405,
+          "I_mean": -0.00029135058173109483,
+          "I_var": 0.9965553265699478,
+          "Z_mean": [
+            -0.00029135058173109483
+          ],
+          "Z_var": [
+            0.9965553265699478
+          ],
+          "additive_R2_on_I": -0.0004959881179966708,
+          "corr_A_I": -0.0029645500936495454,
+          "flip_fraction_per_feature": [
+            0.085005,
+            0.10426,
+            0.09172,
+            0.166835,
+            0.13082,
+            0.178885,
+            0.30951,
+            0.30674
+          ],
+          "groups": [
+            [
+              6,
+              7
+            ]
+          ],
+          "raw_positive_fraction": 0.5002474297883224,
+          "split_positive_fraction": {
+            "test": 0.5,
+            "train": 0.5,
+            "val": 0.5
+          }
+        },
+        "rand_1": {
+          "A_mean": 0.004478023572251241,
+          "A_var": 1.0043133771020583,
+          "I_mean": 0.004202661814625902,
+          "I_var": 0.9974639410691993,
+          "Z_mean": [
+            0.004202661814625902
+          ],
+          "Z_var": [
+            0.9974639410691993
+          ],
+          "additive_R2_on_I": -0.0008364934269635693,
+          "corr_A_I": 0.0021462260059968803,
+          "flip_fraction_per_feature": [
+            0.073065,
+            0.212845,
+            0.085765,
+            0.305425,
+            0.070135,
+            0.3045,
+            0.113045,
+            0.16669
+          ],
+          "groups": [
+            [
+              3,
+              5
+            ]
+          ],
+          "raw_positive_fraction": 0.5030687454524247,
+          "split_positive_fraction": {
+            "test": 0.5,
+            "train": 0.5,
+            "val": 0.5
+          }
+        },
+        "rand_2": {
+          "A_mean": 0.00019731631318199242,
+          "A_var": 0.9971401293857665,
+          "I_mean": 0.0008920958169495603,
+          "I_var": 1.0000386616256602,
+          "Z_mean": [
+            0.0008689487074559352,
+            0.0003926652958104678
+          ],
+          "Z_var": [
+            1.0008366961595592,
+            1.0019280932588728
+          ],
+          "additive_R2_on_I": -0.0009550869834049625,
+          "corr_A_I": -0.0008251669289411741,
+          "flip_fraction_per_feature": [
+            0.1341,
+            0.206895,
+            0.20662,
+            0.205845,
+            0.102655,
+            0.2628,
+            0.11218,
+            0.20655
+          ],
+          "groups": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          "raw_positive_fraction": 0.5003333666700003,
+          "split_positive_fraction": {
+            "test": 0.5,
+            "train": 0.5,
+            "val": 0.5
+          }
+        },
+        "rand_3": {
+          "A_mean": 0.0020659422597857904,
+          "A_var": 1.0008887339259611,
+          "I_mean": -0.00039861685425049556,
+          "I_var": 1.0010974340250167,
+          "Z_mean": [
+            -0.002764511789872146,
+            0.0008689487074559352,
+            0.0012051384381011577
+          ],
+          "Z_var": [
+            0.9978419922015451,
+            1.0008366961595592,
+            0.9928395548117849
+          ],
+          "additive_R2_on_I": -0.0010018789708117204,
+          "corr_A_I": 0.000698505207961006,
+          "flip_fraction_per_feature": [
+            0.16419,
+            0.16495,
+            0.19788,
+            0.165785,
+            0.164445,
+            0.166865,
+            0.16358,
+            0.272365
+          ],
+          "groups": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "raw_positive_fraction": 0.5024087749420727,
+          "split_positive_fraction": {
+            "test": 0.5,
+            "train": 0.5,
+            "val": 0.5
+          }
+        },
+        "rand_4": {
+          "A_mean": 0.0027071624036852297,
+          "A_var": 0.995997344888941,
+          "I_mean": 0.001266340855767278,
+          "I_var": 1.0008599224932,
+          "Z_mean": [
+            0.001266340855767278
+          ],
+          "Z_var": [
+            1.0008599224932
+          ],
+          "additive_R2_on_I": -0.0006513319454779509,
+          "corr_A_I": -0.0015207885989018378,
+          "flip_fraction_per_feature": [
+            0.119405,
+            0.17596,
+            0.262905,
+            0.263095,
+            0.264015,
+            0.13456,
+            0.218415,
+            0.076985
+          ],
+          "groups": [
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "raw_positive_fraction": 0.50057209508998,
+          "split_positive_fraction": {
+            "test": 0.5,
+            "train": 0.5,
+            "val": 0.5
+          }
+        },
+        "rand_5": {
+          "A_mean": -0.0009843540894053104,
+          "A_var": 1.00149461412694,
+          "I_mean": 0.002583752246662574,
+          "I_var": 0.9975268092399416,
+          "Z_mean": [
+            0.003003316542861753,
+            0.0006506609261805046
+          ],
+          "Z_var": [
+            0.9967468855530438,
+            0.9977242104756625
+          ],
+          "additive_R2_on_I": -0.0007454149014229916,
+          "corr_A_I": -0.0016768133842733064,
+          "flip_fraction_per_feature": [
+            0.208645,
+            0.18224,
+            0.181685,
+            0.195335,
+            0.209155,
+            0.18104,
+            0.11738,
+            0.24388
+          ],
+          "groups": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              2,
+              5
+            ]
+          ],
+          "raw_positive_fraction": 0.5005895570535496,
+          "split_positive_fraction": {
+            "test": 0.5,
+            "train": 0.5,
+            "val": 0.5
+          }
+        },
+        "rand_6": {
+          "A_mean": -8.19535378064732e-05,
+          "A_var": 0.9991736921849756,
+          "I_mean": -0.0013865947634386759,
+          "I_var": 0.9973451051582556,
+          "Z_mean": [
+            0.0004614850390392746,
+            -0.0024224261590097243
+          ],
+          "Z_var": [
+            0.9978123517296523,
+            0.9968260727276238
+          ],
+          "additive_R2_on_I": -0.0008488156497987731,
+          "corr_A_I": 2.300129689214617e-05,
+          "flip_fraction_per_feature": [
+            0.2366,
+            0.18351,
+            0.18278,
+            0.24306,
+            0.18415,
+            0.183535,
+            0.18467,
+            0.184925
+          ],
+          "groups": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          "raw_positive_fraction": 0.49793434320998625,
+          "split_positive_fraction": {
+            "test": 0.5,
+            "train": 0.5,
+            "val": 0.5
+          }
+        },
+        "rand_7": {
+          "A_mean": -0.0014380234771663749,
+          "A_var": 0.9971789507990781,
+          "I_mean": 0.0033048267234860383,
+          "I_var": 0.9949987477021625,
+          "Z_mean": [
+            0.002205967683576595,
+            0.0012663408557672673,
+            0.0022518192559452727
+          ],
+          "Z_var": [
+            0.9978342634386153,
+            1.0008599224931805,
+            0.9990523637491172
+          ],
+          "additive_R2_on_I": -0.0004452120028153317,
+          "corr_A_I": -0.0014381194141044006,
+          "flip_fraction_per_feature": [
+            0.153385,
+            0.154875,
+            0.137545,
+            0.1389,
+            0.13857,
+            0.156115,
+            0.360125,
+            0.157505
+          ],
+          "groups": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "raw_positive_fraction": 0.5002332478091367,
+          "split_positive_fraction": {
+            "test": 0.5,
+            "train": 0.5,
+            "val": 0.5
+          }
+        },
+        "rand_8": {
+          "A_mean": 0.0010859827854309866,
+          "A_var": 0.9973400689541799,
+          "I_mean": 0.003824321463303978,
+          "I_var": 1.00294998711923,
+          "Z_mean": [
+            0.004985337117979196,
+            0.00042307016229975095
+          ],
+          "Z_var": [
+            1.0017193707495717,
+            0.9994803343832547
+          ],
+          "additive_R2_on_I": -0.000812888357538899,
+          "corr_A_I": -0.0018488981314168417,
+          "flip_fraction_per_feature": [
+            0.21005,
+            0.182445,
+            0.209985,
+            0.182335,
+            0.14421,
+            0.18267,
+            0.22896,
+            0.192055
+          ],
+          "groups": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "raw_positive_fraction": 0.5011748890382575,
+          "split_positive_fraction": {
+            "test": 0.5,
+            "train": 0.5,
+            "val": 0.5
+          }
+        }
+      }
+    },
+    "3_topology_builder": {
+      "failures": [],
+      "passed": true,
+      "seconds": 0.0560496220132336,
+      "tasks": {
+        "pair_01": {
+          "chain_rung": 1,
+          "groups": [
+            [
+              0,
+              1
+            ]
+          ],
+          "mismatched": [
+            [
+              2,
+              4
+            ]
+          ],
+          "mismatched_components": [
+            [
+              2,
+              4
+            ]
+          ],
+          "oracle": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "pair_02": {
+          "chain_rung": 1,
+          "groups": [
+            [
+              0,
+              2
+            ]
+          ],
+          "mismatched": [
+            [
+              1,
+              3
+            ]
+          ],
+          "mismatched_components": [
+            [
+              1,
+              3
+            ]
+          ],
+          "oracle": [
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        "pair_05": {
+          "chain_rung": 1,
+          "groups": [
+            [
+              0,
+              5
+            ]
+          ],
+          "mismatched": [
+            [
+              1,
+              3
+            ]
+          ],
+          "mismatched_components": [
+            [
+              1,
+              3
+            ]
+          ],
+          "oracle": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        "pair_67": {
+          "chain_rung": 1,
+          "groups": [
+            [
+              6,
+              7
+            ]
+          ],
+          "mismatched": [
+            [
+              2,
+              7
+            ]
+          ],
+          "mismatched_components": [
+            [
+              2,
+              7
+            ]
+          ],
+          "oracle": [
+            [
+              6,
+              7
+            ]
+          ]
+        },
+        "rand_1": {
+          "chain_rung": 1,
+          "groups": [
+            [
+              3,
+              5
+            ]
+          ],
+          "mismatched": [
+            [
+              5,
+              7
+            ]
+          ],
+          "mismatched_components": [
+            [
+              5,
+              7
+            ]
+          ],
+          "oracle": [
+            [
+              3,
+              5
+            ]
+          ]
+        },
+        "rand_2": {
+          "chain_rung": 2,
+          "groups": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          "mismatched": [
+            [
+              5,
+              6
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "mismatched_components": [
+            [
+              2,
+              5,
+              6
+            ]
+          ],
+          "oracle": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        "rand_3": {
+          "chain_rung": 3,
+          "groups": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "mismatched": [
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "mismatched_components": [
+            [
+              2,
+              5,
+              6
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "oracle": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        },
+        "rand_4": {
+          "chain_rung": 2,
+          "groups": [
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "mismatched": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "mismatched_components": [
+            [
+              0,
+              3,
+              7
+            ]
+          ],
+          "oracle": [
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        },
+        "rand_5": {
+          "chain_rung": 3,
+          "groups": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              2,
+              5
+            ]
+          ],
+          "mismatched": [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "mismatched_components": [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          "oracle": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        },
+        "rand_6": {
+          "chain_rung": 4,
+          "groups": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          "mismatched": [
+            [
+              2,
+              5
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "mismatched_components": [
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              6
+            ]
+          ],
+          "oracle": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ]
+        },
+        "rand_7": {
+          "chain_rung": 4,
+          "groups": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "mismatched": [
+            [
+              5,
+              6
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "mismatched_components": [
+            [
+              1,
+              3,
+              5,
+              6
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "oracle": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        },
+        "rand_8": {
+          "chain_rung": 3,
+          "groups": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "mismatched": [
+            [
+              0,
+              7
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "mismatched_components": [
+            [
+              0,
+              7
+            ],
+            [
+              2,
+              5,
+              6
+            ]
+          ],
+          "oracle": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              5
+            ]
+          ]
+        }
+      }
+    },
+    "4_detector_benchmark": {
+      "exact": 16,
+      "expected": 16,
+      "min_exact": 14,
+      "of": 16,
+      "passed": true,
+      "rows": [
+        {
+          "accepted": [
+            {
+              "candidate": [
+                2,
+                3
+              ],
+              "mean_improvement": 0.10255660378506479,
+              "se": 0.005724598484048817
+            },
+            {
+              "candidate": [
+                4,
+                5
+              ],
+              "mean_improvement": 0.12478839681580971,
+              "se": 0.008695728182966869
+            },
+            {
+              "candidate": [
+                1,
+                7
+              ],
+              "mean_improvement": 0.18078462326575656,
+              "se": 0.003452353643859126
+            }
+          ],
+          "detected_groups": [
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "exact": true,
+          "seconds": 32.906851205043495,
+          "task": "bench_2-2-2_0",
+          "true_groups": [
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "accepted": [
+            {
+              "candidate": [
+                1,
+                4
+              ],
+              "mean_improvement": 0.11844022077362637,
+              "se": 0.007470832584995875
+            },
+            {
+              "candidate": [
+                2,
+                7
+              ],
+              "mean_improvement": 0.11721217358003493,
+              "se": 0.007129348756311798
+            },
+            {
+              "candidate": [
+                0,
+                3
+              ],
+              "mean_improvement": 0.17488284949916394,
+              "se": 0.006106591305855421
+            }
+          ],
+          "detected_groups": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          "exact": true,
+          "seconds": 31.96753959299531,
+          "task": "bench_2-2-2_1",
+          "true_groups": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "accepted": [
+            {
+              "candidate": [
+                5,
+                6
+              ],
+              "mean_improvement": 0.18101459944945825,
+              "se": 0.0048621271436019055
+            },
+            {
+              "candidate": [
+                1,
+                7
+              ],
+              "mean_improvement": 0.26589513702084,
+              "se": 0.003859572680601943
+            }
+          ],
+          "detected_groups": [
+            [
+              1,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "exact": true,
+          "seconds": 24.126977871987037,
+          "task": "bench_2-2_0",
+          "true_groups": [
+            [
+              1,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "accepted": [
+            {
+              "candidate": [
+                1,
+                3
+              ],
+              "mean_improvement": 0.16886767210293735,
+              "se": 0.00941530423077489
+            },
+            {
+              "candidate": [
+                0,
+                6
+              ],
+              "mean_improvement": 0.25044974771865774,
+              "se": 0.01031804811417465
+            }
+          ],
+          "detected_groups": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "exact": true,
+          "seconds": 24.44222033699043,
+          "task": "bench_2-2_1",
+          "true_groups": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "accepted": [
+            {
+              "candidate": [
+                1,
+                6
+              ],
+              "mean_improvement": 0.4186217695206668,
+              "se": 0.0075345101433986865
+            }
+          ],
+          "detected_groups": [
+            [
+              1,
+              6
+            ]
+          ],
+          "exact": true,
+          "seconds": 15.354258798994124,
+          "task": "bench_2_0",
+          "true_groups": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "accepted": [
+            {
+              "candidate": [
+                4,
+                6
+              ],
+              "mean_improvement": 0.4432239238215144,
+              "se": 0.0037100770589402385
+            }
+          ],
+          "detected_groups": [
+            [
+              4,
+              6
+            ]
+          ],
+          "exact": true,
+          "seconds": 14.690640556975268,
+          "task": "bench_2_1",
+          "true_groups": [
+            [
+              4,
+              6
+            ]
+          ]
+        },
+        {
+          "accepted": [
+            {
+              "candidate": [
+                3,
+                7
+              ],
+              "mean_improvement": 0.10271706107825747,
+              "se": 0.005970184046517925
+            },
+            {
+              "candidate": [
+                0,
+                5
+              ],
+              "mean_improvement": 0.12423088741297109,
+              "se": 0.010320082106196525
+            },
+            {
+              "candidate": [
+                1,
+                4,
+                6
+              ],
+              "mean_improvement": 0.16288225084983216,
+              "se": 0.011553576889578584
+            }
+          ],
+          "detected_groups": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              4,
+              6
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "exact": true,
+          "seconds": 32.41784129606094,
+          "task": "bench_3-2-2_0",
+          "true_groups": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              4,
+              6
+            ],
+            [
+              3,
+              7
+            ]
+          ]
+        },
+        {
+          "accepted": [
+            {
+              "candidate": [
+                0,
+                4
+              ],
+              "mean_improvement": 0.08941062346189584,
+              "se": 0.007337903295650693
+            },
+            {
+              "candidate": [
+                5,
+                6
+              ],
+              "mean_improvement": 0.11026342507395506,
+              "se": 0.016341523825451926
+            },
+            {
+              "candidate": [
+                2,
+                3,
+                7
+              ],
+              "mean_improvement": 0.1579209998967121,
+              "se": 0.00817283981550556
+            }
+          ],
+          "detected_groups": [
+            [
+              0,
+              4
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "exact": true,
+          "seconds": 31.30394981103018,
+          "task": "bench_3-2-2_1",
+          "true_groups": [
+            [
+              0,
+              4
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "accepted": [
+            {
+              "candidate": [
+                5,
+                6
+              ],
+              "mean_improvement": 0.16670630257342314,
+              "se": 0.008996920012721768
+            },
+            {
+              "candidate": [
+                2,
+                4,
+                7
+              ],
+              "mean_improvement": 0.24208051774737022,
+              "se": 0.010519570447778157
+            }
+          ],
+          "detected_groups": [
+            [
+              2,
+              4,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "exact": true,
+          "seconds": 22.64424472907558,
+          "task": "bench_3-2_0",
+          "true_groups": [
+            [
+              2,
+              4,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "accepted": [
+            {
+              "candidate": [
+                0,
+                2
+              ],
+              "mean_improvement": 0.17848725289580186,
+              "se": 0.009969869136245143
+            },
+            {
+              "candidate": [
+                4,
+                6,
+                7
+              ],
+              "mean_improvement": 0.24885210487063478,
+              "se": 0.006270857055752676
+            }
+          ],
+          "detected_groups": [
+            [
+              0,
+              2
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ],
+          "exact": true,
+          "seconds": 24.27663538104389,
+          "task": "bench_3-2_1",
+          "true_groups": [
+            [
+              0,
+              2
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ]
+        },
+        {
+          "accepted": [
+            {
+              "candidate": [
+                4,
+                7
+              ],
+              "mean_improvement": 0.1634535615129263,
+              "se": 0.011483885603734506
+            },
+            {
+              "candidate": [
+                0,
+                1,
+                6
+              ],
+              "mean_improvement": 0.24134232778156214,
+              "se": 0.009494177088769411
+            }
+          ],
+          "detected_groups": [
+            [
+              0,
+              1,
+              6
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "exact": true,
+          "seconds": 23.916972948005423,
+          "task": "bench_3-2_2",
+          "true_groups": [
+            [
+              0,
+              1,
+              6
+            ],
+            [
+              4,
+              7
+            ]
+          ]
+        },
+        {
+          "accepted": [
+            {
+              "candidate": [
+                1,
+                2,
+                7
+              ],
+              "mean_improvement": 0.17515773850299726,
+              "se": 0.007307413919828762
+            },
+            {
+              "candidate": [
+                3,
+                6
+              ],
+              "mean_improvement": 0.2249828420965557,
+              "se": 0.007861308083737964
+            }
+          ],
+          "detected_groups": [
+            [
+              1,
+              2,
+              7
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "exact": true,
+          "seconds": 22.717696261010133,
+          "task": "bench_3-2_3",
+          "true_groups": [
+            [
+              1,
+              2,
+              7
+            ],
+            [
+              3,
+              6
+            ]
+          ]
+        },
+        {
+          "accepted": [
+            {
+              "candidate": [
+                0,
+                1,
+                4
+              ],
+              "mean_improvement": 0.18311390411227357,
+              "se": 0.0043641052854313895
+            },
+            {
+              "candidate": [
+                3,
+                5,
+                6
+              ],
+              "mean_improvement": 0.2228428793707513,
+              "se": 0.011251193582997388
+            }
+          ],
+          "detected_groups": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              3,
+              5,
+              6
+            ]
+          ],
+          "exact": true,
+          "seconds": 25.291837055934593,
+          "task": "bench_3-3_0",
+          "true_groups": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              3,
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "accepted": [
+            {
+              "candidate": [
+                0,
+                5,
+                6
+              ],
+              "mean_improvement": 0.15594505200730802,
+              "se": 0.006942917927742714
+            },
+            {
+              "candidate": [
+                2,
+                4,
+                7
+              ],
+              "mean_improvement": 0.24392731313045513,
+              "se": 0.008468370206758962
+            }
+          ],
+          "detected_groups": [
+            [
+              0,
+              5,
+              6
+            ],
+            [
+              2,
+              4,
+              7
+            ]
+          ],
+          "exact": true,
+          "seconds": 23.60499268991407,
+          "task": "bench_3-3_1",
+          "true_groups": [
+            [
+              0,
+              5,
+              6
+            ],
+            [
+              2,
+              4,
+              7
+            ]
+          ]
+        },
+        {
+          "accepted": [
+            {
+              "candidate": [
+                2,
+                3,
+                4
+              ],
+              "mean_improvement": 0.39445315883717946,
+              "se": 0.004896449928103262
+            }
+          ],
+          "detected_groups": [
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "exact": true,
+          "seconds": 15.103217232041061,
+          "task": "bench_3_0",
+          "true_groups": [
+            [
+              2,
+              3,
+              4
+            ]
+          ]
+        },
+        {
+          "accepted": [
+            {
+              "candidate": [
+                3,
+                4,
+                7
+              ],
+              "mean_improvement": 0.39615711639966095,
+              "se": 0.00436131755010833
+            }
+          ],
+          "detected_groups": [
+            [
+              3,
+              4,
+              7
+            ]
+          ],
+          "exact": true,
+          "seconds": 15.548057137057185,
+          "task": "bench_3_1",
+          "true_groups": [
+            [
+              3,
+              4,
+              7
+            ]
+          ]
+        }
+      ],
+      "seconds": 107.11459078302141
+    }
+  }
+}
